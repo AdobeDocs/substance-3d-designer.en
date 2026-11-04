@@ -18,7 +18,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Input grayscale](input-grayscale.resources/comp_inputgrayscale_1.png "Atomic node: Input grayscale"){width="100%"}
+![Atomic node: Input grayscale](../atomic-nodes.resources/comp_inputgrayscale.png "Atomic node: Input grayscale"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 

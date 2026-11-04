@@ -18,7 +18,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Bitmap](bitmap.resources/comp_bitmap.png "Atomic node: Bitmap"){width="100%"}
+![Atomic node: Bitmap](../atomic-nodes.resources/comp_bitmap.png "Atomic node: Bitmap"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 

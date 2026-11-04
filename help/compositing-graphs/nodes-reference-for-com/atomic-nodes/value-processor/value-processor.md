@@ -18,7 +18,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Value processor](value-processor.resources/comp_valueprocessor_1.png "Atomic node: Value processor"){width="100%"}
+![Atomic node: Value processor](../atomic-nodes.resources/comp_valueprocessor.png "Atomic node: Value processor"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 

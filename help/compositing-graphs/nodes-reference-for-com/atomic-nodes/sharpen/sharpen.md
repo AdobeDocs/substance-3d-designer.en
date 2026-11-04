@@ -18,7 +18,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Sharpen node icon](sharpen.resources/sharpen-4.png "Sharpen node icon")
+![Atomic node: Sharpen](../atomic-nodes.resources/comp_sharpen.png "Atomic node: Sharpen"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 

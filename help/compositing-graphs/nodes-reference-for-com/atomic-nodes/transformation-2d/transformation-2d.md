@@ -18,7 +18,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Transformation 2D](transformation-2d.resources/comp_transformation_1.png "Atomic node: Transformation 2D"){width="100%"}
+![Atomic node: Transformation 2D](../atomic-nodes.resources/comp_transformation.png "Atomic node: Transformation 2D"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 

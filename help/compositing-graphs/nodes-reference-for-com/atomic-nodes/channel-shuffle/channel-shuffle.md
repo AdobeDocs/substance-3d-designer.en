@@ -18,7 +18,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Channels shuffle](channel-shuffle.resources/comp_shuffle.png "Atomic node: Channels shuffle"){width="100%"}
+![Atomic node: Channels shuffle](../atomic-nodes.resources/comp_shuffle.png "Atomic node: Channels shuffle"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 

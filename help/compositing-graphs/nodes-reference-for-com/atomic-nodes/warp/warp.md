@@ -18,7 +18,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Warp](warp.resources/comp_warp_1.png "Atomic node: Warp"){width="100%"}
+![Atomic node: Warp](../atomic-nodes.resources/comp_warp.png "Atomic node: Warp"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 
