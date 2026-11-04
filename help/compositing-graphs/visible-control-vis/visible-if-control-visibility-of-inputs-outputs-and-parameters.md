@@ -14,17 +14,17 @@ user-guide-title: ""
 
 # Visible if expressions
 
-The 'Visible if' expression lets you <b>control the visibility</b> of inputs, outputs and parameters in graphs.
+The 'Visible if' expression lets you <b>control the visibility</b> of inputs, outputs and parameters in graphs.
 
 When [exposing parameters](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md), you may want to hide or show parameters or node connectors based on the status of other parameters. E.g., a slider only showing when a boolean parameter button is set to `true`, because it would have no effect otherwise and that might confuse users.
 
 To achieve this, you may input a *logical expression* into the <b>Visible if</b> property of:
 
 * a graph's [input parameter](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md);
-* a graph's [Input](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input/input.md) node;
+* a graph's [Input](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-color/input-color.md) node;
 * a graph's [Output](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) node.
 
-![Toggling input parameter visibility](../../assets/visible-if-example.gif "Toggling input parameter visibility"){width="512px"}
+![Toggling input parameter visibility](visible-if-control-visibility-of-inputs-outputs-and-parameters.resources/visible-if-example.gif "Toggling input parameter visibility"){width="512px"}
 
 If the logical expression evaluates to `true`, the parameter, input or output is displayed in all [instance nodes](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) representing the current graph. Otherwise, it is *hidden*.
 
@@ -39,7 +39,7 @@ Complex conditions are possible, provided the logical expression stating these c
 
 >[!IMPORTANT]
 >
-> While this functionality works inside the Substance 3D ecosystem, some integrations may not support it. If unsupported, the visibility  condition defaults to `true`.
+> While this functionality works inside the Substance 3D ecosystem, some integrations may not support it. If unsupported, the visibility  condition defaults to `true`.
 
 ## Writing 'Visible if' expressions
 
@@ -67,9 +67,9 @@ The "Visible if" fields accepts the following parameters:
 * Boolean, Float and Integer inputs.
 * `true` and `false` values (case sensitive, no caps!)
 * `.x` : access the subparameter
-* `&&`<b> </b>: and
-* `||`<b> </b>: or
-* `!`<b> </b>: not
+* `&&`<b> </b>: and
+* `||`<b> </b>: or
+* `!`<b> </b>: not
 * `<`<b>, </b>`>`<b>, </b>`<=`<b>, </b>`>=`<b>, </b>`==`<b>, </b>`!=` : comparison
 * `()` : brackets
 
@@ -85,10 +85,10 @@ A Visible If Expression is used as the condition for an "IF" statement, that mea
 
 | Condition ("If") | Formula | Note |
 | --- | --- | --- |
-| True | ``` input["my_input"]   input.my_input ```  ``` input["my_input"] == true   input.my_input == true ``` | my\_input is a boolean value |
-| False | ``` !input["my_input"]   !input.my_input ```  ``` input["my_input"] == false   input.my_input == false ```  ``` input["my_input"] != true   input.my_input != true ``` | my\_input is a boolean value |
-| Lower than | ``` input["my_input"] < 3   input.my_input < 3 ``` | my\_input is an integer value |
-| Equal | ``` input["param1"] == 2   input.param1 == 2 ``` | param1 is a float or integer value |
-| Lower than | ``` input["my_input"].y < 3   input.my_input.y < 3 ``` | my\_input is a float or integer value with one or more components – e.g. float2(x, y), integer3(x, y, z) |
-| Or | ``` input["param1"] \|\| input["param2"]   input.param1 \|\| input.param2 ``` | param1 and param2 are boolean values |
-| And | ``` input["param1"] > 0 && input["param2"] > 1   input.param1 > 0 && input.param2 > 1 ``` | param1 and param2 are float or integer values |
+| True | ` input["my_input"]   input.my_input `  ` input["my_input"] == true   input.my_input == true ` | my\_input is a boolean value |
+| False | ` !input["my_input"]   !input.my_input `  ` input["my_input"] == false   input.my_input == false `  ` input["my_input"] != true   input.my_input != true ` | my\_input is a boolean value |
+| Lower than | ` input["my_input"] < 3   input.my_input < 3 ` | my\_input is an integer value |
+| Equal | ` input["param1"] == 2   input.param1 == 2 ` | param1 is a float or integer value |
+| Lower than | ` input["my_input"].y < 3   input.my_input.y < 3 ` | my\_input is a float or integer value with one or more components – e.g. float2(x, y), integer3(x, y, z) |
+| Or | ` input["param1"] \|\| input["param2"]   input.param1 \|\| input.param2 ` | param1 and param2 are boolean values |
+| And | ` input["param1"] > 0 && input["param2"] > 1   input.param1 > 0 && input.param2 > 1 ` | param1 and param2 are float or integer values |

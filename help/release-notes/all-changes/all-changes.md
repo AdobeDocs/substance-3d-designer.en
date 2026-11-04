@@ -16,11 +16,170 @@ user-guide-title: ""
 
 ## Version 16
 
+### 16.0.7
+
+*(Released October 8th, 2026)*
+
+**Added:**
+
+* &#91;Engine&#93; Update Substance engine to v9.6.1
+* &#91;OpenGL&#93;&#91;OpenPBR&#93; Improve numerical stability of VNDF sampling and minor ALU optimizations
+
+**Fixed:**
+
+* &#91;3D View&#93;&#91;USD&#93; Incorrect surface look after overriding the material in a specific USD scene
+* &#91;Content&#93; Vector morph: tiling mode is not supported
+* &#91;Security&#93; Fixed a NULL pointer dereference vulnerability in PLY file parsing
+* &#91;Security&#93; Fixed a stack overflow vulnerability in FBX file parsing
+* &#91;Security&#93; Fixed a stack overflow vulnerability in SBSAR file parsing
+* &#91;Security&#93; Fixed an out-of-bounds read vulnerability in SBSAR file parsing
+* &#91;Security&#93; Fixed an out-of-bounds write vulnerability in FBX file parsing
+
+### 16.0.6
+
+*(Released September 4th, 2026)*
+
+**Fixed:**
+
+* &#91;Stability&#93; Fixed a crash when closing the application while shaders are being compiled
+* &#91;Stability&#93; Fixed a crash when exporting an image to a path containing non-ASCII characters
+* &#91;Security&#93; Fixed an out-of-bounds read vulnerability in TGA file parsing
+* &#91;Security&#93; Fixed a NULL pointer dereference vulnerability in TIFF file parsing
+* &#91;Security&#93; Fixed a NULL pointer dereference vulnerability in TGA file parsing
+
+### 16.0.5
+
+*(Released August 26th, 2026)*
+
+**Added:**
+
+* &#91;3D View&#93; Added a button to select the current AOV
+* &#91;Content&#93; Perlin/Gaussian noise: unclamp scale parameter
+* &#91;Content&#93; Hide unnecessary bitmap resources from the library
+<!--
+* &#91;Legal&#93; To meet generative AI transparency legal requirements, this version is updated to automatically attach Content Credentials to qualifying content created or edited with generative AI tools.  
+-->
+
+**Fixed:**
+
+* &#91;3D View&#93; Environment visibility changes made in OpenGL are not carried over to Eclair renderers
+* &#91;Bakers&#93; Baking context was not destroyed after refreshing bakes for a deleted UDIM bitmap resource
+* &#91;Bakers&#93; Fixed a crash when deleting a UDIM bitmap resource while its bakes were refreshing
+* &#91;Content&#93; Shape splatter v2: cylinder shape height is not correct
+* &#91;Content&#93; Shape splatter v2: density map not working correctly when node size exceeds 4096
+* &#91;Content&#93; Shape splatter v2: using the 'Rock' SDF behind an If/Else can lead to an infinite loop
+* &#91;Security&#93; Fixed a NULL pointer dereference vulnerability in AXF file parsing
+* &#91;Security&#93; Fixed a NULL pointer dereference vulnerability in GLB file parsing
+* &#91;Security&#93; Fixed out-of-bounds write vulnerabilities in SBSAR file parsing
+* &#91;Security&#93; Fixed a heap corruption vulnerability in DDS file parsing
+* &#91;Security&#93; Fixed a heap corruption vulnerability in GLB file parsing
+* &#91;Security&#93; Fixed a heap corruption vulnerability in TGA file parsing
+* &#91;Security&#93; Fixed a heap corruption vulnerability in TIFF file parsing
+* &#91;Security&#93; Fixed a heap corruption vulnerability in USDA file parsing
+* &#91;Security&#93; Fixed a heap corruption vulnerability in WEBP file parsing
+* &#91;UI&#93; Hitbox of items in persistent checkbox menus only spans the item text
+
+
+### 16.0.4
+
+*(Released July 2nd, 2026)*
+
+**Added:**
+
+* &#91;3D View&#93; Clamp the render resolution to 4096 in X and Y
+* &#91;Bakers&#93; Update bake-sdk to 3.22.3
+* &#91;Engine&#93; Update Substance engine to v9.4.4
+* &#91;OpenGL&#93;&#91;OpenPBR&#93; Reduce noise in specular lobe for high roughness + anisotropy
+* &#91;Scenes&#93; Preserve the UV primvar interpolation mode
+
+**Fixed:**
+
+* &#91;3D View&#93; USD export: resources path are stored with absolute path
+* &#91;Bakers&#93; Bake fails when loading of high poly mesh is cancelled (Windows)
+* &#91;Bakers&#93; List of high poly 3D scenes does not include resources with same identifier as low poly
+* &#91;Bakers&#93; Normal world space: A WS normal is always returned when there is an input normal
+* &#91;Content&#93; Incorrect normal when scaling pattern non uniformly in the Shape Splatter V2
+* &#91;Content&#93; Shape splatter V2: Black normals for 'Plane' and 'Disc' shapes
+* &#91;Content&#93; Shape splatter v2: first shape is not correctly blended with the background
+* &#91;Crash&#93; Random crash possibly linked to video (rich tooltips)
+* &#91;Graph&#93; Crash when pasting a node copied from a new graph with blank identifier
+* &#91;PSD&#93; PSD files are loaded too many times
+
+### 16.0.3
+
+*(Released May 29, 2026)*
+
+**Fixed:**
+
+* &#91;Crash&#93; Fix a regression introduced in v16.0.2 causing a crash on launch for some users
+
+### 16.0.2
+
+*(Released May 28, 2026)*
+
+**Added:**
+
+* &#91;OpenPBR&#93; Add support for Base color/AO constants
+
+**Fixed:**
+
+* &#91;3D View&#93; Leak of VRAM in GPU path tracer when displacement is enabled
+* &#91;3D View&#93; Main thread remains busy when the 3D View exists
+* &#91;3D View&#93;&#91;OpenPBR&#93; OpenGL: 'Weight' widgets appear to be clamped but accept out of range values
+* &#91;Crash&#93; Crash when moving referenced input more than one place at the time
+* &#91;Crash&#93; Crash when unmaximizing a window
+* &#91;Crash&#93; Crash when writing TARGA or BMP from the baker
+* &#91;Crash&#93; Random crash when displaying the 3D view
+* &#91;Graph&#93; Incorrect order of I/O pins when moving I/O after editing identifiers
+* &#91;Linux&#93;&#91;Export&#93; "Publish sbsar" and "Send to" dialogs don't add file extension
+
+### 16.0.1
+
+*(Released May 5, 2026)*
+
+**Added:**
+
+* &#91;Samples&#93; Add a Material sample dedicated to SDF / Shape Splatter
+* &#91;Content&#93; 3D viewer: Change the default state
+* &#91;Content&#93; 3D viewer: Add default environment
+* &#91;Content&#93; Shape splatter v2 mapper: Add per-axis projection center parameter for triplanar mapping
+* &#91;Content&#93; Shape splatter v2 mapper: Add tiling parameter
+* &#91;Content&#93; Shape splatter v2: Enable shape extrude by default
+* &#91;3DView&#93; Support Intel Panther Lake GPUs in the Pathtracer
+* &#91;3D View&#93; Improve formatting 'Displacement' pop-up tooltips
+* &#91;Engine&#93; Update to Substance Engine v9.4.3
+* &#91;OpenPBR&#93; geometry_tangent: add support for constants
+* &#91;Preferences&#93; Add an option for TGA/BMP to write the alpha channel if it's fully opaque
+* &#91;ThirdParty&#93; Update to "Adobe Color Engine" (ACE) 7.0
+* &#91;UI&#93; Make Plugin Manager window always visible (modal)
+
+**Fixed:**
+
+* &#91;3D View&#93; Viewport scaling is applied when using fixed resolution
+* &#91;3D View&#93;&#91;OpenPBR&#93; Freeze when loading a GLTF scene exported from Designer and using an OpenPBR material
+* &#91;3D View&#93;&#91;OpenPBR&#93; Materials exported from Painter cannot be overridden in Designer
+* &#91;Content&#93; 3D Viewer: shape.id is not initialized and generates messages in the console
+* &#91;Content&#93; Shape splatter v2 mapper grayscale: Pattern input 4 is unused in triplanar projection
+* &#91;Content&#93; Shape splatter v2 mapper: SDF ID is offset by -1 when using the "1 image per material ID" mode 
+* &#91;Eclair&#93;&#91;USD&#93; incorrect result when applying a material on a USD generated by Designer
+* &#91;Engine&#93; Computing a new Levels node Shape splatter V2 main graph scrambled following computations
+* &#91;Engine&#93; Modulo of a variable against its equal value does not return 0 with GPU engine in some cases
+* &#91;Engine&#93;&#91;Content&#93; Arc tangent 2 returns 0 or Pi for X-right vectors in a specific case
+* &#91;Engine&#93;&#91;Ubuntu&#93;&#91;SSE2&#93; Crash when loading specific SBSAR in the graph
+* &#91;Graph&#93; Crash when connecting Value Processor output into bitmap input
+* &#91;Graph&#93; Crash when plugging value into image input in some cases
+* &#91;Graph&#93; Graph is automatically computed on each autosave when using baked maps
+* &#91;GraphRender&#93; Crash when connecting value output of Atlas Scatter into image input of Atlas Splitter
+* &#91;Linux&#93;&#91;Export&#93; Edited file format is ignored in file save dialogs
+* &#91;Mac&#93;&#91;Steam&#93; Security pop up appears when we start Designer
+* &#91;Mesh&#93; OBJ materials are not imported correctly
+* &#91;PSD&#93; PSD importer requests to extract layers from PSD file at every autosave
+
 ### 16.0.0
 
-*(Released April 14th, 2026)*
+*(Released April 14, 2026)*
 
-### Added
+**Added:**
 
 * &#91;Content&#93; Shape splatter v2 node
 * &#91;Content&#93; Shape splatter v2 mapper color/grayscale nodes
@@ -70,7 +229,7 @@ user-guide-title: ""
 * &#91;ThirdParty&#93; Update TBB to oneTBB 2021.x
 * &#91;Deprecation&#93; Remove Iray and the MDL Editor
 
-### Fixes
+**Fixed:**
 
 * &#91;2D View&#93; The histogram selection range is not preserved when the width of the widget becomes small
 * &#91;3D Export&#93; Meshes exported from Designer don't render the same in usdview
@@ -109,7 +268,7 @@ user-guide-title: ""
 * &#91;UI&#93; Hover style is not visible on drop down buttons when clicked (macOS only)
 * &#91;UI&#93; 'Learn more' button in '?' tooltip does not work when tooltip is out of dialog bounds (Windows only)
 
-### KNOWN ISSUES
+**Known issues:**
 
 * &#91;Graph&#93; Generated icons for OpenPBR graphs are not accurate
 * &#91;3D View&#93; Scenes with animated primitives are not properly supported
@@ -119,7 +278,7 @@ user-guide-title: ""
 
 ### 15.1.3
 
-*(Released March 10th, 2026)*
+*(Released March 10, 2026)*
 
 **Added:**
 
@@ -160,7 +319,7 @@ user-guide-title: ""
 
 ### 15.1.2
 
-*(Released February 3rd, 2026)*
+*(Released February 3, 2026)*
 
 **Fixed:**
 
@@ -171,7 +330,7 @@ user-guide-title: ""
 
 ### 15.1.1
 
-*(Released January 20th, 2026)*
+*(Released January 20, 2026)*
 
 **Added:**
 
@@ -203,7 +362,7 @@ user-guide-title: ""
 
 ### 15.1.0
 
-*(Released December 11th, 2025)*
+*(Released December 11, 2025)*
 
 **Added:**
 
@@ -238,7 +397,7 @@ user-guide-title: ""
 * &#91;Content&#93; Fractal sum 1,2,3,4 v2: add default output format
 * &#91;Content&#93; Gaussian noise v2: add default output format, no tiling support
 * &#91;Content&#93; Gaussian spots 1&amp;2 v2: add default output format, no tiling support
-* &#91;Content&#93; Messy fibers 1,2,3  v2: add default output format, no tiling support, disorder options
+* &#91;Content&#93; Messy fibers 1,2,3 v2: add default output format, no tiling support, disorder options
 * &#91;Content&#93; Moisture noise v2: add default output format, no tiling support
 * &#91;Content&#93; New 'Moisture noise 2' node
 * &#91;Content&#93; Noises: update to add default outputformat
@@ -291,7 +450,7 @@ user-guide-title: ""
 
 ### 15.0.3
 
-*(Released October 23rd, 2025)*
+*(Released October 23, 2025)*
 
 **Fixed:**
 
@@ -300,7 +459,7 @@ user-guide-title: ""
 
 ### 15.0.2
 
-*(Released September 18th, 2025)*
+*(Released September 18, 2025)*
 
 **Added:**
 
@@ -342,7 +501,7 @@ user-guide-title: ""
 
 ### 15.0.1
 
-*(Released July 22nd, 2025)*
+*(Released July 22, 2025)*
 
 **Added:**
 
@@ -379,7 +538,7 @@ user-guide-title: ""
 
 ### 15.0.0
 
-*(Released July 15th, 2025)*
+*(Released July 15, 2025)*
 
 **Added:**
 
@@ -488,7 +647,7 @@ user-guide-title: ""
 
 ### 14.1.2
 
-*(Released April 15th, 2025)*
+*(Released April 15, 2025)*
 
 **Added:**
 
@@ -509,7 +668,7 @@ user-guide-title: ""
 
 ### 14.1.1
 
-*(Released February 20th, 2025)*
+*(Released February 20, 2025)*
 
 **Added:**
 
@@ -535,7 +694,7 @@ user-guide-title: ""
 
 ### 14.1.0
 
-*(Released January 14th, 2025)*
+*(Released January 14, 2025)*
 
 **Added:**
 
@@ -597,7 +756,7 @@ user-guide-title: ""
 
 ### 14.0.2
 
-*(Released October 10th, 2024)*
+*(Released October 10, 2024)*
 
 <b>Added:</b>
 
@@ -613,7 +772,7 @@ user-guide-title: ""
 
 ### 14.0.1
 
-*(Released September 24th, 2024)*
+*(Released September 24, 2024)*
 
 <b>Added:</b>
 
@@ -634,7 +793,7 @@ user-guide-title: ""
 
 ### 14.0.0
 
-*(Released July 30th, 2024)*
+*(Released July 30, 2024)*
 
 <b>Added:</b>
 
@@ -720,7 +879,7 @@ user-guide-title: ""
 
 ### 13.1.2
 
-*(Released April 16th, 2024)*
+*(Released April 16, 2024)*
 
 <b>Added:</b>
 
@@ -757,7 +916,7 @@ user-guide-title: ""
 
 ### 13.1.1
 
-*(Released February 8th, 2024)*
+*(Released February 8, 2024)*
 
 <b>Added:</b>
 
@@ -788,7 +947,7 @@ user-guide-title: ""
 
 ### 13.1.0
 
-*(Released December 12th, 2023)*
+*(Released December 12, 2023)*
 
 <b>Added:</b>
 
@@ -852,7 +1011,7 @@ user-guide-title: ""
 
 ### 13.0.2
 
-*(Released July 27th, 2023)*
+*(Released July 27, 2023)*
 
 <b>Added:</b>
 
@@ -890,7 +1049,7 @@ user-guide-title: ""
 
 ### 13.0.1
 
-*(Released June 27th, 2023)*
+*(Released June 27, 2023)*
 
 <b>Added:</b>
 
@@ -931,7 +1090,7 @@ user-guide-title: ""
 
 ### 13.0.0
 
-*(Released June 6th, 2023)*
+*(Released June 6, 2023)*
 
 <b>Added:</b>
 
@@ -975,15 +1134,15 @@ user-guide-title: ""
 * &#91;Content&#93; Raytraced Shadows v2
 * &#91;Engine&#93; Update to version 9
 * &#91;Engine&#93; Loop node in function graphs
-* &#91;Engine&#93; Add solid mode to Gradient
+* &#91;Engine&#93; Add solid mode to Gradient
 * &#91;Engine&#93; Atomic pow() node in Function Graph
 * &#91;Engine&#93; Add border wrapping options (clamp to edge / repeat) in Sampler node
 * &#91;Engine&#93; Nearest sampling in Warp and Directional Warp node
 * &#91;Engine&#93; Add a "punchthrough alpha" mode to the Sharpen filter for color inputs
 * &#91;Engine&#93; FxMap: Hemisphere morphlet
-* &#91;Engine&#93; Atomic Get/Set operations in function graphs
-* &#91;Engine&#93; Functions: use precise function of log/log2/exp, 2pow - Unify functions between cooker and engine
-* &#91;Engine&#93; Add an "intensity offset" parameter to the Directional Warp filter
+* &#91;Engine&#93; Atomic Get/Set operations in function graphs
+* &#91;Engine&#93; Functions: use precise function of log/log2/exp, 2pow - Unify functions between cooker and engine
+* &#91;Engine&#93; Add an "intensity offset" parameter to the Directional Warp filter
 * &#91;API&#93; Support preset management for compositing graphs
 * &#91;Functions&#93; Change input name for functions atomic nodes
 * &#91;Localization&#93; Add Portuguese (Brazil), Italian (Italy) and Spanish (Spain) languages
