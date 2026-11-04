@@ -18,7 +18,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td width="25.00%" style="border: 0;" valign="top">
 
-![Frame icon](frame.resources/graphatomic-frame_1.png "Frame icon")
+![Graph item: Frame](../graph-items.resources/graphatomic_frame.png "Graph item: Frame"){width="200px"}
 
 </td>
 <td width="100.00%" style="border: 0;" valign="top">

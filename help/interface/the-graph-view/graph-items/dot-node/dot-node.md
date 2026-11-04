@@ -18,7 +18,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td width="25.00%" style="border: 0;" valign="top">
 
-![Dot node icon](dot-node.resources/graphatomic-dot_1.png "Dot node icon")
+![Graph item: Dot node (also Portal)](../graph-items.resources/graphatomic_dot.png "Graph item: Dot node (also Portal)"){width="200px"}
 
 </td>
 <td width="100.00%" style="border: 0;" valign="top">

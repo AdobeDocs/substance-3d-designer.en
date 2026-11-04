@@ -18,7 +18,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td width="25.00%" style="border: 0;" valign="top">
 
-![Comment icon](comment.resources/graphatomic-comment_1.png "Comment icon")
+![Graph item: Comment](../graph-items.resources/graphatomic_comment.png "Graph item: Comment"){width="200px"}
 
 </td>
 <td width="100.00%" style="border: 0;" valign="top">

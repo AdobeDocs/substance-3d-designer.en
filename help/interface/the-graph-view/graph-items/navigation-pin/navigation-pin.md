@@ -18,7 +18,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td width="25.00%" style="border: 0;" valign="top">
 
-![Navigation pin icon](navigation-pin.resources/graphatomic-pin_1.png "Navigation pin icon")
+![Graph item: Navigation pin](../graph-items.resources/graphatomic_pin.png "Graph item: Navigation pin"){width="200px"}
 
 </td>
 <td width="100.00%" style="border: 0;" valign="top">
