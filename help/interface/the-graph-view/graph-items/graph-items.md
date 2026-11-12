@@ -20,7 +20,7 @@ Graph items are special objects that help you organize your graphs, improve thei
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-[![Graph item: Dot node (also Portal)](graph-items.resources/graphatomic_dot.png)](dot-node/dot-node.md "Graph item: Dot node (also Portal)"){width="200px"}
+[![Graph item: Dot node (also Portal)](graph-items.resources/graphatomic_dot.png)](dot-node/dot-node.md "Graph item: Dot node (also Portal)"){width="200"}
 
 **Dot node (also Portal)**
 
@@ -29,7 +29,7 @@ Reroute and merge connections, or transmit them to another receiver Dot node.
 </td>
 <td style="border: 0;" valign="top">
 
-[![Graph item: Frame](graph-items.resources/graphatomic_frame.png)](frame/frame.md "Graph item: Frame"){width="200px"}
+[![Graph item: Frame](graph-items.resources/graphatomic_frame.png)](frame/frame.md "Graph item: Frame"){width="200"}
 
 **Frame**
 
@@ -40,7 +40,7 @@ Group nodes with label and color-coding, then move them easily.
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-[![Graph item: Comment](graph-items.resources/graphatomic_comment.png)](comment/comment.md "Graph item: Comment"){width="200px"}
+[![Graph item: Comment](graph-items.resources/graphatomic_comment.png)](comment/comment.md "Graph item: Comment"){width="200"}
 
 **Comment**
 
@@ -49,7 +49,7 @@ Annotate your graph.
 </td>
 <td style="border: 0;" valign="top">
 
-[![Graph item: Pin](graph-items.resources/graphatomic_pin.png)](navigation-pin/navigation-pin.md "Graph item: Pin"){width="200px"}
+[![Graph item: Pin](graph-items.resources/graphatomic_pin.png)](navigation-pin/navigation-pin.md "Graph item: Pin"){width="200"}
 
 **Pin**
 

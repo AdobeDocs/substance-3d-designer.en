@@ -23,9 +23,9 @@ user-guide-title: ""
 </td>
 <td width="100.00%" style="border: 0;" valign="top">
 
-A frame eases the readability and layout of graphs, by visually groupingobjects in that graph and letting you easily move all those objects together.
+A frame eases the readability and layout of graphs, by visually grouping objects in that graph and letting you easily move all those objects together.
 
-For instance, frames can be named and coloured so that the graph's structure comes out clearly when taking an overview, which is a great help as the complexity of a graph increases.
+For instance, frames can be named and colored so that the graph's structure comes out clearly when taking an overview, which is a great help as the complexity of a graph increases.
 
 They can also be annotated and thus function as a documentation tool for explaining why some nodes were set up in a specific way.
 
@@ -37,34 +37,31 @@ They can also be annotated and thus function as a documentation tool for explain
 
 Depending on the position of the mouse cursor or whether it is part of a selection, a frame presents itself in different visual styles to let you know if and how you can interact with it.
 
-+++Default
-By default, the frame is a rectangle with rounded corners filled with the color selected in its <b>Frame Color</b> property. A darker shade of that color is applied on the frame's outline.
++++ Default
 
-The title set in the <b>Title</b> property rests in grey on the frame's top left corner.
+By default, the frame is a rectangle with rounded corners filled with the color selected in its **Frame Color** property. A darker shade of that color is applied on the frame's outline.
 
-![Frame (default state)](frame.resources/graph-frames-default.png "Frame (default state)")
+The title set in the **Title** property rests in grey on the frame's top left corner.
 
-
+![Frame (default state)](frame.resources/graph-frames-default.png "Frame (default state)"){width="512px" align="center"}
 
 +++
 
-+++Header hover
++++ Header hover
+
 When hovering the top of the frame, a header bar is displayed.
 
 The frame may be moved by dragging that header bar or its title.
 
-![Frame (hover state)](frame.resources/graph-frames-hover.png "Frame (hover state)")
-
-
+![Frame (hover state)](frame.resources/graph-frames-hover.png "Frame (hover state)"){width="512px" align="center"}
 
 +++
 
-+++Selected
-When selected, the title and outline of the frame are highlighted in white. The outline gets thicker.
++++ Selected
 
-![Frame (selected state)](frame.resources/graph-frames-selected.png "Frame (selected state)")
+When selected, the outline of the frame is highlighted in blue. The outline gets thicker.
 
-
+![Frame (selected state)](frame.resources/graph-frames-selected.png "Frame (selected state)"){width="512px" align="center"}
 
 +++
 
@@ -72,30 +69,35 @@ When selected, the title and outline of the frame are highlighted in white. The 
 
 Frames may be added in any graph type, in any of the following ways:
 
-+++Node menu
-Press <b>Spacebar</b> in the Graph view to open the <b>Node menu</b>, and select the 'Frame' item in the list.
++++ Node menu
 
-Type 'frame' in the search field to surface the item and find it more quickly.
+Press **Spacebar** in the Graph view to open the **Node menu**, and select the 'Frame' item in the list.
+
+Type `frame` in the search field to surface the item and find it more quickly.
 
 +++
 
-+++Shortcut
++++ Shortcut
+
 If a keyboard shortcut is mapped to the 'Frame' item in the [Preferences](../../../../interface/preferences-window/preferences-window.md), press that shortcut when the Graph View has focus.
 
 +++
 
-+++Contextual menu
++++ Contextual menu
+
 In the Graph View, press <b>RMB</b> on any object or in empty space and select the <b>Add Frame</b> option.
 
 +++
 
-+++Graph toolbar
++++ Graph toolbar
+
 In the Graph View toolbar, click the 'Frame' button in the <b>Node Palette</b>.
 
 +++
 
-+++Library
-In the Library, select the <b>Graph Items</b> category then drag and drop the 'Frame' item into the Graph View.
++++ Library
+
+In the Library, select the **Graph Items** category then drag and drop the 'Frame' item into the Graph View.
 
 +++
 
@@ -105,24 +107,44 @@ If a selection is active in a graph when a frame is created, that frame will be 
 
 With that in mind, creating frames using a keyboard shortcut makes it even faster to frame content in a graph.
 
-![Frames: Creation methods](frame.resources/graph-frames_creation.gif "Frames: Creation methods"){width="480px"}
+![Frames: Framing selections](frame.resources/graph-frames_creation.gif "Frames: Framing selections"){zoomable="yes" align="center"}
 
 >[!TIP]
 >
 > When a frame is created, its 'Title' property automatically gains focus so you can immediately edit the frame's title.
 
+<table>
+<tr style="border: 0;">
+<td width="60%" style="border: 0;" valign="top">
+
+### Random coloring
+
+When a frame is created, its color is set to a random hue by default.
+
+This behavior can be toggled using a dedicated option in the **Graph** section of the [Preferences](../../../../interface/preferences-window/preferences-window.md): 'Use random colors when creating new frames'.
+
+</td>
+<td width="40%" style="border: 0;" valign="top">
+
+![graph-frames-random-colors.gif](frame.resources/graph-frames-random-colors.gif){zoomable="yes"}
+
+</td>
+</tr>
+</table>
+
+
 ## Manipulating frames
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 Frames may be <b>panned</b> by dragging its title or header bar, and <b>resized</b> by dragging any of its borders or corners.
 
 The illustration highlights the interaction zones for panning (blue) and resizing (yellow).
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![Frames: Interaction zones](frame.resources/graph-frames_interaction-zones.png "Frames: Interaction zones")
 
@@ -132,7 +154,7 @@ The illustration highlights the interaction zones for panning (blue) and resizin
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ### Grid snapping
 
@@ -141,9 +163,9 @@ By default, a frame snaps to the medium grid when moved or resized.
 Hold the <b>Ctrl</b> (Windows) / <b>Cmd</b> (macOS) key to shift this snapping to the small grid for finer adjustments.
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
-![Frames: Grid snapping](frame.resources/graph-frames_grid-snapping.gif "Frames: Grid snapping")
+![Frames: Grid snapping](frame.resources/graph-frames_grid-snapping.gif "Frames: Grid snapping"){zoomable="yes"}
 
 </td>
 </tr>
@@ -153,38 +175,35 @@ Hold the <b>Ctrl</b> (Windows) / <b>Cmd</b> (macOS) key to shift this snapping t
 
 When a frame is selected, the following properties are available in the [Properties](../../../../interface/properties/properties.md) dock:
 
-+++Title
-The <b>Title</b> resting on the top left of the frame. Its visibility of the title can be toggled on or off by using the <b>Title Visible</b> property.
++++ Title
 
-The size of the title can be locked at a minimum screen size so its stays readable when zooming out of the graph. You may do this by checking the 'Frame titles' option in the <b>Information</b> drop down of the [Graph view](../../../../interface/the-graph-view/the-graph-view.md) toolbar.
+The **Title** resting on the top left of the frame. Its visibility of the title can be toggled on or off by using the **Title Visible** property.
 
-![Frames: Title](frame.resources/graph_frames_title.gif "Frames: Title"){width="640px"}
+The size of the title can be locked at a minimum screen size so its stays readable when zooming out of the graph. You may do this by checking the 'Frame titles' option in the **Information** drop down of the [Graph view](../../../../interface/the-graph-view/the-graph-view.md) toolbar.
 
-
+![Frames: Title](frame.resources/graph_frames_title.gif "Frames: Title"){zoomable="yes"}
 
 +++
 
-+++Description
-The <b>Description</b> is an optional, additional piece of text that may be used to annotate the frame's content.
++++ Description
 
-The text can be formatted using HTML tags. This formatting is toggled by clicking the ![](frame.resources/graph-frames_html-markup-button.png) <b>HTML markup</b> button.
+The **Description** is an optional, additional piece of text that may be used to annotate the frame's content.
+
+The text can be formatted using HTML tags. This formatting is toggled by clicking the ![](frame.resources/graph-frames_html-markup-button.png) **HTML markup** button.
 
 Learn more in the Description section below.
 
-![Frames: Description](frame.resources/graph-frames_description.gif "Frames: Description"){width="640px"}
-
-
+![Frames: Description](frame.resources/graph-frames_description.gif "Frames: Description"){zoomable="yes"}
 
 +++
 
-+++Color
-The <b>Frame Color</b> is used to fill the frame in the Graph view. Use the color picker to select any color.
++++ Color
 
-The color's alpha channel control the *opacity* of the frame, where a value of 0 means the frame is fully transparent.
+The **Frame Color** is used to fill the frame in the Graph view. When the frame is created, the color is [set randomly](#random-coloring) by default. 
 
-![Frames: Color](frame.resources/graph-frames_colour.gif "Frames: Color"){width="640px"}
+Use the color picker to edit the color. The color's alpha channel control the *opacity* of the frame, where a value of 0 means the frame is fully transparent.
 
-
+![Frames: Color](frame.resources/graph-frames_colour.gif "Frames: Color"){zoomable="yes"}
 
 +++
 
@@ -194,7 +213,7 @@ A frame can be annotated with a text that will be placed inside the frame. The t
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ### Standard
 
@@ -203,7 +222,7 @@ The <b>Title</b> is shown in a bold font resting on the top left of the frame. T
 Its size can be locked at a minimum screen size so its stays readable when zooming out of the graph. You may do this by checking the 'Frame titles' option in the <b>Information</b> drop down of the [Graph view](../../../../interface/the-graph-view/the-graph-view.md) toolbar.
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![Frame (default description)](frame.resources/graph-frames-descr.png "Frame (default description)"){zoomable="yes"}
 
@@ -213,14 +232,14 @@ Its size can be locked at a minimum screen size so its stays readable when zoomi
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ### HTML formatting
 
-Text can be formatted using HTML tags in the frame's <b>Description</b> property. Formatting must be enabled by using the ![](frame.resources/graph-frames_html-markup-button.png) <b>HTML markup</b> button in that same property.
+Text can be formatted using HTML tags in the frame's **Description** property. Formatting must be enabled by using the ![](frame.resources/graph-frames_html-markup-button.png) **HTML markup** button in that same property.
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![Frame (HTML formatted description)](frame.resources/graph-frames-descr-html.png "Frame (HTML formatted description)"){zoomable="yes"}
 
@@ -231,7 +250,6 @@ Text can be formatted using HTML tags in the frame's <b>Description</b> property
 You may copy and paste this sample in the frame's Description property to test this feature for yourself:
 
 ```
-
 <h2>HTML formatting</h2>
 
 <p>This is a description formatted using <b>HTML markup</b>.</p>
@@ -241,24 +259,23 @@ You may copy and paste this sample in the frame's Description property to test t
 <p><img src="image_filepath">  Images are also supported! <sup>How nice!</sup></p>
 ```
 
-
 Here is a list of useful tags for formatting text:
 
-+++HTML formatting tags
++++ HTML formatting tags
 
-|  |  |
-| --- | --- |
-| Bold | &lt;b&gt;...&lt;/b&gt; |
-| Italic | &lt;i&gt;...&lt;/i&gt; |
-| Color | &lt;font color="#4A567C"&gt;...&lt;/font&gt; |
-| Paragraph | &lt;p&gt;...&lt;/p&gt; |
-| Line break | &lt;br&gt; |
-| Headings | &lt;h1&gt;...&lt;/h1&gt;, &lt;h2&gt;...&lt;/h2&gt;, etc. |
-| Image | &lt;img src="{path\_to\_image}"&gt; |
-| Superscript | &lt;sub&gt;...&lt;/sub&gt; |
-| Unordered list (bullets) | &lt;ul&gt;   &lt;li&gt;...&lt;/li&gt;   &lt;li&gt;...&lt;/li&gt;  &lt;/ul&gt; |
-| Ordered list (numbers) | &lt;ol&gt;   &lt;li&gt;...&lt;/li&gt;   &lt;li&gt;...&lt;/li&gt;  &lt;/ol&gt; |
-| Code | &lt;code&gt;...&lt;/code&gt; |
+|                          |                                             |
+|--------------------------|---------------------------------------------|
+| Bold                     | `<b>...</b>`                                |
+| Italic                   | `<i>...</i>`                                |
+| Color                    | `<font color="#4A567C">...</font>`          |
+| Paragraph                | `<p>...</p>`                                |
+| Line break               | `<br>`                                      |
+| Headings                 | `<h1>...</h1>`, `<h2>...</h2>`, etc.        |
+| Image                    | `<img src="{path_to_image}">`               |
+| Superscript              | `<sub>...</sub>`                            |
+| Unordered list (bullets) | `<ul>   <li>...</li>   <li>...</li>  </ul>` |
+| Ordered list (numbers)   | `<ol>   <li>...</li>   <li>...</li>  </ol>` |
+| Code                     | `<code>...</code>`                          |
 
 
 +++
@@ -269,52 +286,82 @@ An object is considered included in a frame if it meets its inclusion rule. Thes
 
 The yellow symbol in each illustration represents the point or area that needs to be entirely within a frame's bounds for an object to be included in that frame.
 
-+++Nodes
-The <b>center point</b> is used.
++++ Nodes
+
+<table>
+<tr style="border: 0;">
+<td width="75%" style="border: 0;" valign="top">
+
+The **center point** is used.
 
 Badges, connectors and information displayed below the node are all ignored.
 
-Nodes may be of different heights, depending on their number of input or output connectors.
+</td>
+<td width="25%" style="border: 0;" valign="top">
 
-As connectors are displayed or hidden, added or removed, the node's height adjusts from its *center*.
+![Frame inclusion: nodes](frame.resources/frame_inclusion_node.png "Frame inclusion: nodes")
 
-Therefore, the location of a node's center point should not change until it is *deliberately moved*.
+</td>
+</tr>
+</table>
 
-![Frame inclusion: tall nodes](frame.resources/frame_inclusion_node_tall.png "Frame inclusion: tall nodes")
++++ Docked nodes
 
+<table>
+<tr style="border: 0;">
+<td width="60%" style="border: 0;" valign="top">
 
-
-The <b>c</b><b>enter point</b> of the *host* node is used.
+The **center point** of the *host* node is used.
 
 The host node is the node that a node is docked into.
 
 If multiple nodes are docked into a chain, the host node of the last docked node is used for the entire chain.
 
-Badges, connectors and information displayed below the node are all ignored.
+</td>
+<td width="40%" style="border: 0;" valign="top">
 
 ![Frame inclusion: docked nodes](frame.resources/frame_inclusion_node_docked.png "Frame inclusion: docked nodes")
 
-
-
-![Frame inclusion: nodes](frame.resources/frame_inclusion_node.png "Frame inclusion: nodes")
-
-
+</td>
+</tr>
+</table>
 
 +++
 
-+++Dot nodes
-The <b>center point</b> of the Dot is used.
++++ Tall nodes
+
+<table>
+<tr style="border: 0;">
+<td width="80%" style="border: 0;" valign="top">
+
+Nodes may be of different heights, depending on their number of input or output connectors.
+
+As connectors are displayed or hidden, added or removed, the node's height adjusts from its *center*.
+
+</td>
+<td width="20%" style="border: 0;" valign="top">
+
+![Frame inclusion: tall nodes](frame.resources/frame_inclusion_node_tall.png "Frame inclusion: tall nodes")
+
+</td>
+</tr>
+</table>
+
++++
+
++++ Dot nodes
+
+The **center point** of the Dot is used.
 
 Connectors, portal icons and names are all ignored.
 
 ![Frame inclusion: Dot nodes](frame.resources/frame_inclusion_dot.png "Frame inclusion: Dot nodes")
 
-
-
 +++
 
-+++Comments
-The <b>center point</b> of the comment's *bounding box* (yellow outline) is used.
++++ Comments
+
+The **center point** of the comment's *bounding box* (yellow outline) is used.
 
 Parented comments do not follow the inclusion rules for comments.
 
@@ -322,37 +369,29 @@ Instead, the <b>center point</b> of the *parent* node is used.
 
 Badges, connectors and information displayed below the node are all ignored.
 
-
-
 ![Frame inclusion: parented comments](frame.resources/frame_inclusion_comment_parented.png "Frame inclusion: parented comments")
-
-
 
 ![Frame inclusion: comments](frame.resources/frame_inclusion_comment.png "Frame inclusion: comments")
 
-
-
 +++
 
-+++Pins
-The <b>tip</b> of the pin icon is used.
++++ Pins
+
+The **tip** of the pin icon is used.
 
 ![Frame inclusion: navigation pins](frame.resources/frame_inclusion_pin.png "Frame inclusion: navigation pins")
 
-
-
 +++
 
-+++Frames
-The <b>bounding box</b> of the nested frame is used.
++++ Frames
+
+The **bounding box** of the nested frame is used.
 
 This means a nested frame must be entirely within another frame's bounds to be included in the latter.
 
 The title is ignored.
 
 ![Frame inclusion: nested frames](frame.resources/frame_inclusion_frame.png "Frame inclusion: nested frames")
-
-
 
 +++
 
@@ -362,7 +401,7 @@ The title is ignored.
 
 As you make adjustments in your graph, a frame may not be gracefully adjusted to its content anymore. In this case, it is possible to automatically adjust the position and size of the frame so it adjusts to the span of its content, with a padding of one medium grid cell.
 
-To do this, click <b>RMB</b> on the frame's title or header bar – see [Appearance](#appearance) – and select the <b>Fit Size to Content</b> option in the contextual menu.
+To do this, click **RMB** on the frame's title or header bar – see [Appearance](#appearance) – and select the <b>Fit Size to Content</b> option in the contextual menu.
 
 >[!NOTE]
 >
@@ -387,7 +426,7 @@ If no included object can be fit into that space, the frame's height is adjusted
 </tr>
 </table>
 
-+++Example
++++ Example
 ![Frames: Fit size to content (GIF)](frame.resources/graph-frames_fit-size-to-content.gif "Frames: Fit size to content (GIF)"){width="640px"}
 
 
@@ -410,7 +449,7 @@ If an object is not fully enclosed by the frame's bounds but still satisfies its
 >
 > While the <b>Shift</b> key may be pressed or released at any point during the move to trigger or cancel the automatic adjustment of the frame, it *must* be held when completing the move to effectively apply the adjustment.
 
-+++Example
++++ Example
 ![Frames: Auto-expand (GIF)](frame.resources/graph-frames_auto-expand.gif "Frames: Auto-expand (GIF)"){width="640px"}
 
 
