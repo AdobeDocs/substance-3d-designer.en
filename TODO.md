@@ -90,3 +90,8 @@ Microsite for glossary?
 * [ ] Add `.ai` resource page
 * [ ] Update `bitmap-resource` page
 * [ ] Update `vector-graphics` page
+* [ ] Update `resources` page
+
+### Others
+
+* [ ] Update `bitmap` atomic node page to include new parameters
