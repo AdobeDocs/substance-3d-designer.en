@@ -18,7 +18,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Uniform color](uniform-color.resources/comp_uniform_1.png "Atomic node: Uniform color"){width="100%"}
+![Atomic node: Uniform color](../atomic-nodes.resources/comp_uniform.png "Atomic node: Uniform color"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 

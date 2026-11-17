@@ -18,7 +18,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Distance](distance.resources/comp_distance_1.png "Atomic node: Distance"){width="100%"}
+![Atomic node: Distance](../atomic-nodes.resources/comp_distance.png "Atomic node: Distance"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 

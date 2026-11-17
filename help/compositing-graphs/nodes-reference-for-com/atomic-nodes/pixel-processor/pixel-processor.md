@@ -18,7 +18,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Pixel processor](pixel-processor.resources/comp_pixelprocessor_1.png "Atomic node: Pixel processor"){width="100%"}
+![Atomic node: Pixel processor](../atomic-nodes.resources/comp_pixelprocessor.png "Atomic node: Pixel processor"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 

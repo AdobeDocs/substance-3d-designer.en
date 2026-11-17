@@ -18,7 +18,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Emboss](emboss.resources/comp_emboss_1.png "Atomic node: Emboss"){width="100%"}
+![Atomic node: Emboss](../atomic-nodes.resources/comp_emboss.png "Atomic node: Emboss"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 

@@ -7,9 +7,11 @@
 
 ## Additions
 
+* Graph legend
 * Shortcuts: Add touchpad shortcuts for macOS
 * Entry points for Python API documentation on AdobeDocs
 * Examples in 'Documentation pop-up' page
+* Technical issues > Application does not start: Manually install VC Redist on Windows
 * Glossary:
   * HDR
   * Metalness / Metallic
@@ -34,9 +36,6 @@
 ## Changes
 
 * [WIP] Update and complete 'Keyboard shortcuts' page
-
-## Changes
-
 * Restructure [Working with splines](help/learning-tutorials/nodes/working-with-path-and-splines/working-with-path-and-spline-tools.md) to prioritize splines
 
 ## Fixes
@@ -49,17 +48,29 @@
 
 * Before/after component
 
+## Graph redesign
+
+* Function graphs:
+  * Atomic nodes
+  * Category colors
+* FX-Maps
+* Graph view visuals
+* Substance graphs visuals
+* Node finder
+
 ## Learning hub (`learning` branch)
 
-- Understand what blocks downloading SBS files (Asked [here](https://adobe-3di.slack.com/archives/CMF1JGMLY/p1790005804708379))
-- Understand how we can live-test pages without being public-facing or included in ToC
-- Explorer filtering options for list of samples: Microsite? ([Example](https://experienceleague.adobe.com/en/tools/campaign-error-codes))
-- Automate building sample item
-  - Ingest metadata from file (JSON, YAML, ...)
-  - Inline thumbnail (click to enlarge)
-  - Complexity marker in sample items
-- Provide sample authors with SBS validation tool
-- Mention downloadable SBS files from 3D assets (with active subscription)
+- [*] Understand what blocks downloading SBS files (Asked [here](https://adobe-3di.slack.com/archives/CMF1JGMLY/p1790005804708379))
+- [ ] Understand how we can live-test pages without being public-facing or included in ToC
+- [*] Explorer filtering options for list of samples: Microsite? ([Example](https://experienceleague.adobe.com/en/tools/campaign-error-codes)) --> Evaluate having an in-app Library 
+- [*] Automate building sample item
+  - [*] Ingest metadata from file (JSON, YAML, ...) --> Use SBS info (use graph attributes + metadata if present)
+  - [ ] Populate min version from SBS version
+    - [ ] Set up and query reference for SBS version per Designer version
+  - [X] Inline thumbnail (click to enlarge)
+  - [ ] `Beginner-friendly` marker
+- [ ] Provide sample authors with SBS validation tool
+- [ ] Mention downloadable SBS files from 3D assets (with active subscription)
 
 ### Additions
 

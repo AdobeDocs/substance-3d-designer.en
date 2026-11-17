@@ -18,7 +18,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: SVG](svg.resources/comp_svg_1.png "Atomic node: SVG"){width="100%"}
+![Atomic node: SVG](../atomic-nodes.resources/comp_svg.png "Atomic node: SVG"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 

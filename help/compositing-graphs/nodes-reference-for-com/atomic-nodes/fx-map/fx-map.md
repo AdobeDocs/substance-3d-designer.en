@@ -18,7 +18,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: FX-Map](fx-map.resources/fxmap.png "Atomic node: FX-Map"){width="100%"}
+![Atomic node: FX-Map](../atomic-nodes.resources/comp_fxmaps.png "Atomic node: FX-Map"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 

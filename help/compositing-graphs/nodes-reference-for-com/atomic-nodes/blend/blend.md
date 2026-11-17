@@ -18,7 +18,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Blend](blend.resources/comp_blend_1.png "Atomic node: Blend"){width="100%"}
+![Atomic node: Blend](../atomic-nodes.resources/comp_blend.png "Atomic node: Blend"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 
