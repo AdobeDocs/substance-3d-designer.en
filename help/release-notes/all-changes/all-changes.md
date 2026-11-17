@@ -16,6 +16,22 @@ user-guide-title: ""
 
 ## Version 16
 
+### 16.1.0
+
+*(Released November 20th, 2026)*
+
+**Added:**
+
+* &#91;Category&#93; Item
+
+**Fixed:**
+
+* &#91;Category&#93; Item
+
+**Known issues:**
+
+* &#91;Category&#93; Item
+
 ### 16.0.7
 
 *(Released October 8th, 2026)*
