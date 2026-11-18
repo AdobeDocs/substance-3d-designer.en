@@ -1,15 +1,6 @@
 ---
-helpx_url: ""
-breadcrumb-title: ""
-description: Review release notes for Substance 3D Designer version 16.1 to learn about new features, improvements, and bug fixes.
-helpx_creative_field: ""
-helpx_description: Designer > Release Notes > Version 16.1
-helpx_experience_level: ""
-helpx_learn_topic: ""
-helpx_tags: ""
 title: Version 16.1
-user-guide-description: ""
-user-guide-title: ""
+description: Review release notes for Substance 3D Designer version 16.1 to learn about new features, improvements, and bug fixes.
 ---
 
 # Version 16.1
@@ -20,7 +11,6 @@ This 16.1 version brings a brand-new graph design for better readability, a nati
 
 <img src="./version-16-1.resources/version-16-1-banner.png" alt="Substance 3D Designer version 16.1 banner" style="margin-top: 32px; margin-bottom: 32px">
 
-<a name="new-graph-design"></a>
 
 ## New graph design
 
@@ -28,7 +18,7 @@ The graph is at the heart of every Designer workflow, and it just got a fresh ne
 
 Nodes, connectors and colors have been redesigned to make graphs **easier to read**, whether you are a seasoned user navigating large graphs or just getting started with Designer. Building materials has never felt this good.
 
-<img style="display: block; margin: auto; margin-top: 32px; margin-bottom: 32px" src="./version-16-1.resources/version-16-1-graph-before-after.png" alt="Graph design in Designer 16.0 and 16.1" />
+<img class="modal-image" style="display: block; margin: auto; margin-top: 32px; margin-bottom: 32px" src="./version-16-1.resources/version-16-1-graph-before-after.png" alt="Graph design in Designer 16.0 and 16.1" />
 
 ### A modernized look
 
@@ -40,16 +30,16 @@ Nodes, connectors and colors have been redesigned to make graphs **easier to rea
 
 The new design applies to all graph types: Substance graphs, function graphs and FX-Map graphs.
 
-<table style="margin-top: 32px; margin-bottom: 32px">
+<table style="margin-top: 32px; margin-bottom: 32px; table-layout: fixed">
     <tr style="border: 0">
-        <td style="width: 33%; border: 0">
-            <img src="./version-16-1.resources/version-16-1-graph-substance.png" alt="New design for Substance graphs" /><br><i>Substance graph</i>
+        <td style="border: 0">
+            <img class="modal-image" src="./version-16-1.resources/version-16-1-graph-substance.png" alt="New design for Substance graphs" /><br><i>Substance graph</i>
         </td>
-        <td style="width: 33%; border: 0">
-            <img src="./version-16-1.resources/version-16-1-graph-function.png" alt="New design for function graphs" /><br><i>Function graph</i>
+        <td style="border: 0">
+            <img class="modal-image" src="./version-16-1.resources/version-16-1-graph-function.png" alt="New design for function graphs" /><br><i>Function graph</i>
         </td>
-        <td style="width: 33%; border: 0">
-            <img src="./version-16-1.resources/version-16-1-graph-fxmap.png" alt="New design for FX-Map graphs" /><br><i>FX-Map graph</i>
+        <td style="border: 0">
+            <img class="modal-image" src="./version-16-1.resources/version-16-1-graph-fxmap.png" alt="New design for FX-Map graphs" /><br><i>FX-Map graph</i>
         </td>
     </tr>
 </table>
@@ -68,8 +58,6 @@ A few quality of life improvements also make day-to-day graph editing faster:
 </ul>
 
 
-<a name="materialx-export"></a>
-
 ## MaterialX export
 
 [MaterialX](https://materialx.org/) is an open standard for representing rich material and look-development content, widely supported across DCCs, game engines and renderers, and portable through USD.
@@ -82,7 +70,7 @@ Following the [OpenPBR support introduced in Designer 16.0](../version-16-0/vers
 
 <table style="border: none">
     <tr style="vertical-align: top; border: 0">
-        <td style="border: 0">
+        <td width="50%" style="border: 0">
             <p>Right-click a Substance graph in the Explorer and select <b>Export as MaterialX</b>, or open the new <b>MaterialX</b> tab in the <a href="../../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md">Export outputs</a> window.</p>
             <p>Designer generates a <code>.mtlx</code> file along with all the textures of the graph:</p>
             <ul>
@@ -91,8 +79,8 @@ Following the [OpenPBR support introduced in Designer 16.0](../version-16-0/vers
                 <li><b>Displacement</b> is supported.</li>
             </ul>
         </td>
-        <td style="text-align: right; width: 50%; margin-left: 32px; border: 0">
-            <img src="./version-16-1.resources/version-16-1-materialx-export-tab.png" alt="Export as MaterialX in the Explorer contextual menu" />
+        <td width="50%" style="text-align: right; margin-left: 32px; border: 0">
+            <img class="modal-image" src="./version-16-1.resources/version-16-1-materialx-export-tab.png" alt="Export as MaterialX in the Explorer contextual menu" />
         </td>
     </tr>
 </table>
@@ -101,7 +89,6 @@ Following the [OpenPBR support introduced in Designer 16.0](../version-16-0/vers
 >
 >To make room for the new tab, the existing tabs of the Export outputs window have been renamed: **From graph** is now **Textures**, and **Batch** is now **Batch textures**.
 
-<a name="illustrator-import"></a>
 
 ## Illustrator files import
 
@@ -109,24 +96,22 @@ Bring your vector artwork straight into Designer! Adobe Illustrator files (`.ai`
 
 Logos, decals, labels, patterns... Keep designing in Illustrator, and reuse your artwork as the starting point for endless material variations.
 
-
-
 ### Linking Illustrator files
 
 <table style="border: none">
     <tr style="vertical-align: top; border: 0">
-        <td style="border: 0">
+        <td width="60%" style="border: 0">
             <p><a href="../../resources/importing-linking-and-new/importing-linking-and-new-resources.md#linked-resources">Link</a> an <code>.ai</code> file through <b>Link > Illustrator file</b> in the Explorer, or simply drag and drop it in the Explorer or in the graph.</p>
             <p>If the file contains several artboards, the <b>Select images</b> dialog lets you pick the ones you need. Each artboard becomes a resource of its own, nested under its <code>.ai</code> file in the Explorer, the same way layers of Photoshop documents now are.</p>
             <p>The <b>Show Layers in Photoshop Documents</b> setting now applies to Illustrator artboards as well.</p>
         </td>
-        <td style="text-align: right; width: 35%; margin-left: 32px; border: 0">
-            <img src="./version-16-1.resources/version-16-1-illustrator-explorer.png" alt="Illustrator artboards in the Explorer" />
+        <td width="40%" style="text-align: right; margin-left: 32px; border: 0">
+            <img class="modal-image" src="./version-16-1.resources/version-16-1-illustrator-explorer.png" alt="Illustrator artboards in the Explorer" />
         </td>
     </tr>
 </table>
 
-<img style="display: block; margin: auto; margin-top: 32px; margin-bottom: 32px" src="./version-16-1.resources/version-16-1-illustrator-select-artboards.png" alt="Select images dialog listing the artboards of an Illustrator file" />
+<img class="modal-image" style="display: block; margin: auto; margin-top: 32px; margin-bottom: 32px" src="./version-16-1.resources/version-16-1-illustrator-select-artboards.png" alt="Select images dialog listing the artboards of an Illustrator file" />
 
 ### Using artboards in graphs
 
@@ -138,28 +123,27 @@ As the `.ai` file is linked, changes saved in Illustrator are **reloaded automat
 >
 >Illustrator files import is available on Windows and macOS only.
 
-<a name="bitmap-resizing"></a>
 
 ## Bitmap resizing options
 
 Bitmaps rarely match the size of your graph. The [Bitmap](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) node now gives you full control over how a bitmap is fitted into its output, so logos, decals and other non-square images keep their proportions.
 
-<table style="margin-top: 32px; margin-bottom: 32px">
+<table style="margin-top: 32px; margin-bottom: 32px; table-layout: fixed">
     <tr style="border: 0">
-        <td style="width: 33%; border: 0">
-            <img src="./version-16-1.resources/version-16-1-bitmap-stretch.png" alt="Bitmap node: Stretch resize mode" /><br><i>Stretch</i>
+        <td style="border: 0">
+            <img class="modal-image" src="./version-16-1.resources/version-16-1-bitmap-stretch.png" alt="Bitmap node: Stretch resize mode" /><br><i>Stretch</i>
         </td>
-        <td style="width: 33%; border: 0">
-            <img src="./version-16-1.resources/version-16-1-bitmap-keep-aspect-ratio.png" alt="Bitmap node: Keep aspect ratio resize mode" /><br><i>Keep aspect ratio</i>
+        <td style="border: 0">
+            <img class="modal-image" src="./version-16-1.resources/version-16-1-bitmap-keep-aspect-ratio.png" alt="Bitmap node: Keep aspect ratio resize mode" /><br><i>Keep aspect ratio</i>
         </td>
-        <td style="width: 33%; border: 0">
-            <img src="./version-16-1.resources/version-16-1-bitmap-no-resize.png" alt="Bitmap node: No resize mode" /><br><i>No resize</i>
+        <td style="border: 0">
+            <img class="modal-image" src="./version-16-1.resources/version-16-1-bitmap-no-resize.png" alt="Bitmap node: No resize mode" /><br><i>No resize</i>
         </td>
     </tr>
 </table>
 <table style="border: none">
     <tr style="vertical-align: top; border: 0">
-        <td style="border: 0">
+        <td width="60%" style="border: 0">
             <p>New parameters are available on the Bitmap node:</p>
             <ul>
                 <li><b>Resize mode</b> controls how the bitmap is sized inside the output: <i>Stretch</i> fills the output entirely (previous behavior and default), <i>Keep aspect ratio</i> scales the bitmap to fit while preserving its proportions, and <i>No resize</i> keeps the bitmap at its original size.</li>
@@ -168,18 +152,16 @@ Bitmaps rarely match the size of your graph. The [Bitmap](../../compositing-grap
             </ul>
             <p>The <b>Resize method</b> parameter still lets you choose between <i>Smooth</i> and <i>Nearest</i> filtering, and is disabled when no resizing occurs.</p>
         </td>
-        <td style="text-align: right; width: 45%; margin-left: 32px; border: 0">
-            <img src="./version-16-1.resources/version-16-1-fabric.png" alt="Fabrics" />
+        <td width="40%" style="text-align: right; margin-left: 32px; border: 0">
+            <img class="modal-image" src="./version-16-1.resources/version-16-1-fabric.png" alt="Fabrics" />
         </td>
     </tr>
 </table>
-
 
 >[!NOTE]
 >
 >Bitmap nodes created from Photoshop layers and Illustrator artboards now use the power of two resolution that matches the native resolution of the layer or artboard, as it is already the case for other bitmaps.
 
-<a name="other-changes"></a>
 
 ## Other changes
 
@@ -191,7 +173,6 @@ The [vector editing tools](../../resources/vector-graphics-svg-res/vector-editin
 
 Graph icons are now generated with the new 3D View renderer for more accurate previews, and hovering the icon in the Properties shows a larger preview.
 
-<a name="release-notes"></a>
 
 ## Release notes
 
