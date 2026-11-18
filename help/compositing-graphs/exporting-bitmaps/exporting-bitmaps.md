@@ -54,7 +54,7 @@ In the [Explorer](../../interface/the-explorer-window/the-explorer-window.md) wi
 </td>
 <td style="border: 0;" valign="top">
 
-In the [Graph View](../../interface/the-graph-view/the-graph-view.md), by clicking the Tools button ![](exporting-bitmaps.resources/image2019-9-17-14-44-17.png) and choosing **"Export Outputs..."**
+In the [Graph View](../../interface/the-graph-view/the-graph-view.md), by clicking the Tools button ![](exporting-bitmaps.resources/tools-button.png) and choosing **"Export Outputs..."**
 
 ![](exporting-bitmaps.resources/export-graph.gif)
 
