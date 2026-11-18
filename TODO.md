@@ -56,10 +56,11 @@
 ### Graph redesign
 
 * [ ] Function graphs:
-  * [ ] Atomic nodes
+  * [X] Atomic nodes
   * [ ] Category colors
 * [ ] FX-Maps
 * [ ] Graph view visuals
+* [ ] Graph items
 * [ ] Substance graphs visuals
 * [ ] Node finder
 
@@ -92,6 +93,13 @@ Microsite for glossary?
 * [ ] Update `vector-graphics` page
 * [ ] Update `resources` page
 
+### MaterialX export
+
+* [X] Add `export-materialx` page
+* [ ] Update `exporting-bitmaps` page
+* [X] Update `glossary` page
+
 ### Others
 
 * [ ] Update `bitmap` atomic node page to include new parameters
+* [ ] Update `frame` page with new modifier to ignore frames in marquee selection
