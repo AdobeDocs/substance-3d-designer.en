@@ -22,10 +22,6 @@ This page describes how inheritance is applied in [Substance graphs](../../compo
 
 All nodes in a Substance graph can *inherit* the value of some parameters from a source. Inheritance means that changing the value in the source will *carry out that change* across all nodes which inherit from it. This is one of the fundamental concepts underpinning Substance 3D Designer’s power in generating parametric assets.
 
->[!NOTE]
->
-> An annotated project file demonstrating inheritance is available in the [Sample Substance graphs](../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) section of this documentation.
-
 ### Inheritance methods
 
 <table>
@@ -212,51 +208,43 @@ The other inputs which are set to *Relative to parent* will inherit the same Bas
 Here are some examples covering different cases of inheritance, and the interplay of the inheritance methods set in the following actors, from top to bottom:
 
 1. Application
-1. Host graph
-1. Instance node in host graph
-1. Sub-graph – i.e., the graph referenced by the instance node
-1. Nodes in sub-graph
+2. Host graph
+3. Instance node in host graph
+4. Sub-graph – i.e., the graph referenced by the instance node
+5. Nodes in sub-graph
 
 The *inheritance method* set for an actor is displayed in orange just above it. The *flow of inheritance* to its source is displayed with orange lines.
 
 Letters represent *separate sets* of Base parameters, and should help follow what data is inherited by which actor.
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
++++ Example A
 
-**Example A**
+![Inheritance diagram A](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-a.png "Inheritance diagram A"){zoomable="yes" align="center" width="60%"}
 
-![Inheritance diagram A](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-a.png "Inheritance diagram A"){zoomable="yes"}
++++
 
-</td>
-<td style="border: 0;" valign="top">
++++ Example B
 
-**Example B**
+![Inheritance diagram B](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-b.png "Inheritance diagram B"){zoomable="yes" align="center" width="60%"}
 
-![Inheritance diagram B](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-b.png "Inheritance diagram B"){zoomable="yes"}
++++
 
-</td>
-</tr>
-</table>
++++ Example C
 
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
+![Inheritance diagram C](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-c.png "Inheritance diagram C"){zoomable="yes" align="center" width="60%"}
 
-**Example C**
++++
 
-![Inheritance diagram C](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-c.png "Inheritance diagram C"){zoomable="yes"}
++++ Example D
 
-</td>
-<td style="border: 0;" valign="top">
+![Inheritance diagram D](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-d.png "Inheritance diagram D"){zoomable="yes" align="center" width="60%"}
 
-**Example D**
++++
 
-![Inheritance diagram D](inheritance-in-substance-compositing-graphs.resources/inheritance-schematic-d.png "Inheritance diagram D"){zoomable="yes"}
+## Sample project
 
-</td>
-</tr>
+<table style="border: 0">
+{{sample-inheritance}}
 </table>
 
 ## Troubleshooting inheritance issues
@@ -283,7 +271,7 @@ Now you can go up the node chain in the graph and try to find the *first node* w
 
 If nothing is amiss and the node is an instance node, you need to go deeper and open the graph referenced by that instance node. Repeat the process starting from the graph’s Output nodes and going upstream.
 
-### A COMMON EXAMPLE
+### A common example
 
 In particular, the *Primary input* concept is easily *overlooked* and can result in inheritance issues.
 

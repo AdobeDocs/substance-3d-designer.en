@@ -26,10 +26,6 @@ Using instances make a graph reusable many times in one or more graphs, even acr
 
 Any time you are duplicating a chain of nodes in Designer, you could probably split that chain into a subgraph to make it easier to reuse and update.
 
->[!NOTE]
->
-> A project file demonstrating a simple setup of a sub-graph for a *custom* filter is available in the [Sample Substance graphs](../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) section of this documentation.
-
 ### How do you create a graph instance?
 
 Drag a graph A from the Explorer into another graph B to create an <b>instance node</b> referencing graph A.
@@ -71,3 +67,9 @@ Right-click on the node to open its contextual menu and select the **Load packag
 > **Atomic nodes**
 > 
 > *Atomic* nodes are implemented directly through code in the Substance engine and are *not* instances of graphs, hence the name atomic: they are the *smallest building blocks* for *all* the other nodes in [Substance graphs](../../../compositing-graphs/substance-compositing-graphs.md).
+
+### Sample project
+
+<table style="border: 0">
+{{sample-filters}}
+</table>

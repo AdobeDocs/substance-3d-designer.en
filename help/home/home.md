@@ -72,7 +72,6 @@ If you have any question that is not answered in this manual, feel free to ask o
 * [Publishing Substance 3D asset files (SBSAR)](../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)
 * [Exporting bitmaps](../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)
 * [Exporting PSD files](../compositing-graphs/exporting-psd-files/exporting-psd-files.md)
-* [Sample Substance graphs](../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md)
 * [Warnings in Substance graphs](../compositing-graphs/warnings-compositing-gra/warnings-in-substance-compositing-graphs.md)
 * [Nodes reference for Substance graphs](../compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md)
 

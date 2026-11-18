@@ -35,6 +35,8 @@ Filters are one of the most used major categories. Apart from the [Atomic nodes]
 * [Transforms](../../../../compositing-graphs/nodes-reference-for-com/node-library/filters/transforms/transforms.md)  
   Advanced (mathematical) 2D-space transformation operations.
 
->[!NOTE]
->
-> A project file demonstrating a simple setup for a *custom* filter is available in the [Sample Substance compositing graphs](../../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) section of this documentation.
+## Sample project for custom filters
+
+<table style="border: 0">
+{{sample-filters}}
+</table>

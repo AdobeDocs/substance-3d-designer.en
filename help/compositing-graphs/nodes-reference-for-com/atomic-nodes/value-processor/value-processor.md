@@ -45,8 +45,9 @@ It is comparable to a [Pixel processor](../../../../compositing-graphs/nodes-ref
 >[!TIP]
 >
 > This node is a good starting point for learning about [Substance function graphs](../../../../function-graphs/the-function-graph/the-function-graph.md).
-> 
 > Also consider that working with this type of graph and performing mathematical operations is mandatory for getting anything out of this node.
+> 
+> The [Pixel processor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md) node page provides useful sample projects to work with functions graphs.
 
 
 ## Parameters

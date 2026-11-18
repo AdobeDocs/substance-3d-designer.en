@@ -49,14 +49,12 @@ The Pixel Processor is similar to the [Value processor](../../../../compositing-
 
 For anybody used to creating [shader](../../../../learning-tutorials/essentials/glossary/glossary.md#shader) functions in node-based editors, the Pixel processor should offer a familiar environment.
 
-
 >[!TIP]
 >
-> An annotated project file demonstrating simple uses of the Pixel processor node is available in the [Sample Substance graphs](../../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) section of this documentation.
-> 
-> The [Value processor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md) node is a good starting point for learning about [Substance function graphs](../../../../function-graphs/the-function-graph/the-function-graph.md).
-> 
-> Also consider that working with this type of graph and performing mathematical operations is mandatory for getting anything out of this node.
+> See the [Sample projects](#sample-projects) section below for getting started with Pixel processors and [Substance function graphs](../../../../function-graphs/the-function-graph/the-function-graph.md).
+> Working with this type of graph and performing mathematical operations is mandatory for getting anything out of this node.
+>
+> The [Value processor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md) node is also a good starting point for learning about .
 > 
 > We also recommend being familiar with the concept of [UVs](../../../../learning-tutorials/essentials/glossary/glossary.md#uv), [texture sampling](../../../../learning-tutorials/essentials/glossary/glossary.md#texture-sampling) and vectors.
 
@@ -78,3 +76,11 @@ For anybody used to creating [shader](../../../../learning-tutorials/essentials/
 ## Examples
 
 *Coming soon.*
+
+
+## Sample projects
+
+<table style="border: 0">
+{{sample-pixel-processor}}
+{{sample-functions-in-sbs-graphs}}
+</table>

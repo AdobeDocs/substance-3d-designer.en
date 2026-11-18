@@ -112,7 +112,6 @@ nudge: true
   + [Publishing Substance 3D asset files - SBSAR](/help/compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)
   + [Exporting bitmaps](/help/compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)
   + [Exporting PSD files](/help/compositing-graphs/exporting-psd-files/exporting-psd-files.md)
-  + [Sample Substance graphs](/help/compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md)
   + [Warnings in Substance graphs](/help/compositing-graphs/warnings-compositing-gra/warnings-in-substance-compositing-graphs.md)
   + Nodes reference for Substance graphs{#nodes-reference-for-substance-graphs}
     + [Nodes reference for Substance graphs](/help/compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md)
@@ -641,7 +640,6 @@ nudge: true
       + [Using the Sampler nodes](/help/function-graphs/fxmaps/using-functions-in-fxmaps/using-the-sampler-nodes/using-the-sampler-nodes.md)
       + [Using the Set/Sequence nodes](/help/function-graphs/fxmaps/using-functions-in-fxmaps/using-the-set-sequence/using-the-set-sequence-nodes.md)
   + [Warnings in Substance function graphs](/help/function-graphs/warnings-function-graphs/warnings-in-function-graphs.md)
-  + [Sample Substance function graphs](/help/function-graphs/sample-function-graphs/sample-function-graphs.md)
   + Nodes reference for Substance function graphs{#nodes-reference-for-substance-function-graphs}
     + [Nodes reference for Substance function graphs](/help/function-graphs/nodes-reference-for-fun/nodes-reference-for-function-graphs.md)
     + [Function nodes overview](/help/function-graphs/nodes-reference-for-fun/function-nodes-overview/function-nodes-overview.md)
