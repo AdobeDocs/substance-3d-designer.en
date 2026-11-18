@@ -14,9 +14,10 @@ user-guide-title: ""
 
 # Resources
 
-Resources are the content of Substance 3D Designer's packages. They are used to build, generate and preview material and texture data.
+Resources are the content of Substance 3D Designer's packages.
 
-The method used to create or import resources differ between types, you can read the dedicated page about [Linking, Importing and New resources](../resources/importing-linking-and-new/importing-linking-and-new-resources.md) to better understand this.
+The method used to create or import resources differ across types.  
+Go to the dedicated page to learn more: [Linking, Importing and New resources](../resources/importing-linking-and-new/importing-linking-and-new-resources.md)
 
 
 ## Resource types
@@ -25,7 +26,7 @@ The method used to create or import resources differ between types, you can read
 <tr style="border: 0;">
 <td width="16.67%" style="border: 0;" valign="top">
 
-![](resources.resources/graph-5.png)
+![icon-graph-2-dark.png](../assets/icons/icon-graph-2-dark.png)
 
 </td>
 <td width="100.00%" style="border: 0;" valign="top">
@@ -45,14 +46,14 @@ Graph resources are the main resources created inside Designer. Each have their 
 <tr style="border: 0;">
 <td width="16.67%" style="border: 0;" valign="top">
 
-![](resources.resources/folder-4.png)
+![icon-resource-3d-scene-dark.png](../assets/icons/icon-resource-3d-scene-dark.png)
 
 </td>
 <td width="100.00%" style="border: 0;" valign="top">
 
-**Non-graphs**
+**Supported resources**
 
-Non graph resources are usually helper resources used as additional data in graphs, or to help visualize results from graphs. The following types exist, each have a subpage in this section of the docs:
+Supported resources include file types that can be used directly in Designer by being fed into or connected to graphs.  
 
 * [Bitmap](bitmap-resource/bitmap-resource.md)
 * [Vector graphics (SVG)](vector-graphics-svg-res/vector-graphics-svg-resource.md)
@@ -67,14 +68,14 @@ Non graph resources are usually helper resources used as additional data in grap
 <tr style="border: 0;">
 <td width="16.67%" style="border: 0;" valign="top">
 
-![](resources.resources/folder-4.png)
+![resources-ps-ai.png](resources.resources/resources-ps-ai.png)
 
 </td>
 <td width="100.00%" style="border: 0;" valign="top">
 
-**File types that can be imported**
+**Extracted resources**
 
-Text
+These file types cannot be used directly in Designer, but their contents can be extracted into resources that can be used.
 
 * [Photoshop files (PSD)](psd-resource/psd-resource.md)
 * [Illustrator files (AI)](ai-artboard-resource/ai-artboard-resource.md)
@@ -88,14 +89,15 @@ Text
 <tr style="border: 0;">
 <td width="16.67%" style="border: 0;" valign="top">
 
-![](resources.resources/folder-4.png)
+![icon-resource-generic-dark.png](../assets/icons/icon-resource-generic-dark.png)
 
 </td>
 <td width="100.00%" style="border: 0;" valign="top">
 
 **Generic resources**
 
-Text
+Any file can be linked to a package as a generic resource that can be referenced and tracked as a relevant part of your project.  
+Generic resources cannot be viewed, edited or used in Designer.
 
 </td>
 </tr>
