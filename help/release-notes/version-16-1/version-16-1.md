@@ -89,6 +89,9 @@ Following the [OpenPBR support introduced in Designer 16.0](../version-16-0/vers
 >
 >To make room for the new tab, the existing tabs of the Export outputs window have been renamed: **From graph** is now **Textures**, and **Batch** is now **Batch textures**.
 
+<img class="modal-image" src="./version-16-1.resources/version-16-1-materialx-comp.png" alt="Materials exported from Designer as MaterialX and rendered in other applications" />
+<i>OpenPBR material rendered in Designer, exported as a .matx file and then rendered in Autodesk Maya with Arnold.</i>
+
 
 ## Illustrator files import
 
