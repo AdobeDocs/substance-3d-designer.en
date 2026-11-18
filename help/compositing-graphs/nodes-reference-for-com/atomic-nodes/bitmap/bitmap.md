@@ -45,7 +45,6 @@ There are a few ways to create this node, and all of them require you to underst
 
 You can either create the node from scratch, or by dropping a [bitmap](../../../../learning-tutorials/essentials/glossary/glossary.md#b) in a supported format into the Graph view.
 
-
 >[!TIP]
 >
 > Generated or imported 8-bit bitmaps can be painted using the [bitmap painting tools](../../../../resources/bitmap-resource/bitmap-painting-tools/bitmap-painting-tools.md) in the [2D view](../../../../interface/2d-view/2d-view.md) dock.
@@ -64,15 +63,40 @@ You can either create the node from scratch, or by dropping a [bitmap](../../../
 
 |  |  |
 | --- | --- |
-| <b>Color mode</b> *Boolean* | Determines the output type of the node, to either return in color or grayscale. |
-| <b>PKG resource path</b> *String* | Path to the [Bitmap resource](../../../../resources/bitmap-resource/bitmap-resource.md) being referenced by the node.   It is recommended not to type manually but either copy a resource from the explorer and paste it in the parameter text field, or drag-and-drop a bitmap resource directly from the [Explorer](../../../../interface/the-explorer-window/the-explorer-window.md) onto the Bitmap node in the graph.. |
-| <b>Resize method</b> *Integer* | The resampling method to use when up or downscaling a bitmap:<ul data-preserve-html="true"> <li data-preserve-html="true"><i>Smooth stretch:</i> Apply [bilinear filtering](../../../../learning-tutorials/essentials/glossary/glossary.md#b) to interpolate over the source pixels of the stretched image.</li> <li data-preserve-html="true"><i>Nearest stretch:</i> Stretch the image and use the color of the nearest source pixel as is.</li> </ul> |
+|  <b>Color mode</b><br>Boolean | Determines the output type of the node, to either return in color or grayscale. |
+|  <b>PKG resource path</b><br>String | Path to the [Bitmap resource](../../../../resources/bitmap-resource/bitmap-resource.md) being referenced by the node.   It is recommended not to type manually but either copy a resource from the explorer and paste it in the parameter text field, or drag-and-drop a bitmap resource directly from the [Explorer](../../../../interface/the-explorer-window/the-explorer-window.md) onto the Bitmap node in the graph.. |
+|  <b>Resize mode</b><br>Integer | Controls how the bitmap is sized inside the output canvas:<ul><li><b>Stretch:</b> Stretch the bitmap to fill the canvas entirely.</li><li><b>Keep aspect ratio:</b> Scale the image to fit the canvas while preserving the original aspect ratio.</li><li><b>No resize:</b> Do not scale the bitmap. This crops the bitmap if it is larger than the canvas.</li></ul> |
+|  <b>Resize method</b><br>Integer | The method of filtering the bitmap when resized:<ul><li><b>Smooth:</b> Applies bilinear filtering to interpolate pixels with their neighbors, for a smoother yet blurrier look.</li><li><b>Nearest:</b> Applies the value from the closest pixel as-is, resulting in a crisper yet aliased look.</li></ul> |
+|  <b>Alignment</b><br>Integer | The method of positioning the bitmap in the output canvas when it does not fill it:<ul><li><b>Centered:</b> Align the bitmap to the center of the output canvas</li><li><b>Top left:</b> Align the bitmap to the upper left corner of the output canvas</li></ul><i>Note:</i> This parameter is ignored when <b>Resize mode</b> is set to <code>Stretch</code>. |
+|  <b>Padding color</b><br>Float4 | The color used to fill empty space when the bitmap does not cover the entire output.<br><br><i>Note:</i> This parameter is ignored when <b>Resize mode</b> is set to <code>Stretch</code>. |
 
-## Bitmap painting tools
+
+## Additional features
+
+### Bitmap painting tools
 
 Bitmaps can be edited in Designer. Learn more about the editing tools in [this section](../../../../resources/bitmap-resource/bitmap-painting-tools/bitmap-painting-tools.md).
+
+### UDIM context
+
+When working in a Substance graph in a UDIM context, Bitmap nodes referencing bitmap resources set up as UDIM templates will automatically select the correct image for the current UDIM tile.
 
 
 ## Examples
 
-*Coming soon.*
+<table style="table-layout:fixed">
+    <tr style="border: 0;">
+        <td style="border: 0;">
+            <img src="bitmap.resources/bitmap-stretch.png" class="modal-image" alt="Resize mode: Stretch" />
+            <i>Resize mode: Stretch</i>
+        </td>
+        <td style="border: 0;">
+            <img src="bitmap.resources/bitmap-keep-aspect-ratio.png" class="modal-image" alt="Resize mode: Keep aspect ratio" />
+            <i>Resize mode: Keep aspect ratio</i>
+        </td>
+        <td style="border: 0;">
+            <img src="bitmap.resources/bitmap-no-resize.png" class="modal-image" alt="Resize mode: No resize" />
+            <i>Resize mode: No resize</i>
+        </td>
+    </tr>
+</table>

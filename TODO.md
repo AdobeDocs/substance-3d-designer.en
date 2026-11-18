@@ -55,13 +55,15 @@
 
 ### Graph redesign
 
-* [ ] Function graphs:
+* [ ] Compositing graphs
   * [X] Atomic nodes
+  * [ ] Related pages
+* [ ] Function graphs:
+  * [ ] Atomic nodes
   * [ ] Category colors
 * [ ] FX-Maps
 * [ ] Graph view visuals
 * [ ] Graph items
-* [ ] Substance graphs visuals
 * [ ] Node finder
 
 ### Learning hub (`learning` branch)
@@ -96,10 +98,12 @@ Microsite for glossary?
 ### MaterialX export
 
 * [X] Add `export-materialx` page
-* [ ] Update `exporting-bitmaps` page
+* [X] Update `exporting-bitmaps` page
 * [X] Update `glossary` page
 
 ### Others
 
-* [ ] Update `bitmap` atomic node page to include new parameters
+* [X] Update `bitmap` atomic node page to include new parameters
 * [ ] Update `frame` page with new modifier to ignore frames in marquee selection
+* [ ] Add links to new content in `version-16-1` page
+* [ ] New option in Preferences for random frame color
