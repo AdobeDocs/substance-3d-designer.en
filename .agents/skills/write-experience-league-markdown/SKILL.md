@@ -50,10 +50,9 @@ either fails lint/link-check CI or renders incorrectly on the live site.
   target `.md` file: `[Overview](../../overview.md)`.
 * External references must be **absolute** URLs.
 * Anchors into another page's headings/spans: append `#anchor-id`, e.g.
-  `[Mesh](../../glossary/glossary.md#mesh)`.
+  `[loading 3D scenes](../../working-with-3d-scenes/working-with-3d-scenes.md#loading-a-scene)`.
 * In-page anchors are declared either as a heading (auto-slugged) or an
-  explicit `<span id="anchor-id"></span>` (HTML) / `{: #anchor-id}` (Markdown) immediately before the term —
-  see `help/glossary/glossary.md` for the pattern used throughout this repo.
+  explicit `<span id="anchor-id"></span>` (HTML) / `{: #anchor-id}` (Markdown) immediately before the term.
 * `TOC.md` section anchors use `{#section-id}` syntax after a heading/list
   label, e.g. `Getting started{#getting-started}`.
 

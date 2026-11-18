@@ -159,7 +159,7 @@ For custom 3D scenes, go to the [Working with 3D scenes](../../learning-tutorial
 
 ## Change shader properties
 
-There are a few different [shaders](../../learning-tutorials/essentials/glossary/glossary.md#shader) available by default in Designer, and each shader has options beyond just texture channels. They can be configured individually.
+There are a few different [shaders](../../learning-tutorials/essentials/glossary/glossary.md#s) available by default in Designer, and each shader has options beyond just texture channels. They can be configured individually.
 
 Keep in mind shaders are different across Designer's [3D renderers](../../interface/3d-view/3d-renderers/3d-renderers.md) and only settings marked with a 'Common' label will carry over when switching renderers.
 
@@ -296,7 +296,7 @@ The 'Materials' menu features a list of all materials assigned to a mesh in the 
 
 <b>Edit</b> - Edit settings of the current material in the Properties window.
 
-<b>Shaders list</b> - All [shaders](../../learning-tutorials/essentials/glossary/glossary.md#shader) available for the current [3D renderer](../../interface/3d-view/3d-renderers/3d-renderers.md).
+<b>Shaders list</b> - All [shaders](../../learning-tutorials/essentials/glossary/glossary.md#s) available for the current [3D renderer](../../interface/3d-view/3d-renderers/3d-renderers.md).
 
 <b>Load Definition...: </b>(OpenGL renderer only) Lets you load your own custom [GLSLFX shader.](../../interface/3d-view/glslfx-shaders/glslfx-shaders.md) The shader is added into the list above.
 
@@ -556,7 +556,7 @@ The <b>Display</b> toolbar, which is located at the *bottom* of the <b>3D View</
 <table style="margin-top: 32px; margin-bottom: 32px">
     <tr style="border: 0; vertical-align: top">
         <td style="border: 0">
-            <p>You can display different <a href="../../glossary/glossary.md#aov">AOVs</a> using the <img src="./3d-view.resources/aov/aov-icon.png" alt="3D render AOVs icon" style="padding-left: 5px; padding-right: 5px" /> <b>3D render AOVs</b> button.</p>
+            <p>You can display different <a href="../../glossary/glossary.md#a">AOVs</a> using the <img src="./3d-view.resources/aov/aov-icon.png" alt="3D render AOVs icon" style="padding-left: 5px; padding-right: 5px" /> <b>3D render AOVs</b> button.</p>
             <p>AOVs let you inspect mesh and material information in isolation for focused work and debugging.</p>
             <p>Some AOVs include <i>HDR values</i> that are clamped to 1 (pure white) or 0 (pure black) in the viewport.<br>To inspect the full range of values, you can export a 3D render of the AOV to an image file format that supports HDR values, such as <code>.exr</code>.<br>Use the <code>Camera > Save render...</code> menu option to export the current AOV.</p>
             <p><i>Note:</i> AOVs are only available when using the Rasterizer and GPU Pathtracer <a href="./3d-renderers/3d-renderers.md">3D renderers</a>.</p>

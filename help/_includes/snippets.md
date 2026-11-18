@@ -57,7 +57,7 @@
     </td>
     <td style="border: 0">
         <h3>Ornate fabric</h3>
-        <p>This project used in our <a href="../getting-started/getting-started.md">'Getting started' tutorial series</a> demonstrates how to create a fabric material with an ornate pattern using various techniques.<br>The pattern is built in a <a href="/help/learning-tutorials/essentials/glossary/glossary.md#subgraph">subgraph</a>.</p>
+        <p>This project used in our <a href="../getting-started/getting-started.md">'Getting started' tutorial series</a> demonstrates how to create a fabric material with an ornate pattern using various techniques.<br>The pattern is built in a <a href="/help/learning-tutorials/essentials/glossary/glossary.md#s">subgraph</a>.</p>
         <p><i>Minimum version: 13.0.0</i></p>
     </td>
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
@@ -73,7 +73,7 @@
     </td>
     <td style="border: 0">
         <h3>Inheritance</h3>
-        <p>This project demonstrates the <a href="/help/learning-tutorials/essentials/glossary/glossary.md#inheritance">inheritance</a> methods available in Substance graphs to propagate important image information such as resolution and bitdepth across nodes in a graph.</p><p>Learn more: <a href="/help/compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md">Inheritance in Substance graphs</a></p>
+        <p>This project demonstrates the <a href="/help/learning-tutorials/essentials/glossary/glossary.md#i">inheritance</a> methods available in Substance graphs to propagate important image information such as resolution and bitdepth across nodes in a graph.</p><p>Learn more: <a href="/help/compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md">Inheritance in Substance graphs</a></p>
         <p><i>Minimum version: 12.3.0</i></p>
     </td>
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
