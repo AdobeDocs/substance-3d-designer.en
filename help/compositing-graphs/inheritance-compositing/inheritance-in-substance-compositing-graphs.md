@@ -16,7 +16,7 @@ user-guide-title: ""
 
 This page describes how inheritance is applied in [Substance graphs](../../compositing-graphs/substance-compositing-graphs.md) within [Substance 3D Designer](https://www.adobe.com/products/substance3d-designer.html), and the impact it has on the graph's output.
 
-![Inheritance methods](inheritance-in-substance-compositing-graphs.resources/inheritance-overview-1.jpg "Inheritance methods"){width="1400px"}
+![Inheritance methods](inheritance-in-substance-compositing-graphs.resources/inheritance-overview-1.png "Inheritance methods"){width="1400px"}
 
 ## Overview
 
@@ -195,7 +195,7 @@ One of the inputs may be set as the graph’s **Primary input**, by clicking **R
 </td>
 <td style="border: 0;" valign="top">
 
-![Input connector types](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input.jpg "Input connector types")
+![Input connector types](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input.png "Input connector types")
 
 </td>
 </tr>
@@ -289,6 +289,6 @@ In particular, the *Primary input* concept is easily *overlooked* and can result
 
 The [Blend](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md) node is very susceptible to this, as it is used very frequently. Its <b>Background</b> input is its Primary input.
 
-![Output size inheritance](inheritance-in-substance-compositing-graphs.resources/inheritance-blend.jpg "Output size inheritance"){width="512px"}
+![Output size inheritance](inheritance-in-substance-compositing-graphs.resources/inheritance-blend.png "Output size inheritance"){width="512px"}
 
 You need to pay attention to the order in which you blend the two inputs: the input which resolution and precision you wish to retain down the graph should be connected to the Background input, if the blending mode you need makes it possible. If not, then you may need to tweak the Blend node’s Base parameters and their inheritance method to compensate.
