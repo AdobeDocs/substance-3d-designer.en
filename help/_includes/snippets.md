@@ -104,8 +104,9 @@
         <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-brick-wall-card.png" alt="Brick wall" />
     </td>
     <td style="border: 0">
-        <h3>Brick wall</h3>
+        <h3>Brick wall</h3>        
         <p>Template for a simple wall of bricks with mortar.<br>This sample demonstrates how to build a full material from a Tile generator node, and introduces essential nodes for working with tiling patterns.</p>
+        <p><img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-beginner-tag.png" alt="Beginner tag" height="22" /></p>        
         <p><i>Minimum version: 15.1.0</i></p>
     </td>
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
@@ -122,6 +123,7 @@
     <td style="border: 0">
         <h3>Leather</h3>
         <p>Template for a simple leather material.<br>This template demonstrates a quick trick to create a realistic leather base.</p>
+        <p><img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-beginner-tag.png" alt="Beginner tag" height="22" /></p>        
         <p><i>Minimum version: 15.1.0</i></p>
     </td>
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
@@ -138,6 +140,7 @@
     <td style="border: 0">
         <h3>Metal</h3>
         <p>Template for a simple sheet of metal material.<br>This sample demonstrates how Roughness and Normal channels can do the heavy lifting in materials that are otherwise light in features, with its flat color and height yet rich finish.</p>
+        <p><img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-beginner-tag.png" alt="Beginner tag" height="22" /></p>        
         <p><i>Minimum version: 15.1.0</i></p>
     </td>
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
@@ -234,6 +237,7 @@
     <td style="border: 0">
         <h3>Wood</h3>
         <p>Template for a simple wood section material.<br>This sample is packed with useful tricks and techniques, especially for building wood veins, and manages to create realistic wood while keeping the graph light.</p>
+        <p><img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-beginner-tag.png" alt="Beginner tag" height="22" /></p>        
         <p><i>Minimum version: 15.1.0</i></p>
     </td>
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
