@@ -80,3 +80,10 @@ Keep in mind that unlike other nodes, the majority of an FX-Map's behavior is no
 ## Examples
 
 ![](fx-map.resources/image2015-9-10-17-28-32.png)
+
+## Sample projects
+
+<table style="border: 0">
+{{sample-fx-maps-grid}}
+{{sample-fx-maps-noise}}
+</table>

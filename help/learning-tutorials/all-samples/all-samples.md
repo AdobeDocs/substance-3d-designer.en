@@ -11,11 +11,15 @@ description: Find all sample projects and graphs produced by the Substance 3D De
 {{sample-brick-wall}}
 {{sample-filters}}
 {{sample-functions-in-sbs-graphs}}
+{{sample-fx-maps-grid}}
+{{sample-fx-maps-noise}}
 {{sample-inheritance}}
 {{sample-leather}}
 {{sample-metal}}
 {{sample-ornate-fabric}}
 {{sample-pixel-processor}}
+{{sample-pixel-processor-convolution}}
+{{sample-pixel-processor-loop}}
 {{sample-quilted-satin}}
 {{sample-recycled-plastic}}
 {{sample-rusty-bolts}}

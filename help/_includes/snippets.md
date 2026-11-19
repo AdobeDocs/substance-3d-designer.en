@@ -240,3 +240,67 @@
         <a href="/help/learning-tutorials/all-samples/all-samples.resources/ds-sample-wood.zip"><img src="/help/learning-tutorials/all-samples/all-samples.resources/sbs-file-icon.png" alt="Download sample project" /></a>
     </td>
 </tr>
+
+## Sample: Pixel Processor: Loop {#sample-pixel-processor-loop}
+
+<tr style="border: 0">
+    <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
+        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-pixel-processor-loop-card.png" alt="Wood" />
+    </td>
+    <td style="border: 0">
+        <h3>Pixel Processor: Loop</h3>
+        <p>Template of a simple loop applying a directional fade on an input image.</p>
+        <p><i>Minimum version: 16.1.0</i></p>
+    </td>
+    <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
+        <a href="/help/learning-tutorials/all-samples/all-samples.resources/ds-sample-pixel-processor-loop.zip"><img src="/help/learning-tutorials/all-samples/all-samples.resources/sbs-file-icon.png" alt="Download sample project" /></a>
+    </td>
+</tr>
+
+## Sample: Pixel Processor: Convolution {#sample-pixel-processor-convolution}
+
+<tr style="border: 0">
+    <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
+        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-pixel-processor-convolution-card.png" alt="Wood" />
+    </td>
+    <td style="border: 0">
+        <h3>Pixel Processor: Convolution</h3>
+        <p>Template of a convolution filter performing a non-uniform box blur.</p>
+        <p><i>Minimum version: 16.1.0</i></p>
+    </td>
+    <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
+        <a href="/help/learning-tutorials/all-samples/all-samples.resources/ds-sample-pixel-processor-convolution.zip"><img src="/help/learning-tutorials/all-samples/all-samples.resources/sbs-file-icon.png" alt="Download sample project" /></a>
+    </td>
+</tr>
+
+## Sample: FX-Maps: Grid {#sample-fx-maps-grid}
+
+<tr style="border: 0">
+    <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
+        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-fx-maps-grid-card.png" alt="Wood" />
+    </td>
+    <td style="border: 0">
+        <h3>FX-Maps: Grid</h3>
+        <p>Simple grid pattern using a single Iterate node in a FX-Map.</p>
+        <p><i>Minimum version: 16.1.0</i></p>
+    </td>
+    <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
+        <a href="/help/learning-tutorials/all-samples/all-samples.resources/ds-sample-fx-maps-grid.zip"><img src="/help/learning-tutorials/all-samples/all-samples.resources/sbs-file-icon.png" alt="Download sample project" /></a>
+    </td>
+</tr>
+
+## Sample: FX-Maps: Noise {#sample-fx-maps-noise}
+
+<tr style="border: 0">
+    <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
+        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-fx-maps-noise-card.png" alt="Wood" />
+    </td>
+    <td style="border: 0">
+        <h3>FX-Maps: Noise</h3>
+        <p>Simple noise made of a chain of Quadrant nodes in an FX-Map.</p>
+        <p><i>Minimum version: 16.1.0</i></p>
+    </td>
+    <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
+        <a href="/help/learning-tutorials/all-samples/all-samples.resources/ds-sample-fx-maps-noise.zip"><img src="/help/learning-tutorials/all-samples/all-samples.resources/sbs-file-icon.png" alt="Download sample project" /></a>
+    </td>
+</tr>

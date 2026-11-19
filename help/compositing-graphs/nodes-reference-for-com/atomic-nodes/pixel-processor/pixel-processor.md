@@ -82,5 +82,7 @@ For anybody used to creating [shader](../../../../learning-tutorials/essentials/
 
 <table style="border: 0">
 {{sample-pixel-processor}}
+{{sample-pixel-processor-convolution}}
+{{sample-pixel-processor-loop}}
 {{sample-functions-in-sbs-graphs}}
 </table>
