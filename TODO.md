@@ -28,6 +28,7 @@
   * [ ] FX-Map
   * [ ] Pixel processor
   * [ ] Preset
+  * [ ] Rasterization
 * [ ] Update AGENTS.md and skills to manage:
   * [ ] Images: centering, zooming
   * [ ] Tables: auto/fixed layout, text alignment
@@ -39,6 +40,7 @@
 ### Changes
 
 * [ ] Restructure [Working with splines](help/learning-tutorials/nodes/working-with-path-and-splines/working-with-path-and-spline-tools.md) to prioritize splines
+* [ ] Update `values-in-compositing-graphs` page to account for new constant value nodes
 
 ### Fixes
 
@@ -90,10 +92,10 @@ Microsite for glossary?
 
 ### Import `.ai` files
 
-* [ ] Add `.ai` resource page
+* [X] Add `.ai` resource page
 * [ ] Update `bitmap-resource` page
 * [ ] Update `vector-graphics` page
-* [ ] Update `resources` page
+* [X] Update `resources` page
 
 ### MaterialX export
 
@@ -107,3 +109,4 @@ Microsite for glossary?
 * [ ] Update `frame` page with new modifier to ignore frames in marquee selection
 * [ ] Add links to new content in `version-16-1` page
 * [ ] New option in Preferences for random frame color
+* [ ] Update `vector-editing-tools` page visuals with new interaction visualizations
