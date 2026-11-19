@@ -39,7 +39,7 @@
 
 ### Changes
 
-* [ ] Restructure [Working with splines](help/learning-tutorials/nodes/working-with-path-and-splines/working-with-path-and-spline-tools.md) to prioritize splines
+* [ ] Restructure [Working with splines](help/learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md) to prioritize splines
 * [ ] Update `values-in-compositing-graphs` page to account for new constant value nodes
 
 ### Fixes
@@ -84,9 +84,7 @@
 
 #### Additions
 
-* [ ] Landing page
-* [ ] 'New features' section
-* [ ] 'Functions' section (?)
+* [X] Landing page
 
 Microsite for glossary?
 
