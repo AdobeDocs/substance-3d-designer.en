@@ -93,6 +93,7 @@ Microsite for glossary?
 ### Import `.ai` files
 
 * [X] Add `.ai` resource page
+* [X] Add `.psd` resource page
 * [ ] Update `bitmap-resource` page
 * [ ] Update `vector-graphics` page
 * [X] Update `resources` page
@@ -106,7 +107,7 @@ Microsite for glossary?
 ### Others
 
 * [X] Update `bitmap` atomic node page to include new parameters
-* [ ] Update `frame` page with new modifier to ignore frames in marquee selection
+* [X] Update `frame` page with new modifier to ignore frames in marquee selection
 * [ ] Add links to new content in `version-16-1` page
-* [ ] New option in Preferences for random frame color
+* [X] New option in Preferences for random frame color
 * [ ] Update `vector-editing-tools` page visuals with new interaction visualizations
