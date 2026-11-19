@@ -23,6 +23,7 @@ nudge: true
     + [Samples](/help/learning-tutorials/all-samples/all-samples.md)
   + [New features](/help/release-notes/version-16-1/version-16-1.md)
   + Workflows{#workflows}
+    + [Workflow guides](/help/learning-tutorials/workflows/workflows.md)
     + Working with 3D scenes{#working-with-3d-scenes}
       + [Working with 3D scenes](/help/learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md)
       + [Overriding scene materials](/help/learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)
