@@ -121,7 +121,7 @@ With that in mind, creating frames using a keyboard shortcut makes it even faste
 
 When a frame is created, its color is set to a random hue by default.
 
-This behavior can be toggled using a dedicated option in the **Graph** section of the [Preferences](../../../../interface/preferences-window/preferences-window.md): 'Use random colors when creating new frames'.
+This behavior can be toggled using a dedicated option in the **Graph** section of the [Preferences](../../../../interface/preferences-window/preferences-window.md#graph): 'Use random colors when creating new frames'.
 
 </td>
 <td width="40%" style="border: 0;" valign="top">
@@ -427,9 +427,8 @@ If no included object can be fit into that space, the frame's height is adjusted
 </table>
 
 +++ Example
-![Frames: Fit size to content (GIF)](frame.resources/graph-frames_fit-size-to-content.gif "Frames: Fit size to content (GIF)"){width="640px"}
 
-
+![Frames: Fit size to content (GIF)](frame.resources/graph-frames_fit-size-to-content.gif "Frames: Fit size to content (GIF)"){width="640px" align="center"}
 
 +++
 
@@ -450,8 +449,41 @@ If an object is not fully enclosed by the frame's bounds but still satisfies its
 > While the <b>Shift</b> key may be pressed or released at any point during the move to trigger or cancel the automatic adjustment of the frame, it *must* be held when completing the move to effectively apply the adjustment.
 
 +++ Example
-![Frames: Auto-expand (GIF)](frame.resources/graph-frames_auto-expand.gif "Frames: Auto-expand (GIF)"){width="640px"}
 
-
+![Frames: Auto-expand (GIF)](frame.resources/graph-frames_auto-expand.gif "Frames: Auto-expand (GIF)"){width="640px" align="center"}
 
 +++
+
+## Interacting with frames and content independently
+
+<table>
+<tr style="border: 0;">
+<td width="70%" style="border: 0;" valign="top">
+
+Hold `Alt` (Windows, Linux) / `⌥` (macOS) before moving a frame to move it independently of its content. 
+The frame's content will stay in place while the frame is moved.
+
+</td>
+<td width="30%" style="border: 0;" valign="top">
+
+![Frames: Move frame only](frame.resources/graph-frames-move-frame-only.gif "Frames: Move frame only"){zoomable="yes"}
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr style="border: 0;">
+<td width="70%" style="border: 0;" valign="top">
+
+Hold `Alt` (Windows, Linux) / `⌥` (macOS) before drawing a marquee selection to ignore the frame in the selection.  
+Only the frame's content will be added to the selection.
+
+</td>
+<td width="30%" style="border: 0;" valign="top">
+
+![Frames: Marquee select content only](frame.resources/graph-frames-marquee-select-content-only.gif "Frames: Marquee select content only"){zoomable="yes"}
+
+</td>
+</tr>
+</table>
