@@ -9,26 +9,27 @@ nudge: true
 
 + [User guide](/help/home/home.md)
 + Learning & tutorials{#learning-tutorials}
+  + [Learning hub](/help/learning-tutorials/learning-hub.md)
+  + [Getting started](/help/learning-tutorials/getting-started/getting-started.md)
   + Essentials{#essentials}
+    + Key concepts{#key-concepts}
+      + [Substance graph key concepts](/help/learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)
     + Best practices{#best-practices}
       + [Best practices](/help/learning-tutorials/essentials/best-practices/best-practices.md)
       + [Filesize reduction guidelines](/help/learning-tutorials/essentials/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md)
       + [Graph creation etiquette](/help/learning-tutorials/essentials/best-practices/graph-creation-etiquette/graph-creation-etiquette.md)
       + [Performance optimization guidelines](/help/learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)
-    + Key concepts{#key-concepts}
-      + [Substance graph key concepts](/help/learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)
     + [Glossary](/help/learning-tutorials/essentials/glossary/glossary.md)
-  + [Getting started](../learning-tutorials/getting-started/getting-started.md)
-  + Nodes{#nodes}
-    + [Working with splines](/help/learning-tutorials/nodes/working-with-path-and-splines/working-with-path-and-spline-tools.md)
-    + [Working with SDF functions](/help/learning-tutorials/nodes/working-with-sdf-functions/working-with-sdf-functions.md)
-  + 3D view{#3d-view}
+    + [Samples](/help/learning-tutorials/all-samples/all-samples.md)
+  + [New features](/help/release-notes/version-16-1/version-16-1.md)
+  + Workflows{#workflows}
     + Working with 3D scenes{#working-with-3d-scenes}
-      + [Working with 3D scenes](/help/learning-tutorials/3d-view/working-with-3d-scenes/working-with-3d-scenes.md)
-      + [Overriding scene materials](/help/learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)
-      + [Extracting materials' values and textures](/help/learning-tutorials/3d-view/working-with-3d-scenes/extracting-materials/extracting-materials.md)
-      + [Exporting scenes](/help/learning-tutorials/3d-view/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)
-  + [All samples](../learning-tutorials/all-samples/all-samples.md)
+      + [Working with 3D scenes](/help/learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md)
+      + [Overriding scene materials](/help/learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)
+      + [Extracting materials' values and textures](/help/learning-tutorials/workflows/working-with-3d-scenes/extracting-materials/extracting-materials.md)
+      + [Exporting scenes](/help/learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)
+    + [Working with splines](/help/learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md)
+    + [Working with SDF functions](/help/learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 + Getting started{#getting-started}
   + [Getting started](/help/getting-started/getting-started.md)
   + [Activation and licenses](/help/getting-started/activation-and-licenses/activation-and-licenses.md)
@@ -91,6 +92,8 @@ nudge: true
     + [Vector graphics - SVG resource](/help/resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)
     + [Vector editing tools](/help/resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md)
   + [3D scene resource](/help/resources/3d-scene-resource/3d-scene-resource.md)
+  + [Importing Photoshop files](/help/resources/psd-resource/psd-resource.md)
+  + [Importing Illustrator files](/help/resources/ai-artboard-resource/ai-artboard-resource.md)
   + [AxF - Appearance eXchange Format](/help/resources/axf-appearance-exchange/axf-appearance-exchange-format.md)
   + [Font resource](/help/resources/font-resource/font-resource.md)
   + [Warnings from dependencies](/help/resources/warnings-from-dep/warnings-from-dependencies.md)
@@ -111,6 +114,7 @@ nudge: true
   + [Values in Substance graphs](/help/compositing-graphs/values-compositing-graphs/values-in-substance-compositing-graphs.md)
   + [Publishing Substance 3D asset files - SBSAR](/help/compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)
   + [Exporting bitmaps](/help/compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)
+  + [Export to MaterialX](/help/compositing-graphs/export-materialx/export-materialx.md)
   + [Exporting PSD files](/help/compositing-graphs/exporting-psd-files/exporting-psd-files.md)
   + [Warnings in Substance graphs](/help/compositing-graphs/warnings-compositing-gra/warnings-in-substance-compositing-graphs.md)
   + Nodes reference for Substance graphs{#nodes-reference-for-substance-graphs}
