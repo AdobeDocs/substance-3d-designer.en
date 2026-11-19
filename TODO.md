@@ -94,8 +94,8 @@ Microsite for glossary?
 
 * [X] Add `.ai` resource page
 * [X] Add `.psd` resource page
-* [ ] Update `bitmap-resource` page
-* [ ] Update `vector-graphics` page
+* [X] Update `bitmap-resource` page
+* [X] Update `vector-graphics` page
 * [X] Update `resources` page
 
 ### MaterialX export
