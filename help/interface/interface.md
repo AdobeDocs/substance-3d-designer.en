@@ -18,35 +18,7 @@ The workspace is split into separate areas called <b>docks</b>, which can be [re
 
 Here is Designer's default dock layout:
 
-![Substance 3D Designer main window](interface.resources/interface-overview.jpg "Substance 3D Designer main window")
-
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
-
-<b>1</b> Main menu and toolbar
-
-<b>2</b> Explorer
-
-<b>3</b> Graph view
-
-</td>
-<td style="border: 0;" valign="top">
-
-<b>4</b> Properties
-
-<b>5</b> 2D View
-
-</td>
-<td style="border: 0;" valign="top">
-
-<b>6</b> 3D View
-
-<b>7</b> Library
-
-</td>
-</tr>
-</table>
+![Substance 3D Designer main window](interface.resources/interface-main-window.jpg "Substance 3D Designer main window")
 
 >[!NOTE]
 >
@@ -54,7 +26,7 @@ Here is Designer's default dock layout:
 > 
 > Designer acquires the specific scale of user interface elements *from the OS*. Therefore any adjustments to the scaling of the user interface should be done in the display settings of the OS.
 > 
-> To ensure display settings are applied correctly in Designer, *sign out* of your OS user session and sign back in after changing these settings.
+> For Windows systems: To ensure display settings are applied correctly in Designer, *sign out* of your OS user session and sign back in after changing these settings.
 
 <table>
 <tr style="border: 0;">
@@ -67,7 +39,7 @@ The main toolbar lets you access extra menu's, like the[ Preferences window](../
 </td>
 <td style="border: 0;" valign="top">
 
-![Main menu and toolbar](interface.resources/mainmenu-1.png "Main menu and toolbar")
+![Main menu and toolbar](interface.resources/interface-main-toolbar.png "Main menu and toolbar")
 
 </td>
 </tr>
@@ -79,38 +51,100 @@ The main toolbar lets you access extra menu's, like the[ Preferences window](../
 * <b>Windows:</b> Lets you hide or show any of the windows (some are hidden by default), and lets you reset the window layout back to default.
 * <b>Help: </b>Provides access to extra information and online resources, such as Substance Academy or this documentation website.
 
+## Main menu and toolbar
+
+![Main menu and toolbar](interface.resources/interface-main-toolbar.png "Main menu and toolbar")
+
+The main toolbar is the access point for several features, settings and information such as the [Preferences](../interface/preferences-window/preferences-window.md).
+
+It also offers a few buttons to basic functions:
+* Create a new Substance graph
+* Load a package
+* Save all packages
+* Undo and redo actions with drop down history stacks
+
+>[!NOTE]
+>
+>On **macOS**, the main menu is moved to the macOS menu bar.
+
+<table style="border: 0; table-layout: fixed">
+<tr style="border: 0;">
+<td width="50%" style="border: 0;" valign="top">
+
 ## Explorer
 
-[The Explorer window](the-explorer-window/the-explorer-window.md) is the main way of interacting with any kind of file and resource. It gives more options than the File menu in the Main toolbar This is where start and end every working session.
+![Explorer](interface.resources/interface-explorer.png "Explorer"){zoomable="yes"}
 
-![Explorer](interface.resources/explorer-4.png "Explorer")
+The Explorer window is the main way of managing [packages](../before-you-start/overview/what-is-a-3d-file/what-is-a-substance-3d-file.md) and their [resources](../resources/resources.md). This is where start and end every working session.
 
-## Graph view
+[Learn more →](the-explorer-window/the-explorer-window.md)
 
-[The Graph view dock](../interface/the-graph-view/the-graph-view.md) is the most important window in Substance 3D Designer. It displays the nodal networks of any kind of graph that is available in Designer ([Substance graphs](../compositing-graphs/substance-compositing-graphs.md), [Substance function graphs](../function-graphs/function-graphs.md), [FX-Map graphs](../function-graphs/fxmaps/fxmaps.md)) and lets you build and edit them.
-
-![Graph view](interface.resources/graph-6.png "Graph view")
-
-## Properties
-
-The [Properties dock](properties/properties.md) is the most technical window. It is always context-sensitive and will present sliders, dropdowns and other elements that change the behavior of a selected resource or Node.
-
-![Properties](interface.resources/properties-15.jpg "Properties")
-
-## 2D View
-
-[The 2D View](../interface/2d-view/2d-view.md) is the simplest previewing tool. It works together closely with the Graph: double-clicking on any Node in the Graph View will display into the 2D View the visual result.
-
-![2D View](interface.resources/2d-view-1.jpg "2D View")
-
-## 3D View
-
-[The 3D View](../interface/3d-view/3d-view.md) is the most interactive and most advanced preview window. Unlike the 2D View, it uses a number of different output maps to render a full material. This means you see all channels represented, such as Basecolor, Normal and Roughness.
-
-![3D View](interface.resources/3dview-3.jpg "3D View")
+</td>
+<td width="50%" style="border: 0;" valign="top">
 
 ## Library
 
-[The Library dock](../interface/the-library/the-library.md) provides access to all the content included in Designer's library by default, as well as your [custom content](../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md).
+![Library](interface.resources/interface-library.png "Library"){zoomable="yes"}
 
-![Library](interface.resources/library-3.jpg "Library")
+The Library dock provides access to all the content included in Designer's library by default, as well as your [custom content](../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md).
+
+[Learn more →](the-library/the-library.md)
+
+</td>
+</tr>
+</table>
+
+
+## Graph view
+
+The Graph view dock is the most important window in Substance 3D Designer. It displays the nodal networks of any kind of graph that is available in Designer ([Substance graphs](../compositing-graphs/substance-compositing-graphs.md), [Substance function graphs](../function-graphs/function-graphs.md), [FX-Map graphs](../function-graphs/fxmaps/fxmaps.md)) and lets you build and edit them.
+
+[Learn more →](the-graph-view/the-graph-view.md)
+
+![Graph view](interface.resources/interface-graph-view.png "Graph view")
+
+<table style="border: 0; table-layout: fixed">
+<tr style="border: 0;">
+<td width="50%" style="border: 0;" valign="top">
+
+## 2D View
+
+The 2D View is a viewport for viewing the output of nodes and bitmap resources. It offers several view modes and inspection tools.
+
+[Learn more →](2d-view/2d-view.md)
+
+![2D View](interface.resources/interface-2d-view.png "2D View"){zoomable="yes"}
+
+</td>
+<td width="50%" style="border: 0;" valign="top">
+
+## 3D View
+
+The 3D view hosts a visualization of a 3D scene for previewing materials, with swappable environments for different lighting conditions. It features our in-house 3D renderers.
+
+[Learn more →](3d-view/3d-view.md)
+
+![3D View](interface.resources/interface-3d-view.png "3D View"){zoomable="yes"}
+
+</td>
+</tr>
+</table>
+
+<table style="border: 0">
+<tr style="border: 0;">
+<td width="70%" style="border: 0;" valign="top">
+
+## Properties
+
+The Properties dock is a context-sensitive list of attributes, adjustable parameters and raw data to inspect and edit the properties of content across the Explorer, Graph view and 3D view.
+
+[Learn more →](properties/properties.md)
+
+</td>
+<td width="30%" style="border: 0;" valign="top">
+
+![Properties](interface.resources/interface-properties.png "Properties"){zoomable="yes"}
+
+</td>
+</tr>
+</table>
