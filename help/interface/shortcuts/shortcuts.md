@@ -144,7 +144,7 @@ On this page you can find an overview of all shortcuts for Substance 3D Designer
 
 >[!NOTE]
 >
-> Learn about link creation modes in [this page](../../interface/the-graph-view/link-creation-modes/link-creation-modes.md) of this documentation.
+> Learn about link creation modes in [this page](../the-graph-view/link-creation-modes/link-creation-modes.md) of this documentation.
 
 ### 2D View
 

@@ -81,6 +81,7 @@ nudge: true
       + [OpenGL - GLSLFX shaders](/help/interface/3d-view/glslfx-shaders/glslfx-shaders.md)
       + [OpenGL - Switching your shaders to OpenGL Core Profile](/help/interface/3d-view/switching-your-shaders/switching-your-shaders-to-opengl-core-profile.md)
   + [Dependency manager](/help/interface/dependency-manager/dependency-manager.md)
+  + [Keyboard shortcuts](/help/interface/shortcuts/shortcuts.md)
 + Resources{#resources}
   + [Resources](/help/resources/resources.md)
   + [Importing, linking and new resources](/help/resources/importing-linking-and-new/importing-linking-and-new-resources.md)
