@@ -36,7 +36,7 @@ For example, most of the procedural, smart content in Painter and Sampler was au
 
 ## Workflow
 
-Substance 3D Designer is a Node-based editor that allows you to build content in many different ways with varying complexities. [The workflow is further explained on dedicated pages](../../getting-started/workflow-overview/workflow-overview.md), but the following are benefits of working with the software:
+Substance 3D Designer is a Node-based editor that allows you to build content in many different ways with varying complexities. [The workflow is further explained on dedicated pages](../workflow-overview/workflow-overview.md), but the following are benefits of working with the software:
 
 **[Non-linear](../../compositing-graphs/substance-compositing-graphs.md):** you can author a multitude of texture outputs at once. Edit one mask or slider, and automatically any connected output is re-calculated. No more need to separately author maps such as base color, roughness, normal, etc.
 

@@ -216,7 +216,7 @@ To export the 3D View mesh, go to <b>Scene &gt; Export tessellated mesh...</b>, 
 >
 > **TDR (Windows only)**
 > 
-> This feature requires that the <b>Timeout Detection and Recovery (TDR)</b> match the recommended values in [this page](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash) of our documentation, as stated in Designer's [Technical requirements](../../getting-started/system-requirements/system-requirements.md).
+> This feature requires that the <b>Timeout Detection and Recovery (TDR)</b> match the recommended values in [this page](https://experienceleague.adobe.com/en/docs/substance-3d-painter/using/technical-support/technical-issues/gpu-issues/gpu-drivers-crash-with-long-computations-tdr-crash) of our documentation, as stated in Designer's [Technical requirements](../../before-you-start/system-requirements/system-requirements.md).
 
 ## Menu bar
 

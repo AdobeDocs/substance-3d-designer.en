@@ -46,7 +46,7 @@ Substance graph instances can be placed directly into MDL graphs by dragging the
 
 
 
-*[Substance graph](../../compositing-graphs/substance-compositing-graphs.md) instance from [Substance 3D file](../../getting-started/overview/overview.md) (SBS) in MDL graph*
+*[Substance graph](../../compositing-graphs/substance-compositing-graphs.md) instance from [Substance 3D file](../../before-you-start/overview/overview.md) (SBS) in MDL graph*
 
 +++
 
@@ -55,7 +55,7 @@ Substance graph instances can be placed directly into MDL graphs by dragging the
 
 
 
-*[Substance graph](../../compositing-graphs/substance-compositing-graphs.md) instance from [Substance 3D asset](../../getting-started/overview/overview.md) (SBSAR) in MDL graph*
+*[Substance graph](../../compositing-graphs/substance-compositing-graphs.md) instance from [Substance 3D asset](../../before-you-start/overview/overview.md) (SBSAR) in MDL graph*
 
 +++
 

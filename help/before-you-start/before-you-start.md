@@ -3,16 +3,16 @@ helpx_url: "https://helpx.adobe.com/substance-3d-designer/getting-started.html"
 breadcrumb-title: ""
 description: Learn the fundamentals of Substance 3D Designer and start creating procedural materials with step-by-step guides.
 helpx_creative_field: ""
-helpx_description: Designer > Getting started
+helpx_description: Designer > Before you start
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
-title: Getting started
+title: Before you start
 user-guide-description: ""
 user-guide-title: ""
 ---
 
-# Getting started
+# Before you start
 
 These sections may prove handy as you take your first steps with Substance 3D Designer.
 
@@ -22,4 +22,3 @@ These sections may prove handy as you take your first steps with Substance 3D De
 | [System requirements](system-requirements/system-requirements.md)             | This page lists system requirements and hardware compatibility information.                                                                                                             |
 | [Overview](overview/overview.md)                                              | This page gives an overview of Substance 3D Designer, how it compares to the other applications in the Substance ecosystem and what sort of filetypes and resources you will work with. |
 | [Workflow overview](workflow-overview/workflow-overview.md)                   | This page explains the concept of Node-Based workflows, and provides a summary of the 3 main types of Graph you can author in Designer.                                                 |
-| [Shortcuts](shortcuts/shortcuts.md)                                           | On this page you can find an overview of all shortcuts for Substance 3D Designer.                                                                                                       |

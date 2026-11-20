@@ -33,7 +33,7 @@ This page describes the Main toolbar and menu of [Substance 3D Designer](https:/
 
 ![](the-main-toolbar.resources/newsubstance.png)&nbsp;&nbsp;<b>New Substance graph...:</b> (Ctrl+N)Presents you the [New graph](../../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md) window, then creates a new package with a [Substance graph](../../compositing-graphs/substance-compositing-graphs.md).
 
-![](the-main-toolbar.resources/open.png)&nbsp;&nbsp;<b>Open...:</b> (Ctrl+O) Open an existing [Substance package (.SBS, .SBSAR, .SBSASM)](../../getting-started/overview/overview.md).
+![](the-main-toolbar.resources/open.png)&nbsp;&nbsp;<b>Open...:</b> (Ctrl+O) Open an existing [Substance package (.SBS, .SBSAR, .SBSASM)](../../before-you-start/overview/overview.md).
 
 ![](the-main-toolbar.resources/saveall.png)&nbsp;&nbsp;<b>Save All:</b> (Ctrl+⇧+S) Saves all packages listed in the [Explorer](../../interface/the-explorer-window/the-explorer-window.md).
 
@@ -49,7 +49,7 @@ This page describes the Main toolbar and menu of [Substance 3D Designer](https:/
 * <b>New Substance function graph:</b> Creates a new package with a [Substance function graph](../../function-graphs/function-graphs.md);
 * <b>Empty:</b> Creates an empty package.
 
-<b>Open...:</b> (Ctrl+O) Open an existing [Substance package (.SBS, .SBSAR, .SBSASM)](../../getting-started/overview/overview.md).
+<b>Open...:</b> (Ctrl+O) Open an existing [Substance package (.SBS, .SBSAR, .SBSASM)](../../before-you-start/overview/overview.md).
 
 <b>Recent packages:</b> Displays a list of recently opened packages. Click on an entry to open it.
 

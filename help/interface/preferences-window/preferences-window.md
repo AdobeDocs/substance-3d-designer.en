@@ -43,7 +43,7 @@ We recommend reviewing all of these settings to get a better insight on how the 
 
 |  |  |
 | --- | --- |
-| **Choose the language of the application** *Default: System* | This setting defines the language used in the application interface. The '*System*' option auto-detects language from your system language settings. The available languages are listed in our [System requirements](../../getting-started/system-requirements/system-requirements.md).  **Note:**  Changing this setting will only take effect after restarting the application. |
+| **Choose the language of the application** *Default: System* | This setting defines the language used in the application interface. The '*System*' option auto-detects language from your system language settings. The available languages are listed in our [System requirements](../../before-you-start/system-requirements/system-requirements.md).  **Note:**  Changing this setting will only take effect after restarting the application. |
 
 ### Views
 
@@ -55,7 +55,7 @@ We recommend reviewing all of these settings to get a better insight on how the 
 
 |  |  |
 | --- | --- |
-| <b>Save/Export path</b>  *Default: Last path* | Determines whether the suggested save/export path is your last selected path, or the [SBS package](../../getting-started/overview/overview.md)'s path. The last selected path is saved across sessions. |
+| <b>Save/Export path</b>  *Default: Last path* | Determines whether the suggested save/export path is your last selected path, or the [SBS package](../../before-you-start/overview/overview.md)'s path. The last selected path is saved across sessions. |
 | <b>Temporary folder</b>  *Default: Path depending on system OS* | When the image data of a graph exceeds the allocated memory pool (see below <b>Memory &gt; Image Cache</b>), the overflowing data is written on disk. This setting lets you define the location the overflowing image cache data is written to.   This location is also used to store a copy of the currently open SBS package with the latest modifications since the last manual save. |
 
 ### Memory

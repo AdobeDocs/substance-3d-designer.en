@@ -166,7 +166,7 @@ Every year, the [VFX Reference Platform](https://vfxplatform.com/) publishes a l
 
 Note that these updates have two majors consequences:
 
-* <b>Linux requirements</b> have changed, and Designer is now requiring RHEL version 8 or 9 (CentOS is no longer supported). All details can be found in the [System requirements](../../getting-started/system-requirements/system-requirements.md) page.
+* <b>Linux requirements</b> have changed, and Designer is now requiring RHEL version 8 or 9 (CentOS is no longer supported). All details can be found in the [System requirements](../../before-you-start/system-requirements/system-requirements.md) page.
 * <b>Plugins for Designer have to be updated </b>as some functions have been deprecated in Qt6. You will find all required information to update your plugins in the [community forum](https://community.adobe.com/t5/substance-3d-designer-discussions/plugins-required-updates-in-designer-14-0/td-p/14768559).
 
 ## Release notes

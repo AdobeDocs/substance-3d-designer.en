@@ -31,15 +31,14 @@ nudge: true
       + [Exporting scenes](/help/learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)
     + [Working with splines](/help/learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md)
     + [Working with SDF functions](/help/learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
-+ Getting started{#getting-started}
-  + [Getting started](/help/getting-started/getting-started.md)
-  + [Activation and licenses](/help/getting-started/activation-and-licenses/activation-and-licenses.md)
-  + [System requirements](/help/getting-started/system-requirements/system-requirements.md)
++ Before you start{#before-you-start}
+  + [Before you start](/help/before-you-start/before-you-start.md)
+  + [Activation and licenses](/help/before-you-start/activation-and-licenses/activation-and-licenses.md)
+  + [System requirements](/help/before-you-start/system-requirements/system-requirements.md)
   + Overview{#overview}
-    + [Overview](/help/getting-started/overview/overview.md)
-    + [What is a Substance 3D file?](/help/getting-started/overview/what-is-a-3d-file/what-is-a-substance-3d-file.md)
-  + [Workflow overview](/help/getting-started/workflow-overview/workflow-overview.md)
-  + [Shortcuts](/help/getting-started/shortcuts/shortcuts.md)
+    + [Overview](/help/before-you-start/overview/overview.md)
+    + [What is a package? (.sbs file)](/help/before-you-start/overview/what-is-a-3d-file/what-is-a-substance-3d-file.md)
+  + [Workflow overview](/help/before-you-start/workflow-overview/workflow-overview.md)
 + Workspace{#workspace}
   + [Workspace](/help/interface/interface.md)
   + [Customizing your workspace](/help/interface/customizing-your-wor/customizing-your-workspace.md)
