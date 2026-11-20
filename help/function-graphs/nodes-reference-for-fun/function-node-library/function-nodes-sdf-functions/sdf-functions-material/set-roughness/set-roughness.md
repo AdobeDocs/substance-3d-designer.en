@@ -5,16 +5,16 @@ description: "Set the roughness of an SDF scene's material."
 
 # Set roughness
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Set roughness icon](set-roughness.png "Set roughness")
 
-<b>In:</b> 3D Functions &gt; Material
+**In:** 3D Functions > Material
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Description
 
@@ -32,10 +32,10 @@ This value can then be retrieved for all splattered SDF shapes in the *SDF rough
 
 ## Inputs
 
-|  |  |
+| Name | Description |
 | --- | --- |
-| <b>SDF scene</b> *Float* | The input SDF scene. |
-| <b>Roughness</b> *Float* | The roughness value to set. |
+| **SDF scene** *Float* | The input SDF scene. |
+| **Roughness** *Float* | The roughness value to set. |
 
 
 

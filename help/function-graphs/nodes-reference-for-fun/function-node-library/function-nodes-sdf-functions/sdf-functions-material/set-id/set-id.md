@@ -5,16 +5,16 @@ description: "Set the material ID of an SDF scene."
 
 # Set material ID
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Set material ID icon](set-id.png "Set material ID")
 
-<b>In:</b> 3D Function &gt; Material
+**In:** 3D Function > Material
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Description
 
@@ -32,10 +32,10 @@ This value can then be retrieved for all splattered SDF shapes in the *Splatter 
 
 ## Inputs
 
-|                          |                        |
+| Name | Description |
 |--------------------------|------------------------|
-| <b>SDF scene</b> *Float* | The input SDF scene.   |
-| <b>ID</b> *Integer*      | The integer ID to set. |
+| **SDF scene** *Float* | The input SDF scene. |
+| **ID** *Integer* | The integer ID to set. |
 
 
 
