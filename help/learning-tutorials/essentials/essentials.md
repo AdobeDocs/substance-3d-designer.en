@@ -36,6 +36,13 @@ A collection of relevant terms and definitions for working in Designer.
 
 </td>
 <td width="50%" style="border: 0;" valign="top">
+
+[![PBR Guide](essentials.resources/essentials-pbr-guide-card.png)](https://www.adobe.com/learn/substance-3d-designer/web/the-pbr-guide-part-1)
+
+Get a firm understanding of Physically Based Rendering (PBR) and how to apply its principles when authoring materials.
+
 </td>
 </tr>
 </table>
+
+
