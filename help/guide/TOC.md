@@ -40,7 +40,6 @@ nudge: true
     + [What is a Substance 3D file?](/help/getting-started/overview/what-is-a-3d-file/what-is-a-substance-3d-file.md)
   + [Workflow overview](/help/getting-started/workflow-overview/workflow-overview.md)
   + [Shortcuts](/help/getting-started/shortcuts/shortcuts.md)
-  + [Tutorials learning](/help/getting-started/tutorials-learning/tutorials-learning.md)
 + Workspace{#workspace}
   + [Workspace](/help/interface/interface.md)
   + [Customizing your workspace](/help/interface/customizing-your-wor/customizing-your-workspace.md)

@@ -33,7 +33,6 @@ If you have any question that is not answered in this manual, feel free to ask o
 * [Overview](../getting-started/overview/overview.md) — This page gives an overview of Substance 3D Designer https://www.adobe.com/products/substance3d-designer.html, how it compares to the other applications in the Substance ecosystem and what sort of filetypes and resources you will work with.
 * [Workflow overview](../getting-started/workflow-overview/workflow-overview.md) — This page explains the concept of Node-Based workflows, and provides a summary of the 3 main types of Graph you can author in Designer.
 * [Shortcuts](../getting-started/shortcuts/shortcuts.md) — On this page you can find an overview of all shortcuts for Substance 3D Designer.
-* [Tutorials &amp; learning](../getting-started/tutorials-learning/tutorials-learning.md) — If you prefer to dive in with videos and other more focused learning material, these tutorials are good for getting started:
 
 </td>
 <td style="border: 0;" valign="top">
