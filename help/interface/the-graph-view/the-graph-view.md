@@ -26,20 +26,17 @@ The graph may be navigated using the following actions:
 
 +++ Pan
 
-![Panning in the graph view](the-graph-view.resources/navigating-pan.gif "Panning in the graph view"){width="512px"}
-
 Use <b>MMB / Ctrl+RMB</b> to pan the graph view. On a trackpad (macOS only), use <b>Two-finger swipe</b>.
+
+![Panning in the graph view](the-graph-view.resources/navigating-pan.gif "Panning in the graph view"){width="512px"}
 
 +++
 
 +++ Zoom
 
-
-![Zooming in the graph view](the-graph-view.resources/navigating-zoom.gif "Zooming in the graph view"){width="512px"}
-
 Use <b>MouseWheel / Alt + RMB</b> to zoom at the position of cursor in the graph view. On a trackpad (macOS only), use <b>Two-finger pinch / Two-finger swipe while holding Cmd</b>.
 
-+++
+![Zooming in the graph view](the-graph-view.resources/navigating-zoom.gif "Zooming in the graph view"){width="512px"}
 
 >[!NOTE]
 >
@@ -52,20 +49,22 @@ Use <b>MouseWheel / Alt + RMB</b> to zoom at the position of cursor in the graph
 > 
 > The zoom direction can be inverted in the [Preferences](../../interface/preferences-window/preferences-window.md).
 
-+++ Focus
++++
 
-![Focusing in the graph view](the-graph-view.resources/navigating-focus.gif "Focusing in the graph view"){width="512px"}
++++ Focus
 
 Focus on the selected node(s), or the whole graph if nothing is selected, with the <b>F key</b>.
 
+
+![Focusing in the graph view](the-graph-view.resources/navigating-focus.gif "Focusing in the graph view"){width="512px"}
 
 +++
 
 +++ Navigation pins
 
-![Using navigation pins in the graph view](the-graph-view.resources/navigating-pins.gif "Using navigating pins in the graph view"){width="512px" zoomable="yes"}
-
 You can jump to key parts of the graph using <b>Navigation pins </b> with the <b>F2 key</b>. See [graph items](#graph-items) below[.](../../interface/the-graph-view/graph-items/graph-items.md)
+
+![Using navigation pins in the graph view](the-graph-view.resources/navigating-pins.gif "Using navigating pins in the graph view"){width="512px" zoomable="yes"}
 
 +++
 
@@ -172,27 +171,29 @@ Right-click on an empty area of the graph, and choose <b>Add node</b>. Only [Ato
 
 ![Creating Atomic nodes by right clicking the graph](the-graph-view.resources/node-creation-rightclick.gif "Creating Atomic nodes by right clicking the graph"){width="512px" zoomable="yes"}
 
++++
+
 +++ From the Library
 
-![Creating nodes from the Library](the-graph-view.resources/node-creation-library.gif "Creating nodes from the library"){width="512px" zoomable="yes"}
-
 Drag a thumbnail from the <b>Library view</b> into the graph view. This method works for[ all types of nodes, including node Instances](../../compositing-graphs/nodes-reference-for-com/node-library/node-library.md).
+
+![Creating nodes from the Library](the-graph-view.resources/node-creation-library.gif "Creating nodes from the library"){width="512px" zoomable="yes"}
 
 +++
 
 +++ Node menu
 
-![Creating nodes with the spacebar menu](the-graph-view.resources/node-creation-spacebar.gif "Creating nodes with the spacebar menu"){width="512px" zoomable="yes"}
-
 Press <b>Spacebar</b> to access the <b>Node menu</b>.
+
+![Creating nodes with the spacebar menu](the-graph-view.resources/node-creation-spacebar.gif "Creating nodes with the spacebar menu"){width="512px" zoomable="yes"}
 
 +++
 
 +++ Keyboard shortcuts
 
-![Creating nodes with keyboard shortcuts](the-graph-view.resources/node-creation-shortcuts.gif "Creating nodes with keyboard shortcuts"){width="512px"}
-
 Use the <b>keyboard shortcut</b> mapped to a node. Mapping is performed in the [Preferences window](../../interface/preferences-window/preferences-window.md).
+
+![Creating nodes with keyboard shortcuts](the-graph-view.resources/node-creation-shortcuts.gif "Creating nodes with keyboard shortcuts"){width="512px"}
 
 +++
 
@@ -203,17 +204,17 @@ Removing nodes can be done in two ways, depending on how you want a lost link to
 
 +++ Delete
 
-![Deleting a node](the-graph-view.resources/node-deletion-delete.gif "Deleting a node"){width="512px"}
-
 Select a node and press <b>Delete</b>, or right-click and choose <b>Delete selection</b>. This breaks all existing connections, potentially leading to broken functionality.
+
+![Deleting a node](the-graph-view.resources/node-deletion-delete.gif "Deleting a node"){width="512px"}
 
 +++
 
 +++ Delete and relink
 
-![Deleting and relinking a node](the-graph-view.resources/node-deletion-backspace.gif "Deleting and relinking a node"){width="512px" zoomable="yes"}
-
 Select a node and press <b>Backspace</b>, or right-click and choose <b>Delete and relink</b>. This attempts to keep links when possible, preventing broken functionality.
+
+![Deleting and relinking a node](the-graph-view.resources/node-deletion-backspace.gif "Deleting and relinking a node"){width="512px" zoomable="yes"}
 
 +++
 
@@ -261,25 +262,25 @@ Hold <b>Ctrl</b> then click <b>LMB</b> on nodes. Unselected nodes are *added* to
 
 +++ Selection box
 
-![Selecting nodes with a selection box](the-graph-view.resources/node-selection-box.gif "Selecting nodes with a selection box"){width="512px" zoomable="yes"}
-
 Click <b>LMB</b> on empty space in the graph, *hold then drag* the cursor to draw a selection box. Nodes *at least partially included* in the box are selected when releasing LMB.
+
+![Selecting nodes with a selection box](the-graph-view.resources/node-selection-box.gif "Selecting nodes with a selection box"){width="512px" zoomable="yes"}
 
 +++
 
 +++ Upstream 
 
-![Selecting upstream nodes](the-graph-view.resources/node-selection-upstream.gif "Selecting upstream nodes"){width="512px" zoomable="yes"}
-
 Click <b>RMB</b> on a node and select the <b>Select upstream nodes</b> option: the node and all nodes which are part of streams connected to the node's *inputs* are selected;
+
+![Selecting upstream nodes](the-graph-view.resources/node-selection-upstream.gif "Selecting upstream nodes"){width="512px" zoomable="yes"}
 
 +++
 
 +++ Downstream
 
-![Selecting downstream nodes](the-graph-view.resources/node-selection-downstream.gif "Selecting downstream nodes"){width="512px" zoomable="yes"}
-
 Click <b>RMB</b> on a node and select the <b>Select downstream nodes</b> option: the node and all nodes which are part of streams connected to the node's *outputs* are selected.
+
+![Selecting downstream nodes](the-graph-view.resources/node-selection-downstream.gif "Selecting downstream nodes"){width="512px" zoomable="yes"}
 
 +++
 
@@ -362,25 +363,25 @@ The following operations may be performed on *existing* links:
 
 +++ Delete
 
-![Deleting links](the-graph-view.resources/links-delete.gif "Deleting links"){width="512px"}
+Delete links by either clicking <b>LMB</b> on the link and pressing *Delete*<b>, </b>or by Alt-clicking on any connection that has links. Alt-clicking deletes all links on that connection.
 
-Delete links by either clicking <b>LMB</b> on the link and pressing *Delete*<b>, </b>or by Alt-clicking on any connection that has links. Alt-clicking deletes all links on that connection;
+![Deleting links](the-graph-view.resources/links-delete.gif "Deleting links"){width="512px"}
 
 +++
 
 +++ Duplicate
 
-![Duplicating links](the-graph-view.resources/links-duplicate.gif "Duplicating links"){width="512px"}
+Duplicate links by holding <b>Ctrl</b>, clicking <b>LMB</b> on a connector and dragging the cursor. Click LMB on another connector to connect the link.
 
-Duplicate links by holding <b>Ctrl</b>, clicking <b>LMB</b> on a connector and dragging the cursor. Click LMB on another connector to connect the link;
+![Duplicating links](the-graph-view.resources/links-duplicate.gif "Duplicating links"){width="512px"}
 
 +++
 
 +++ Move
 
-![Moving links](the-graph-view.resources/links-move.gif "Moving links"){width="512px"}
-
 Links can be picked up and moved from a connector to another by holding <b>Shift</b>, clicking <b>LMB</b> on a connector and dragging the cursor. Click <b>LMB</b> on another connector to connect the link.
+
+![Moving links](the-graph-view.resources/links-move.gif "Moving links"){width="512px"}
 
 +++
 
@@ -403,6 +404,8 @@ Disabled nodes have the following behaviour:
 
 You can disable a node or a group of selected nodes by using the <b>Shift+D</b> keystroke, or by right-clicking in the graph and selecting the <b>Disable node/Disable selection</b> item in the contextual menu.
 
+![Disabling nodes](the-graph-view.resources/node-disabling.gif "Disabling nodes"){width="512px"}
+
 >[!IMPORTANT]
 >
 > Only nodes which match the following criteria may be disabled:
@@ -411,8 +414,6 @@ You can disable a node or a group of selected nodes by using the <b>Shift+D</b> 
 > * The node has only *one output*
 > * The *types* of the main input and of the output must *match* – i.e. grayscale to grayscale, color to color
 > * All selected nodes must have the *same state* – i.e. all must be enabled, the same rule applies for enabling them
-
-![Disabling nodes](the-graph-view.resources/node-disabling.gif "Disabling nodes"){width="512px"}
 
 ## Interacting with the 2D view
 
