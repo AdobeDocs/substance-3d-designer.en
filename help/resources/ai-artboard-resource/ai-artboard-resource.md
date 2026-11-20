@@ -7,26 +7,25 @@ description: "Designer > Resources > Importing Illustrator files"
 
 <table style="border: 0;">
 <tr style="border: 0;">
+<td width="15%" style="border: 0;" valign="top">
+
+<img src="ai-artboard-resource.resources/ai-filetype-icon.png" alt="Adobe Illustrator file icon">
+
+</td>
 <td width="85%" style="border: 0;" valign="top">
 
 Designer supports extracting the artboards of Adobe Illustrator files (`.ai`) into [bitmap resources](../../resources/bitmap-resource/bitmap-resource.md).
 
 [Artboards](https://helpx.adobe.com/illustrator/desktop/create-manage-artboards/add-edit-artboards/introduction-to-artboards.html) are the individual canvases in an Illustrator file. Each artboard is extracted into a separate bitmap resource.
 
->[!NOTE]
->
-> This feature is not available on Linux.  
-> On that platform, `.ai` files are imported as generic resources and existing packages referencing artboards will load with bitmap resources raising `Linked file not found` warnings. 
-
-</td>
-<td width="15%" style="border: 0;" valign="top">
-
-<img src="ai-artboard-resource.resources/ai-filetype-icon.png" alt="Adobe Illustrator file icon">
-
 </td>
 </tr>
 </table>
 
+>[!NOTE]
+>
+> This feature is not available on Linux.  
+> On that platform, `.ai` files are imported as generic resources and existing packages referencing artboards will load with bitmap resources raising `Linked file not found` warnings. 
 
 ## Importing artboards
 
@@ -93,7 +92,7 @@ See the [Auto-refresh](#auto-refresh) section below for more information on how 
 
 When the source `.ai` file is edited and saved in Illustrator, its artboards are automatically re-extracted and the corresponding bitmap resources are automatically updated.
 
-However, changes to the amount or names of the artboards are not taken into account.
+However, changes to the amount or names of the artboards are not taken into account. More specifically:
 * The names of the bitmap resources are set during the initial import and are not updated when the artboard names change.
 * Deleted artboards result in a `Linked file not found` warning being raised on the corresponding bitmap resources. The resource can still be deleted manually.
 * Added artboards are not automatically imported. You may re-import the `.ai` file to extract the new artboards into bitmap resources.

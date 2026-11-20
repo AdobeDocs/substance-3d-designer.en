@@ -7,16 +7,16 @@ description: "Designer > Resources > Importing Photoshop files"
 
 <table style="border: 0;">
 <tr style="border: 0;">
+<td width="15%" style="border: 0;" valign="top">
+
+<img src="psd-resource.resources/psd-filetype-icon.png" alt="Adobe Illustrator file icon">
+
+</td>
 <td width="85%" style="border: 0;" valign="top">
 
 Designer supports extracting the canvas and layers of Adobe Photoshop files (`.psd`) into [bitmap resources](../../resources/bitmap-resource/bitmap-resource.md).
 
 [Layers](https://helpx.adobe.com/photoshop/desktop/create-manage-layers/get-started-layers/layers-overview.html) are the individual component of an artwork in a Photoshop file. Each layer is extracted into a separate bitmap resource.
-
-</td>
-<td width="15%" style="border: 0;" valign="top">
-
-<img src="psd-resource.resources/psd-filetype-icon.png" alt="Adobe Illustrator file icon">
 
 </td>
 </tr>

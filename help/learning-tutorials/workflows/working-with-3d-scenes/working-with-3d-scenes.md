@@ -16,7 +16,7 @@ user-guide-title: ""
 
 ![Working with 3D scenes](working-with-3d-scenes.resources/workingWith3DScenes.png "Working with 3D scenes"){zoomable="yes"}
 
-Designer lets you load [3D scenes](../../essentials/glossary/glossary.md#t-scene) to work on materials in context. You can find a list of supported file formats for 3D scenes here, including a list of supported features for each format. <b>&lt;link needed&gt;</b>
+Designer lets you load [3D scenes](../../essentials/glossary/glossary.md#0-9) to work on materials in context. You can find a list of supported file formats for 3D scenes [here](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/ecosystem/import-and-export-formats).
 
 Working in context involves [overriding](overriding-scene-materials/overriding-scene-materials.md) one of the scene’s [materials](../../essentials/glossary/glossary.md#m) to replace it with a material authored in Designer.  
 You may start from scratch using any of the Substance graph templates available in Designer or [extract values and textures](extracting-materials/extracting-materials.md) from the 3D scene’s material as a starting point.

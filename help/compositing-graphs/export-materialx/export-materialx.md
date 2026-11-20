@@ -230,7 +230,6 @@ That shader has a dedicated `DisplacementGraph` as input, which contains the exp
     <texcoord name="geometry_height_PrimvarReader" type="vector2" nodedef="ND_texcoord_vector2" />
     <output name="displacement_out" type="float" nodename="geometry_height_subtract" />
   </nodegraph>
-
 ```
 
 +++
