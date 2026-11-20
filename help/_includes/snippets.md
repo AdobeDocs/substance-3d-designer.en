@@ -4,7 +4,7 @@
 
 <tr style="border: 0">
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
-        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-generic-card.png" alt="Filters" />
+        <img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-generic-card.png" alt="Filters" />
     </td>
     <td style="border: 0">
         <h3>Filters</h3>
@@ -20,7 +20,7 @@
 
 <tr style="border: 0">
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
-        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-generic-card.png" alt="Functions in Substance graphs" />
+        <img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-generic-card.png" alt="Functions in Substance graphs" />
     </td>
     <td style="border: 0">
         <h3>Functions in Substance graphs</h3>
@@ -36,7 +36,7 @@
 
 <tr style="border: 0">
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
-        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-generic-card.png" alt="Pixel processor" />
+        <img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-generic-card.png" alt="Pixel processor" />
     </td>
     <td style="border: 0">
         <h3>Pixel processor</h3>
@@ -53,7 +53,7 @@
 
 <tr style="border: 0">
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
-        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-generic-card.png" alt="Ornate fabric" />
+        <img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-generic-card.png" alt="Ornate fabric" />
     </td>
     <td style="border: 0">
         <h3>Ornate fabric</h3>
@@ -69,7 +69,7 @@
 
 <tr style="border: 0">
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
-        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-generic-card.png" alt="Inheritance" />
+        <img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-generic-card.png" alt="Inheritance" />
     </td>
     <td style="border: 0">
         <h3>Inheritance</h3>
@@ -85,7 +85,7 @@
 
 <tr style="border: 0">
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
-        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-abstract-fabric-card.png" alt="Abstract fabric" />
+        <img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-abstract-fabric-card.png" alt="Abstract fabric" />
     </td>
     <td style="border: 0">
         <h3>Abstract fabric</h3>
@@ -101,11 +101,12 @@
 
 <tr style="border: 0">
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
-        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-brick-wall-card.png" alt="Brick wall" />
+        <img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-brick-wall-card.png" alt="Brick wall" />
     </td>
     <td style="border: 0">
-        <h3>Brick wall</h3>
+        <h3>Brick wall</h3>        
         <p>Template for a simple wall of bricks with mortar.<br>This sample demonstrates how to build a full material from a Tile generator node, and introduces essential nodes for working with tiling patterns.</p>
+        <p><img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-beginner-tag.png" alt="Beginner tag" height="22" /></p>        
         <p><i>Minimum version: 15.1.0</i></p>
     </td>
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
@@ -117,11 +118,12 @@
 
 <tr style="border: 0">
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
-        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-leather-card.png" alt="Leather" />
+        <img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-leather-card.png" alt="Leather" />
     </td>
     <td style="border: 0">
         <h3>Leather</h3>
         <p>Template for a simple leather material.<br>This template demonstrates a quick trick to create a realistic leather base.</p>
+        <p><img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-beginner-tag.png" alt="Beginner tag" height="22" /></p>        
         <p><i>Minimum version: 15.1.0</i></p>
     </td>
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
@@ -133,11 +135,12 @@
 
 <tr style="border: 0">
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
-        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-metal-card.png" alt="Metal" />
+        <img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-metal-card.png" alt="Metal" />
     </td>
     <td style="border: 0">
         <h3>Metal</h3>
         <p>Template for a simple sheet of metal material.<br>This sample demonstrates how Roughness and Normal channels can do the heavy lifting in materials that are otherwise light in features, with its flat color and height yet rich finish.</p>
+        <p><img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-beginner-tag.png" alt="Beginner tag" height="22" /></p>        
         <p><i>Minimum version: 15.1.0</i></p>
     </td>
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
@@ -149,7 +152,7 @@
 
 <tr style="border: 0">
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
-        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-quilted-satin-card.png" alt="Quilted satin" />
+        <img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-quilted-satin-card.png" alt="Quilted satin" />
     </td>
     <td style="border: 0">
         <h3>Quilted satin</h3>
@@ -165,7 +168,7 @@
 
 <tr style="border: 0">
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
-        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-recycled-plastic-card.png" alt="Recycled plastic" />
+        <img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-recycled-plastic-card.png" alt="Recycled plastic" />
     </td>
     <td style="border: 0">
         <h3>Recycled plastic</h3>
@@ -181,7 +184,7 @@
 
 <tr style="border: 0">
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
-        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-rusty-bolts-card.png" alt="Rusty bolts" />
+        <img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-rusty-bolts-card.png" alt="Rusty bolts" />
     </td>
     <td style="border: 0">
         <h3>Rusty bolts</h3>
@@ -197,7 +200,7 @@
 
 <tr style="border: 0">
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
-        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-stone-ground-card.png" alt="Stone ground" />
+        <img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-stone-ground-card.png" alt="Stone ground" />
     </td>
     <td style="border: 0">
         <h3>Stone ground</h3>
@@ -213,7 +216,7 @@
 
 <tr style="border: 0">
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
-        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-stylized-mosaic-card.png" alt="Stylized mosaic" />
+        <img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-stylized-mosaic-card.png" alt="Stylized mosaic" />
     </td>
     <td style="border: 0">
         <h3>Stylized mosaic</h3>
@@ -229,11 +232,12 @@
 
 <tr style="border: 0">
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
-        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-wood-card.png" alt="Wood" />
+        <img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-wood-card.png" alt="Wood" />
     </td>
     <td style="border: 0">
         <h3>Wood</h3>
         <p>Template for a simple wood section material.<br>This sample is packed with useful tricks and techniques, especially for building wood veins, and manages to create realistic wood while keeping the graph light.</p>
+        <p><img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-beginner-tag.png" alt="Beginner tag" height="22" /></p>        
         <p><i>Minimum version: 15.1.0</i></p>
     </td>
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
@@ -245,7 +249,7 @@
 
 <tr style="border: 0">
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
-        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-pixel-processor-loop-card.png" alt="Wood" />
+        <img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-pixel-processor-loop-card.png" alt="Wood" />
     </td>
     <td style="border: 0">
         <h3>Pixel Processor: Loop</h3>
@@ -261,7 +265,7 @@
 
 <tr style="border: 0">
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
-        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-pixel-processor-convolution-card.png" alt="Wood" />
+        <img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-pixel-processor-convolution-card.png" alt="Wood" />
     </td>
     <td style="border: 0">
         <h3>Pixel Processor: Convolution</h3>
@@ -277,7 +281,7 @@
 
 <tr style="border: 0">
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
-        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-fx-maps-grid-card.png" alt="Wood" />
+        <img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-fx-maps-grid-card.png" alt="Wood" />
     </td>
     <td style="border: 0">
         <h3>FX-Maps: Grid</h3>
@@ -293,7 +297,7 @@
 
 <tr style="border: 0">
     <td style="border: 0; vertical-align: top; padding-top: 30px" width="128">
-        <img class="modal-image" src="/help/learning-tutorials/all-samples/all-samples.resources/sample-fx-maps-noise-card.png" alt="Wood" />
+        <img src="/help/learning-tutorials/all-samples/all-samples.resources/sample-fx-maps-noise-card.png" alt="Wood" />
     </td>
     <td style="border: 0">
         <h3>FX-Maps: Noise</h3>

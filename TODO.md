@@ -39,7 +39,7 @@
 
 ### Changes
 
-* [ ] Restructure [Working with splines](help/learning-tutorials/nodes/working-with-path-and-splines/working-with-path-and-spline-tools.md) to prioritize splines
+* [ ] Restructure [Working with splines](help/learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md) to prioritize splines
 * [ ] Update `values-in-compositing-graphs` page to account for new constant value nodes
 
 ### Fixes
@@ -84,17 +84,16 @@
 
 #### Additions
 
-* [ ] Landing page
-* [ ] 'New features' section
-* [ ] 'Functions' section (?)
+* [X] Landing page
 
 Microsite for glossary?
 
 ### Import `.ai` files
 
 * [X] Add `.ai` resource page
-* [ ] Update `bitmap-resource` page
-* [ ] Update `vector-graphics` page
+* [X] Add `.psd` resource page
+* [X] Update `bitmap-resource` page
+* [X] Update `vector-graphics` page
 * [X] Update `resources` page
 
 ### MaterialX export
@@ -106,7 +105,7 @@ Microsite for glossary?
 ### Others
 
 * [X] Update `bitmap` atomic node page to include new parameters
-* [ ] Update `frame` page with new modifier to ignore frames in marquee selection
+* [X] Update `frame` page with new modifier to ignore frames in marquee selection
 * [ ] Add links to new content in `version-16-1` page
-* [ ] New option in Preferences for random frame color
+* [X] New option in Preferences for random frame color
 * [ ] Update `vector-editing-tools` page visuals with new interaction visualizations

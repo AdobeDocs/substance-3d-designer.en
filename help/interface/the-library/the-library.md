@@ -33,7 +33,7 @@ It monitors *folders* on your hard drive or over a network which are added to th
 
 The **Library** can monitor all assets which are supported [Resources](../../resources/resources.md):
 
-* Graphs from [Substance Packages](../../getting-started/overview/overview.md) (SBS) and [Substance Archives](../../getting-started/overview/overview.md) (SBSAR)
+* Graphs from [Substance Packages](../../before-you-start/overview/overview.md) (SBS) and [Substance Archives](../../before-you-start/overview/overview.md) (SBSAR)
 * [Bitmap images](../../resources/bitmap-resource/bitmap-resource.md)
 * [Vector images](../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)
 * [Function graphs](../../function-graphs/function-graphs.md)
@@ -74,7 +74,7 @@ The default categories include:
 
 The content of the <b>Library</b> is displayed as *labelled thumbnails*. These thumbnails will have a different aspect depending on the following factors:
 
-* [Substance graphs](../../compositing-graphs/substance-compositing-graphs.md) in [SBS](../../getting-started/overview/overview.md) and [SBSAR](../../getting-started/overview/overview.md) files are represented by their *first output*, or by their *custom icon* if one was set by the graph's author
+* [Substance graphs](../../compositing-graphs/substance-compositing-graphs.md) in [SBS](../../before-you-start/overview/overview.md) and [SBSAR](../../before-you-start/overview/overview.md) files are represented by their *first output*, or by their *custom icon* if one was set by the graph's author
 * [Bitmaps](../../resources/bitmap-resource/bitmap-resource.md) and [vector graphics (SVG)](../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md) are represented by a *miniature render* of the bitmap itself
 * [3D scenes](../../resources/3d-scene-resource/3d-scene-resource.md), [Function graphs](../../function-graphs/the-function-graph/the-function-graph.md), [fonts](../../resources/font-resource/font-resource.md) and [AxF](../../resources/axf-appearance-exchange/axf-appearance-exchange-format.md) files are represented by *generic icons* for each type
 

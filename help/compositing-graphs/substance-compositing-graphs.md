@@ -27,7 +27,7 @@ user-guide-title: ""
 
 The results can be in the form of a simple black-and-white pattern, a filter that only runs on other images and doesn't generate content by itself, or even a full-fledged procedural material with multiple channels.
 
-Substance graphs are[ the most widely supported type of graph](../getting-started/overview/overview.md), and can be exported and used in a plethora of different workflows.
+Substance graphs are[ the most widely supported type of graph](../before-you-start/overview/overview.md), and can be exported and used in a plethora of different workflows.
 
 </td>
 </tr>

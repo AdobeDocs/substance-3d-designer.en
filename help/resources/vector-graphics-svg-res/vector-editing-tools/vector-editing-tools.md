@@ -265,7 +265,7 @@ Shapes are arranged in a *stack*, which sets the *order* of the shapes in the ca
 +++
 
 +++Send to new SVG image
-You can use shapes in the current image to create a *new [SVG resource](../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)* in the current [SBS package](../../../getting-started/overview/overview.md). To that regard, the following actions are available:
+You can use shapes in the current image to create a *new [SVG resource](../../../resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)* in the current [SBS package](../../../before-you-start/overview/overview.md). To that regard, the following actions are available:
 
 <b>Copy selection to new SVG</b>: Creates a new SVG resource, and copies the selected shapes *in place* in this new image.
 

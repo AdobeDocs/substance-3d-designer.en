@@ -37,7 +37,7 @@ For instance, users with an <b>Nvidia dGPU</b> can do the following:
 
 >[!WARNING]
 >
-> Please note integrated GPUs (iGPU) are *not supported*. You can learn more on the [System requirements](../../getting-started/system-requirements/system-requirements.md) page.
+> Please note integrated GPUs (iGPU) are *not supported*. You can learn more on the [System requirements](../../before-you-start/system-requirements/system-requirements.md) page.
 
 ## Low performance: Displacement on high poly meshes
 
@@ -98,7 +98,7 @@ Version 15.0 and higher
 
 Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md) introduced our new in-house [3D renderers](../../interface/3d-view/3d-renderers/3d-renderers.md), which use modern technologies and therefore are not supported by older GPUs.
 
-Supported GPUs include NVIDIA RTX 20 series (Turing) or higher, as per Designer's [system requirements](../../getting-started/system-requirements/system-requirements.md).
+Supported GPUs include NVIDIA RTX 20 series (Turing) or higher, as per Designer's [system requirements](../../before-you-start/system-requirements/system-requirements.md).
 
 You may continue using the OpenGL renderer by default, by using the [new option in the Project settings](../../interface/preferences-window/project-settings/project-settings.md):
 
@@ -128,7 +128,7 @@ In versions 15.0.0 and higher, the 'Renderer not supported' message appears in t
 
 Designer [15.0.0](../../release-notes/version-15-0/version-15-0.md) introduced our new in-house [3D renderers](../../interface/3d-view/3d-renderers/3d-renderers.md), which use modern technologies and therefore are not supported by older GPUs.
 
-Supported GPUs include NVIDIA RTX 20 series (Turing) or higher, as per Designer's [system requirements](../../getting-started/system-requirements/system-requirements.md).
+Supported GPUs include NVIDIA RTX 20 series (Turing) or higher, as per Designer's [system requirements](../../before-you-start/system-requirements/system-requirements.md).
 
 On default settings, the 3D View will automatically fall back to the OpenGL renderer, if the 'Default renderer' option is set to 'Default (predefined renderer)' in the [Project settings](../../interface/preferences-window/project-settings/project-settings.md).
 
@@ -227,7 +227,7 @@ The shading of objects relies on their normal, tangent and binormal vectors. The
 
 For instance, a scale of 2 and a bias of -1 adapts the x value from `[0, 1]` to `[-1, 1]` thusly: `x * 2 - 1`.
 
-Designer does not apply a normal scale and bias unless they are specified by a 3D mesh. If that information is missing, a warning is raised in the Console when [overriding any of its materials](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md):
+Designer does not apply a normal scale and bias unless they are specified by a 3D mesh. If that information is missing, a warning is raised in the Console when [overriding any of its materials](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md):
 
 ```
 [SceneGraph]No 'scale' or 'bias' defined on the UsdUVTexture shader '/root/material/<materialName>' (the rendering may be incorrect)
@@ -238,7 +238,7 @@ Designer does not apply a normal scale and bias unless they are specified by a 3
 
 For scenes exported to USD formats a while ago: Reexport the scene using a recent version of USD, which will include the necessary data. Pay attention to properties related to normal scale and bias if there are any, which will depend on the software used to export the scene.
 
-When [overriding a material](../../learning-tutorials/3d-view/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md), Designer processes the mesh and computes any missing data related ot its normals, tangents and binormals. If Designer's default scale and bias happen to match the ones required for the mesh, then the mesh will look correct when overridden.
+When [overriding a material](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md), Designer processes the mesh and computes any missing data related ot its normals, tangents and binormals. If Designer's default scale and bias happen to match the ones required for the mesh, then the mesh will look correct when overridden.
 
 ## Crash when starting 3D View
 
@@ -248,7 +248,7 @@ Designer crashes at the time of starting the 3D View, when creating a project, l
 
 ![(tick)](3d-view-issues.resources/check.svg) **Recommended steps**
 
-First, make sure your system meets Designer's [system requirements](../../getting-started/system-requirements/system-requirements.md).
+First, make sure your system meets Designer's [system requirements](../../before-you-start/system-requirements/system-requirements.md).
 
 Then, update your graphics drivers. You can find the latest drivers for your GPU by following these links:   [NVIDIA](https://www.nvidia.com/Download/index.aspx?lang=en-us)  |  [AMD](https://www.amd.com/en/support)  |  [Intel](https://downloadcenter.intel.com/product/80939/Graphics-Drivers)
 
