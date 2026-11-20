@@ -126,14 +126,14 @@ Note that when the total size of the selected nodes is greater than the space av
 <tr style="border: 0;">
 <td width="58.33%" style="border: 0;" valign="top">
 
-![Node alignment tools: horizontal distribution](node-alignment-tools.resources/node-alignment-distribute-h.gif "Node alignment tools: horizontal distribution"){zoomable="yes"}
+![Node alignment tools: horizontal distribution](node-alignment-tools.resources/node-distribution-h.gif "Node alignment tools: horizontal distribution"){zoomable="yes"}
 
 *Horizontally*
 
 </td>
 <td width="100.00%" style="border: 0;" valign="top">
 
-![Node alignment tools: vertical distribution](node-alignment-tools.resources/node-alignment-distribute-v.gif "Node alignment tools: vertical distribution"){zoomable="yes"}
+![Node alignment tools: vertical distribution](node-alignment-tools.resources/node-distribution-v.gif "Node alignment tools: vertical distribution"){zoomable="yes"}
 
 *Vertically*
 
