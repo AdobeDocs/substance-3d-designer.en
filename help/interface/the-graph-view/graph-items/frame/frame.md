@@ -21,7 +21,7 @@ user-guide-title: ""
 ![Graph item: Frame](../graph-items.resources/graphatomic_frame.png "Graph item: Frame"){width="200px"}
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75.00%" style="border: 0;" valign="top">
 
 A frame eases the readability and layout of graphs, by visually grouping objects in that graph and letting you easily move all those objects together.
 

@@ -21,7 +21,7 @@ user-guide-title: ""
 ![Graph item: Comment](../graph-items.resources/graphatomic_comment.png "Graph item: Comment"){width="200px"}
 
 </td>
-<td width="100%" style="border: 0;" valign="top">
+<td width="75%" style="border: 0;" valign="top">
 
 A comment is simply a piece of free-floating text that can be placed anywhere in a graph.
 
