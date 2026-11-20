@@ -46,19 +46,23 @@ The <b>New Explorer</b>, <b>New 3D view</b> and <b>New Library view</b> options 
 </tr>
 </table>
 
-## Resizing docks
++++ Resizing docks
 
 Docks can be resized by moving any of their edges. Other docks will be resized dynamically to fit.
 
 ![Resizing docks](customizing-your-workspace.resources/interface-customisation-resize.gif "Resizing docks")
 
-## Moving docks
++++
+
++++ Moving docks
 
 Any dock may be moved around the main window using its *title bar*. Depending on the location the dock is moved to, docks will be resized to fit.
 
 ![Moving docks](customizing-your-workspace.resources/interface-customisation-move.gif "Moving docks")
 
-## Tabbing docks
++++
+
++++ Tabbing docks
 
 Docks may be stacked into tabs. This is useful to save screen real estate or aggregate views which relate to each other in some way.
 
@@ -66,7 +70,9 @@ You can tab docks by moving a dock using its title bar *over an existing dock* s
 
 ![Tabbing docks](customizing-your-workspace.resources/interface-customisation-tab.gif "Tabbing docks")
 
-## Undocking
++++
+
++++ Undocking
 
 A dock may be undocked into a *floating window* which may be resized and moved out of the main window, including off to another display.
 
@@ -75,9 +81,12 @@ This can be done in two ways:
 * Moving the dock using its *title bar* and placing it either *out of the main window* or on an area of the main window which is *not a dock*. You may redock this dock either by moving it on another dock *in the main window* or by clicking the <b>![](customizing-your-workspace.resources/dock-icons-redock.png) Redock</b> button;
 * Clicking the <b>![](customizing-your-workspace.resources/dock-icons-undock.png) Undock</b> button. An dock undocked with this method may *only* be redocked by clicking the <b>![](customizing-your-workspace.resources/dock-icons-redock.png) Redock</b> button.
 
+
 ![Undocking](customizing-your-workspace.resources/interface-customisation-undock.gif "Undocking")
 
-## Maximizing docks
++++
+
++++ Maximizing docks
 
 Any dock may be maximised to fit the area or its *parent window*:
 
@@ -110,7 +119,9 @@ Maximised docks may be minimised into the size and location they held *before be
 
 ![Maximizing docks](customizing-your-workspace.resources/interface-customisation-maximise.gif "Maximizing docks")
 
-## Pinning docks
++++
+
++++ Pinning docks
 
 Pinning a dock *prevents it from being populated* with other content or a different view.
 
@@ -128,7 +139,9 @@ Pinning docks empowers you with the following abilities:
 
 ![Pinning docks](customizing-your-workspace.resources/interface-customisation-pin.gif "Pinning docks")
 
-## Closing docks
++++
+
++++ Closing docks
 
 Any dock may be closed by clicing its ![](customizing-your-workspace.resources/dock-icons-close.png) <b>Close</b> button.
 
@@ -139,3 +152,5 @@ The entire user interface can be reset into its default layout by opening the <b
 Their display state will also be reset, meaning that closed docks may be *reopened* (e.g. 3D view) and displayed docks may be *closed* (e.g. Console, Dependency manager, docks created by plugins).
 
 ![Reset layout](customizing-your-workspace.resources/interface-customisation-reset.gif "Reset layout")
+
++++
