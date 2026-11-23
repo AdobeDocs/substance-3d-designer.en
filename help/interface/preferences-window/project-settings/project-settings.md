@@ -114,9 +114,15 @@ Please refer to the [Color Management](../../../color-management/color-managemen
 
 ### Library
 
-This section lets you <b>manage the custom content</b> of the [Library](../../../interface/the-library/the-library.md).
+This section lets you **manage the custom content** of the [Library](../../../interface/the-library/the-library.md).
 
-The content of all folders listed in the <b>Paths added</b> list will be included in the Library. Any change to the content are reflected in the Library, following a refresh period which can be set in the [Library](../../../interface/preferences-window/preferences-window.md) [tab](../../../interface/preferences-window/preferences-window.md) of the [Preferences](../../../interface/preferences-window/preferences-window.md) window.
+The content of all folders listed in the **Paths added** list will be included in the Library. Any change to the content are reflected in the Library, following a refresh period which can be set in the [Library](../../../interface/preferences-window/preferences-window.md) [tab](../../../interface/preferences-window/preferences-window.md) of the [Preferences](../../../interface/preferences-window/preferences-window.md) window.
+
+| Name | Description |
+|:--|:--|
+| **Show graphs in the Library by default**<br>*Default: Checked* | Set the **Show in the Library** attribute to `Yes` by default for new graphs. |
+| **Show resources in the Library by default**<br>*Default: Checked* | Set the **Show in the Library** attribute to `Yes` by default for new or imported resources. |
+| **Show layers in Photoshop documents**<br>*Default: Checked* | If a [Photoshop document](../../../resources/psd-resource/psd-resource.md) is included in the Library, list its layers as separate items in addition to the document itself.<br>This also applies to [artboards of Illustrator files](../../../resources/ai-artboard-resource/ai-artboard-resource.md). |
 
 In the columns of the list, you can find options giving you more granular control over the way the content of these folders are added to the Library:
 
@@ -125,18 +131,10 @@ In the columns of the list, you can find options giving you more granular contro
 * **Exclude pattern:** Files which *name* matches the input Regex (regular expression) are *not* shown in the Library (e.g. `wip-*`) . Learn more about the regular expression syntax [here](https://doc.qt.io/qt-5/qregularexpression.html#wildcardToRegularExpression)
 * **Exclude extension:** Files which *extension* include the input text string are *not* shown in the Library. Multiple strings should be separated by `;` semicolons. (E.g. `jpg;png;tif;fbx`)
 
-If SBS packages are added to the Library, the **graphs** and **resources** it contains can be *shown in the Library* as separate entries, if their **Visible In Library** parameter is set to 'Yes'.  
-Options are available to define if this parameter should be set to 'Yes' *by default* when creating/adding a new graph or resource in a package.
-
-*Default: Checked*
-
-If a [Photoshop](https://www.adobe.com/products/photoshop.html) document (\*.PSD file) included in the Library has <b>multiple layers</b>, an option lets you display the content of *each layer as a separate image entry* in the Library.
-
-*Default: Checked*
 
 >[!NOTE]
 >
-> While your custom resources will be added to the Library, it might *not be visible* because of the filtering rules set for the existing Library categories. We recommend creating *your own filters* organised in folders, to ensure your content can be reliably found while working on your projects.  
+> While your custom resources will be added to the Library, it might *not be visible* because of the filtering rules set for the existing Library categories. We recommend creating *your own filters* organized in folders, to ensure your content can be reliably found while working on your projects.  
 > See the [Managing custom content and filters](../../the-library/managing-custom-content/managing-custom-content-and-filters.md) section of the documentation for more information.
 
 ### Python
