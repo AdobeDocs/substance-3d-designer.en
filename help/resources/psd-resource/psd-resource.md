@@ -66,10 +66,7 @@ This also applies to the flattened canvas, which is named after the `.psd` file.
 
 When using the bitmaps resources in a Substance graph as [Bitmap nodes](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md), you may use the nodes' **Resize mode** parameter to control how the layers are mapped to textures in power-of-two resolutions.
 
->[!NOTE]
-> 
-> If the Photoshop file uses *fonts* that are not installed on your system, the layers will be rasterized with missing glyphs.  
-> In that case you may need to install the fonts or rasterize the text into pixels in Photoshop before importing.
+The Bitmap node is automatically created at the smallest power-of-two resolution that can fit the layer, and its **Resize mode** parameter is set to `Stretch` by default.
 
 </td>
 <td width="30%" style="border: 0;" valign="top">
@@ -79,6 +76,11 @@ When using the bitmaps resources in a Substance graph as [Bitmap nodes](../../co
 </td>
 </tr>
 </table>
+
+>[!NOTE]
+> 
+> If the Photoshop file uses *fonts* that are not installed on your system, the layers will be rasterized with missing glyphs.  
+> In that case you may need to install the fonts or rasterize the text into pixels in Photoshop before importing.
 
 ### Layer file as identifier
 

@@ -65,10 +65,7 @@ Each bitmap resource is a [rasterization](../../learning-tutorials/essentials/gl
 
 When using the resource in a Substance graph as a [Bitmap node](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md), you may use the node's **Resize mode** parameter to control how the artboard is mapped to a texture in a power-of-two resolution.
 
->[!NOTE]
-> 
-> If the Illustrator file uses *fonts* that are not installed on your system, the artboards will be rasterized with missing glyphs.  
-> In that case you may need to install the fonts or convert the text to outlines in Illustrator before importing.
+The Bitmap node is automatically created at the smallest power-of-two resolution that can fit the artboard, and its **Resize mode** parameter is set to `Stretch` by default.
 
 </td>
 <td width="30%" style="border: 0;" valign="top">
@@ -78,6 +75,11 @@ When using the resource in a Substance graph as a [Bitmap node](../../compositin
 </td>
 </tr>
 </table>
+
+>[!NOTE]
+> 
+> If the Illustrator file uses *fonts* that are not installed on your system, the artboards will be rasterized with missing glyphs.  
+> In that case you may need to install the fonts or convert the text to outlines in Illustrator before importing.
 
 ### Index as identifier
 

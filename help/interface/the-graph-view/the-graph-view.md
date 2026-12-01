@@ -54,7 +54,7 @@ Use <b>MouseWheel / Alt + RMB</b> to zoom at the position of cursor in the graph
 +++ Focus
 
 Focus on the selected node(s), or the whole graph if nothing is selected, with the <b>F key</b>.
-
+Links are ignored: only nodes are considered in the framing.
 
 ![Focusing in the graph view](the-graph-view.resources/navigating-focus.gif "Focusing in the graph view"){width="512px"}
 
