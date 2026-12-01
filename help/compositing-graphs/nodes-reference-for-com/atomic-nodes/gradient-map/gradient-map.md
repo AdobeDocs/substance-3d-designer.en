@@ -10,6 +10,7 @@ helpx_tags: ""
 title: Gradient map
 user-guide-description: ""
 user-guide-title: ""
+hold: true
 ---
 
 # Gradient map
@@ -18,7 +19,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Gradient map](gradient-map.resources/comp_gradient_1.png "Atomic node: Gradient map"){width="100%"}
+![Atomic node: Gradient map](../atomic-nodes.resources/comp_gradient.png "Atomic node: Gradient map"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 

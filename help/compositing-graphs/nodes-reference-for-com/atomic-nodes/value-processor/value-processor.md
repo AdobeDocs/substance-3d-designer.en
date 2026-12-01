@@ -10,6 +10,7 @@ helpx_tags: ""
 title: Value processor
 user-guide-description: ""
 user-guide-title: ""
+hold: true
 ---
 
 # Value processor
@@ -18,7 +19,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Value processor](value-processor.resources/comp_valueprocessor_1.png "Atomic node: Value processor"){width="100%"}
+![Atomic node: Value processor](../atomic-nodes.resources/comp_valueprocessor.png "Atomic node: Value processor"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 
@@ -45,8 +46,9 @@ It is comparable to a [Pixel processor](../../../../compositing-graphs/nodes-ref
 >[!TIP]
 >
 > This node is a good starting point for learning about [Substance function graphs](../../../../function-graphs/the-function-graph/the-function-graph.md).
-> 
 > Also consider that working with this type of graph and performing mathematical operations is mandatory for getting anything out of this node.
+> 
+> The [Pixel processor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/pixel-processor/pixel-processor.md) node page provides useful sample projects to work with functions graphs.
 
 
 ## Parameters

@@ -10,6 +10,7 @@ helpx_tags: ""
 title: Pixel processor
 user-guide-description: ""
 user-guide-title: ""
+hold: true
 ---
 
 # Pixel processor
@@ -18,7 +19,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Pixel processor](pixel-processor.resources/comp_pixelprocessor_1.png "Atomic node: Pixel processor"){width="100%"}
+![Atomic node: Pixel processor](../atomic-nodes.resources/comp_pixelprocessor.png "Atomic node: Pixel processor"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 
@@ -47,18 +48,16 @@ Similar to [FX-Map](../../../../function-graphs/fxmaps/fxmaps.md), it requires t
 
 The Pixel Processor is similar to the [Value processor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md), which runs on only single values and can provide a nice optimization compared to the Pixel processor.
 
-For anybody used to creating [shader](../../../../glossary/glossary.md) functions in node-based editors, the Pixel processor should offer a familiar environment.
-
+For anybody used to creating [shader](../../../../learning-tutorials/essentials/glossary/glossary.md#s) functions in node-based editors, the Pixel processor should offer a familiar environment.
 
 >[!TIP]
 >
-> An annotated project file demonstrating simple uses of the Pixel processor node is available in the [Sample Substance graphs](../../../../compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md) section of this documentation.
+> See the [Sample projects](#sample-projects) section below for getting started with Pixel processors and [Substance function graphs](../../../../function-graphs/the-function-graph/the-function-graph.md).
+> Working with this type of graph and performing mathematical operations is mandatory for getting anything out of this node.
+>
+> The [Value processor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md) node is also a good starting point for learning about .
 > 
-> The [Value processor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md) node is a good starting point for learning about [Substance function graphs](../../../../function-graphs/the-function-graph/the-function-graph.md).
-> 
-> Also consider that working with this type of graph and performing mathematical operations is mandatory for getting anything out of this node.
-> 
-> We also recommend being familiar with the concept of [UVs](../../../../glossary/glossary.md), [texture sampling](../../../../glossary/glossary.md) and vectors.
+> We also recommend being familiar with the concept of [UVs](../../../../learning-tutorials/essentials/glossary/glossary.md#u), [texture sampling](../../../../learning-tutorials/essentials/glossary/glossary.md#t) and vectors.
 
 
 ## Parameters
@@ -66,7 +65,7 @@ For anybody used to creating [shader](../../../../glossary/glossary.md) function
 |  |  |
 | --- | --- |
 | <b>Color mode</b> *Boolean* | Toggles between a grayscale and a color output image. |
-| <b>Per pixel function</b> *Float/Float4* | [Substance function graph](../../../../function-graphs/the-function-graph/the-function-graph.md) evaluated per pixel in the output image.   Use the [Get Float2](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md) node set to the <b>$pos</b> variable to access the [normalized](../../../../glossary/glossary.md) position of the current pixel. |
+| <b>Per pixel function</b> *Float/Float4* | [Substance function graph](../../../../function-graphs/the-function-graph/the-function-graph.md) evaluated per pixel in the output image.   Use the [Get Float2](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/get-nodes/get-nodes.md) node set to the <b>$pos</b> variable to access the [normalized](../../../../learning-tutorials/essentials/glossary/glossary.md#n) position of the current pixel. |
 
 ## Input connectors
 
@@ -78,3 +77,13 @@ For anybody used to creating [shader](../../../../glossary/glossary.md) function
 ## Examples
 
 *Coming soon.*
+
+
+## Sample projects
+
+<table style="border: 0">
+{{sample-pixel-processor}}
+{{sample-pixel-processor-convolution}}
+{{sample-pixel-processor-loop}}
+{{sample-functions-in-sbs-graphs}}
+</table>

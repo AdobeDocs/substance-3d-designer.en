@@ -10,6 +10,7 @@ helpx_tags: ""
 title: Directional warp
 user-guide-description: ""
 user-guide-title: ""
+hold: true
 ---
 
 # Directional warp
@@ -18,7 +19,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Directional warp](directional-warp.resources/comp_directionalwarp_1.png "Atomic node: Directional warp"){width="100%"}
+![Atomic node: Directional warp](../atomic-nodes.resources/comp_directionalwarp.png "Atomic node: Directional warp"){width="200px"}
 
 **<b>In:</b> Atomic Nodes**
 

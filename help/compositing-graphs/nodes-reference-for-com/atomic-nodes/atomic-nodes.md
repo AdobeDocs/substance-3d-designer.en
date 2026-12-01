@@ -10,6 +10,7 @@ helpx_tags: ""
 title: Atomic nodes
 user-guide-description: ""
 user-guide-title: ""
+hold: true
 ---
 
 # Atomic nodes
@@ -18,11 +19,11 @@ Atomic nodes are the basic building blocks of Substance graphs.
 
 All other Substance graph nodes in the [Library](../../../interface/the-library/the-library.md) are built out of atomic nodes, should you break them down to their lowest level.
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-[![Atomic node: Bitmap](atomic-nodes.resources/comp_bitmap_1.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)
+[![Atomic node: Bitmap](atomic-nodes.resources/comp_bitmap.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)
 
 [Bitmap](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md)
 
@@ -58,7 +59,7 @@ All other Substance graph nodes in the [Library](../../../interface/the-library/
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -98,7 +99,7 @@ All other Substance graph nodes in the [Library](../../../interface/the-library/
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -138,7 +139,7 @@ All other Substance graph nodes in the [Library](../../../interface/the-library/
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -178,7 +179,7 @@ All other Substance graph nodes in the [Library](../../../interface/the-library/
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -189,7 +190,7 @@ All other Substance graph nodes in the [Library](../../../interface/the-library/
 </td>
 <td style="border: 0;" valign="top">
 
-[![Atomic node: Channels shuffle](atomic-nodes.resources/comp_shuffle_1.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/channel-shuffle/channel-shuffle.md)
+[![Atomic node: Channels shuffle](atomic-nodes.resources/comp_shuffle.png)](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/channel-shuffle/channel-shuffle.md)
 
 [Channels shuffle](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/channel-shuffle/channel-shuffle.md)
 
@@ -218,7 +219,7 @@ All other Substance graph nodes in the [Library](../../../interface/the-library/
 </tr>
 </table>
 
-<table>
+<table style="table-layout:fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -243,12 +244,8 @@ All other Substance graph nodes in the [Library](../../../interface/the-library/
 </td>
 <td style="border: 0;" valign="top">
 
-
-
 </td>
 <td style="border: 0;" valign="top">
-
-
 
 </td>
 </tr>
@@ -258,28 +255,28 @@ All other Substance graph nodes in the [Library](../../../interface/the-library/
 
 There are several ways to create atomic nodes in Substance graphs:
 
-### <b>The node palette</b>
+### The node palette
 
-![](atomic-nodes.resources/atomic-bar.png)
+![](atomic-nodes.resources/node-palette.png)
 
 The node palette sits in the [Graph View toolbar](../../../interface/the-graph-view/the-graph-view.md) and provides easy access to atomic nodes: simply click a node or drag it in the graph.
 
-The palette is toggled using this button: ![](atomic-nodes.resources/node-palette-toggle.png)
+The palette is toggled using this button:  ![](atomic-nodes.resources/node-palette-toggle.png)
 
-### <b>The node menu</b>
+### The node menu
 
 Press *Spacebar* or *Tab* in the Graph View displays a searchable list of nodes and lists all atomic nodes by default.
 
 The search field lets you browse [all the other nodes in the Library](../../../compositing-graphs/nodes-reference-for-com/node-library/node-library.md), including [your own content](../../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md) (if added).
 
-### <b>The graph contextual menu</b>
+### The graph contextual menu
 
 Right-click in the graph and go to the 'Add node' submenu to access a list of atomic nodes.
 
-### <b>The Library</b>
+### The Library
 
 The 'Atomic nodes' category of the [Library](../../../interface/the-library/the-library.md) hosts all atomic nodes. They can be dragged and dropped into a Substance graph.
 
-### <b>Keyboard shortcuts</b>
+### Keyboard shortcuts
 
 You can define [your own keyboard shortcuts](../../../interface/preferences-window/preferences-window.md) to instantly create any node in a graph, including atomic nodes.

@@ -10,6 +10,7 @@ helpx_tags: ""
 title: HSL
 user-guide-description: ""
 user-guide-title: ""
+hold: true
 ---
 
 # HSL
@@ -18,7 +19,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: HSL](hsl.resources/comp_hsl_1.png "Atomic node: HSL"){width="100%"}
+![Atomic node: HSL](../atomic-nodes.resources/comp_hsl.png "Atomic node: HSL"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 

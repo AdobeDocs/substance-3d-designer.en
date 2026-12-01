@@ -10,6 +10,7 @@ helpx_tags: ""
 title: Input value
 user-guide-description: ""
 user-guide-title: ""
+hold: true
 ---
 
 # Input value
@@ -18,7 +19,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Input value](input-value.resources/comp_inputnumeric_1.png "Atomic node: Input value"){width="100%"}
+![Atomic node: Input value](../atomic-nodes.resources/comp_inputnumeric.png "Atomic node: Input value"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 

@@ -10,6 +10,7 @@ helpx_tags: ""
 title: Normal
 user-guide-description: ""
 user-guide-title: ""
+hold: true
 ---
 
 # Normal
@@ -18,7 +19,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Normal](normal.resources/comp_normal_1.png "Atomic node: Normal"){width="100%"}
+![Atomic node: Normal](../atomic-nodes.resources/comp_normal.png "Atomic node: Normal"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 

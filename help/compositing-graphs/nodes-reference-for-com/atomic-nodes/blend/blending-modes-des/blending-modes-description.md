@@ -10,6 +10,7 @@ helpx_tags: ""
 title: Blending modes
 user-guide-description: ""
 user-guide-title: ""
+hold: true
 ---
 
 # Blending modes

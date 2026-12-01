@@ -10,6 +10,7 @@ helpx_tags: ""
 title: Directional blur
 user-guide-description: ""
 user-guide-title: ""
+hold: true
 ---
 
 # Directional blur
@@ -18,7 +19,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Directional blur](directional-blur.resources/comp_dirmotionblur_1.png "Atomic node: Directional blur"){width="100%"}
+![Atomic node: Directional blur](../atomic-nodes.resources/comp_dirmotionblur.png "Atomic node: Directional blur"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 
@@ -79,7 +80,7 @@ This images below show the Directional blur and the[ Anisotropic blur](../../../
 
 |  |  |
 | --- | --- |
-| <b>Input</b> *Grayscale/Color* [PRIMARY](../../../../glossary/glossary.md) | The image to be processed. |
+| <b>Input</b> *Grayscale/Color* [PRIMARY](../../../../learning-tutorials/essentials/glossary/glossary.md#p) | The image to be processed. |
 
 
 ## Examples
