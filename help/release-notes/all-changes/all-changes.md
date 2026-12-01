@@ -198,7 +198,7 @@ user-guide-title: ""
 
 **Fixed:**
 
-* &#91;3D View&#93; Leak of VRAM in GPU path tracer when displacement is enabled
+* &#91;3D View&#93; Leak of VRAM in GPU Pathtracer when displacement is enabled
 * &#91;3D View&#93; Main thread remains busy when the 3D View exists
 * &#91;3D View&#93;&#91;OpenPBR&#93; OpenGL: 'Weight' widgets appear to be clamped but accept out of range values
 * &#91;Crash&#93; Crash when moving referenced input more than one place at the time

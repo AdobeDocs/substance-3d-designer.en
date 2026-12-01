@@ -43,7 +43,7 @@ For instance, users with an <b>Nvidia dGPU</b> can do the following:
 
 ![(error)](3d-view-issues.resources/error.svg) **Issue**
 
-When using the new 3D renderers (Rasterizer and GPU Pathtracer), the 3D view may have low performance when using displacement on high poly meshes.
+When using the new 3D renderers (Rasterizer and GPU path tracer), the 3D view may have low performance when using displacement on high poly meshes.
 
 ![(tick)](3d-view-issues.resources/check.svg) **Recommended steps**
 
@@ -122,7 +122,7 @@ Now, all new 3D View will use the OpenGL renderer by default, which will let you
 
 ![(error)](3d-view-issues.resources/error.svg) **Issue**
 
-In versions 15.0.0 and higher, the 'Renderer not supported' message appears in the lower right corner of the viewport when using the new 3D renderers (Rasterizer, GPU pathtracer). The 3D scene is not visible.
+In versions 15.0.0 and higher, the 'Renderer not supported' message appears in the lower right corner of the viewport when using the new 3D renderers (Rasterizer, GPU path tracer). The 3D scene is not visible.
 
 ![(tick)](3d-view-issues.resources/check.svg) **Recommended steps**
 
@@ -209,13 +209,13 @@ After upgrading Designer to version 15.0.0, I cannot find the 'Tessellation fact
 
 ![(tick)](3d-view-issues.resources/check.svg) **Recommended steps**
 
-When using the new renderers (Rasterizer and GPU Pathtracer), the 'Tessellation factor' is found in the properties of these renderers. In the 3D View, go to <b>Renderer &gt; Edit settings</b>. The property will be listed in the Properties dock.
+When using the new renderers (Rasterizer and GPU path tracer), the 'Tessellation factor' is found in the properties of these renderers. In the 3D View, go to <b>Renderer &gt; Edit settings</b>. The property will be listed in the Properties dock.
 
 >[!NOTE]
 >
 > The scope of tessellation varies according to the renderer:
 > 
-> * Rasterizer/GPU Pathtracer: a unique value applied global to the entire scene.
+> * Rasterizer/GPU path tracer: a unique value applied global to the entire scene.
 > * OpenGL: one value per material.
 > * Iray: one value per mesh.
 

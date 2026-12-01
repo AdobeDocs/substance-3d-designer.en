@@ -18,7 +18,7 @@ The 3D View helps you view and understand your materials with custom meshes and 
 
 The 3D view also provides two main methods of rendering materials in 3D scenes: 
 * Fast, realtime visualisation with the **Rasterizer** and **OpenGL** renderers
-* High-quality raytraced renders with **GPU Pathtracer** renderer
+* High-quality raytraced renders with **GPU path tracer** renderer
 
 Learn more here: [3D renderers](3d-renderers/3d-renderers.md)
 
@@ -176,7 +176,7 @@ Shaders can be reset using the 'Reset material' or 'Reset to scene state' action
 > The tessellation of a mesh can be adjusted using the **Tessellation factor** parameter in the [Displacement pop-up](displacement/displacement.md#tessellation).
 > The specific property being controlled by that parameter varies according to the current 3D renderer:
 > 
-> * **Rasterizer/GPU Pathtracer:** Per-object property named **Refine level**. Select a `Mesh` object in the [Scene browser](scene-browser/scene-browser.md) to display its properties and edit directly.
+> * **Rasterizer/GPU path tracer:** Per-object property named **Refine level**. Select a `Mesh` object in the [Scene browser](scene-browser/scene-browser.md) to display its properties and edit directly.
 > * **OpenGL:** Per-material property named **Tessellation factor**. Go to the [material properties](#change-shader-properties) to edit it directly.
 
 ![Exporting the scene](3d-view.resources/3d-view-export-scene.gif "Exporting the scene")
@@ -273,10 +273,10 @@ The <b>Scene</b> menu deals with the geometry (3D Resource) shown and with 3D vi
 
 <b>Save current state as default: </b>Set the current state of the 3D view as as a [scene state file](../../learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md) to be used by default when creating new 3D Views. This file is loaded every time the 3D view is reset or intialised, and can be set in the [Project settings](../../interface/preferences-window/project-settings/project-settings.md).
 
-<b>Export scene:</b> *(Rasterizer/GPU Pathtracer renderers only)* Exports the current scene as a [flattened scene](../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md), where only the result scene is written and any references to the original scene are lost. The contents of the exported scene depend on the features supported by the selected export format.  
+<b>Export scene:</b> *(Rasterizer/GPU path tracer renderers only)* Exports the current scene as a [flattened scene](../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md), where only the result scene is written and any references to the original scene are lost. The contents of the exported scene depend on the features supported by the selected export format.  
 Available formats: STL, FBX, GLB, GLTF, PLY, USDC, USD, USDA, USDZ, OBJ.
 
-<b>Export scene with layers:</b> *(Rasterizer/GPU Pathtracer renderers only)*Exports the current scene as a [layered scene](../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md), where all edits to the original scene are saved to separate files in a non-destructive workflow. This is only available for USD file formats.  
+<b>Export scene with layers:</b> *(Rasterizer/GPU path tracer renderers only)*Exports the current scene as a [layered scene](../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md), where all edits to the original scene are saved to separate files in a non-destructive workflow. This is only available for USD file formats.  
 Available formats are: USDC, USD, USDA.
 
 <b>Export tessellated geometry:</b> *(OpenGL renderer only)* Exports the current scene with tessellation as raw geometry, see Export scene section.
@@ -300,13 +300,13 @@ The 'Materials' menu features a list of all materials assigned to a mesh in the 
 
 <b>Load Definition...: </b>(OpenGL renderer only) Lets you load your own custom [GLSLFX shader.](../../interface/3d-view/glslfx-shaders/glslfx-shaders.md) The shader is added into the list above.
 
-<b>Reset common parameters:</b> Resets all parameters that are common across shaders. For instance, when switching between the Rasterizer/GPU Pathtracer and OpenGL renderers, several parameter values in the [Adobe Standard Material](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/asm/adobe-standard-material) are carried across.
+<b>Reset common parameters:</b> Resets all parameters that are common across shaders. For instance, when switching between the Rasterizer/GPU path tracer and OpenGL renderers, several parameter values in the [Adobe Standard Material](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/asm/adobe-standard-material) are carried across.
 
 <b>Rename:</b> Change the label for this material.
 
 <b>Reset material:</b> Resets all shader parameters to their default values. If textures are connected to any of the shader's samplers, they are disconnected.
 
-<b>Reset material to scene state: </b>*(Rasterizer/GPU Pathtracer renderers only)* Resets all properties for [overridden materials](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md) to their original values from the scene, including original textures if any.
+<b>Reset material to scene state: </b>*(Rasterizer/GPU path tracer renderers only)* Resets all properties for [overridden materials](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md) to their original values from the scene, including original textures if any.
 
 <b>Add: </b>Adds a new material to the list. It is unused by default and may be [connected to a scene material](../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md) using the [Scene browser](../../interface/3d-view/scene-browser/scene-browser.md).
 
@@ -378,7 +378,7 @@ The display menu lets you toggle view modes, helpers and information for the ren
 
 <b>Render time:</b> The time to compute one sample for the full image.
 
-<b>Samples:</b> The amount of pixel samples computed for accumulation antialiasing (Rasterizer) or pathtracing (GPU pathtracer).
+<b>Samples:</b> The amount of pixel samples computed for accumulation antialiasing (Rasterizer) or pathtracing (GPU path tracer).
 
 <b>Backface culling:</b> disabling this option lets you see a mesh face from *both sides*. The option works in combination with Wireframe
 
@@ -473,7 +473,7 @@ Displays the settings of the current renderer in the [Properties](../properties/
 
 <img src="3d-view.resources/3d-view-scene-toolbar-pathtracer.png" width=24 />&nbsp;&nbsp;<b>Enable Pathtracer</b>
 
-Toggles the selection of the [GPU Pathtracer](3d-renderers/3d-renderers.md#gpu-pathtracer) renderer.
+Toggles the selection of the [GPU path tracer](3d-renderers/3d-renderers.md#gpu-pathtracer) renderer.
 
 <br>
 
@@ -485,7 +485,7 @@ Toggles the rendering of real-time shadows in the [Rasterizer](3d-renderers/3d-r
 
 <img src="3d-view.resources/3d-view-scene-toolbar-ground-plane.png" width=24 />&nbsp;&nbsp;<b>Enable ground plane</b>
 
-Toggles the rendering of the ground plane in the [Rasterizer](3d-renderers/3d-renderers.md#rasterizer) and [GPU Pathtracer](3d-renderers/3d-renderers.md#gpu-pathtracer) renderers.
+Toggles the rendering of the ground plane in the [Rasterizer](3d-renderers/3d-renderers.md#rasterizer) and [GPU path tracer](3d-renderers/3d-renderers.md#gpu-pathtracer) renderers.
 
 <br>
 
@@ -559,7 +559,7 @@ The <b>Display</b> toolbar, which is located at the *bottom* of the <b>3D View</
             <p>You can display different <a href="../../glossary/glossary.md#a">AOVs</a> using the <img src="./3d-view.resources/aov/aov-icon.png" alt="3D render AOVs icon" style="padding-left: 5px; padding-right: 5px" /> <b>3D render AOVs</b> button.</p>
             <p>AOVs let you inspect mesh and material information in isolation for focused work and debugging.</p>
             <p>Some AOVs include <i>HDR values</i> that are clamped to 1 (pure white) or 0 (pure black) in the viewport.<br>To inspect the full range of values, you can export a 3D render of the AOV to an image file format that supports HDR values, such as <code>.exr</code>.<br>Use the <code>Camera > Save render...</code> menu option to export the current AOV.</p>
-            <p><i>Note:</i> AOVs are only available when using the Rasterizer and GPU Pathtracer <a href="./3d-renderers/3d-renderers.md">3D renderers</a>.</p>
+            <p><i>Note:</i> AOVs are only available when using the Rasterizer and GPU path tracer <a href="./3d-renderers/3d-renderers.md">3D renderers</a>.</p>
         </td>
         <td style="width: 33%; border: 0">
             <img src="3d-view.resources/aov/aov-composited.jpg" alt="3D render AOVs composited" />
