@@ -35,9 +35,9 @@ The full catalogue of sample projects authored by the Designer team, each with a
 </td>
 <td width="50%" style="border: 0;" valign="top">
 
-[![New features](learning-hub.resources/learning-hub-new-features.png)](../release-notes/version-16-1/version-16-1.md)
+[![3D Assets catalogue](learning-hub.resources/learning-hub-3d-assets-catalogue.png)](https://substance3d.adobe.com/assets/allassets?assetType=SubstanceMaterial)
 
-Go to the release notes for the latest version of Designer to learn about new features and improvements.
+The Substance 3D Assets catalogue includes the source SBS files for many of its materials.
 
 </td>
 </tr>
@@ -47,12 +47,16 @@ Go to the release notes for the latest version of Designer to learn about new fe
 <tr style="border: 0;">
 <td width="50%" style="border: 0;" valign="top">
 
-[![Workflows](learning-hub.resources/learning-hub-workflows.png)](workflows/workflows.md)
+[![New features](learning-hub.resources/learning-hub-new-features.png)](../release-notes/version-16-1/version-16-1.md)
 
-Guides for workflows involving specific assets types, nodes or techniques.
+Go to the release notes for the latest version of Designer to learn about new features and improvements.
 
 </td>
 <td width="50%" style="border: 0;" valign="top">
+
+[![Workflows](learning-hub.resources/learning-hub-workflows.png)](workflows/workflows.md)
+
+Guides for workflows involving specific assets types, nodes or techniques.
 
 </td>
 </tr>

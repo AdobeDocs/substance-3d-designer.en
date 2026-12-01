@@ -88,7 +88,7 @@
   - [X] Inline thumbnail (click to enlarge)
   - [ ] `Beginner-friendly` marker
 - [ ] Provide sample authors with SBS validation tool
-- [ ] Mention downloadable SBS files from 3D assets (with active subscription)
+- [X] Mention downloadable SBS files from 3D assets (with active subscription)
 
 #### Additions
 

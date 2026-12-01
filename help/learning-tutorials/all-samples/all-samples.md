@@ -5,6 +5,13 @@ description: Find all sample projects and graphs produced by the Substance 3D De
 
 # All samples
 
+This is the complete catalogue of project samples authored by the Substance 3D Designer team, including the sample files available in Substance 3D Designer as well as files used in the tutorials.
+
+>[!TIP]
+>
+> The [Substance 3D Assets catalogue](https://substance3d.adobe.com/assets/allassets?assetType=SubstanceMaterial) includes the **source SBS files** for many of its materials.  
+> Spot the `SBSAR & SBS` tag on the items for availability and explore the graphs!
+
 <table style="border: 0; table-layout:auto">
 
 {{sample-abstract-fabric}}
