@@ -21,7 +21,6 @@ nudge: true
       + [Performance optimization guidelines](/help/learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)
     + [Glossary](/help/learning-tutorials/essentials/glossary/glossary.md)
     + [Samples](/help/learning-tutorials/all-samples/all-samples.md)
-  + [New features](/help/release-notes/version-16-1/version-16-1.md)
   + Workflows{#workflows}
     + [Workflow guides](/help/learning-tutorials/workflows/workflows.md)
     + Working with 3D scenes{#working-with-3d-scenes}
@@ -103,6 +102,8 @@ nudge: true
     + [Vector graphics - SVG resource](/help/resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)
     + [Vector editing tools](/help/resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md)
   + [3D scene resource](/help/resources/3d-scene-resource/3d-scene-resource.md)
+  + {hide-from-toc} [Importing Photoshop files](/help/resources/psd-resource/psd-resource.md)
+  + {hide-from-toc} [Importing Illustrator files](/help/resources/ai-artboard-resource/ai-artboard-resource.md)
   + [AxF - Appearance eXchange Format](/help/resources/axf-appearance-exchange/axf-appearance-exchange-format.md)
   + [Font resource](/help/resources/font-resource/font-resource.md)
   + [Warnings from dependencies](/help/resources/warnings-from-dep/warnings-from-dependencies.md)
