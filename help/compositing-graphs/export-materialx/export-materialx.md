@@ -240,16 +240,56 @@ That shader has a dedicated `DisplacementGraph` as input, which contains the exp
 
 ### Color management
 
-Color spaces are specified in the MaterialX file as follows:
+To ensure visual consistency across renderers, MaterialX files exported by Designer define color spaces for textures and values.
 
-* The working color space is defined in the header: `<materialx version="1.38" colorspace="<working_color_space">`.
-* Textures representing data (e.g. normal maps, roughness maps) are defined with the `colorspace="raw"` attribute.
-* Textures representing colors do not define a `colorspace` attribute, and are assumed to inherit from the working color space in the header.
+#### Working color space
 
- The working color space is set according to the color management system used in Designer:
+It is defined in the header and is used for all inputs that do not specify an explicit color space.
 
-* Legacy: `sRGB`
-* OCIO: The working color space defined in the OCIO configuration
+```
+<materialx version="1.38" colorspace="lin_rec709_scene">
+```
+
+#### Color spaces for textures and values
+
+In most cases, inputs will define a `colorspace` attribute to specify the color space of the value or texture.  
+This attribute overrides the working color space defined in the header.
+
+For **textures**, it is defined at the `UsdUVTexture` input level next to the file path.
+
+```
+# Base color
+<UsdUVTexture name="base_color_ImageTexture" type="multioutput" nodedef="ND_UsdUVTexture_23">
+  <input name="file" type="filename" value="openPBRCoat/baseColor.tif" colorspace="srgb_rec709_scene" />
+  <input name="st" type="vector2" nodename="base_color_PrimvarReader" />
+(...)
+# Metalness
+<UsdUVTexture name="base_metalness_ImageTexture" type="multioutput" nodedef="ND_UsdUVTexture_23">
+      <input name="file" type="filename" value="openPBRCoat/metalness_metallic.tif" colorspace="raw" />
+      <input name="st" type="vector2" nodename="base_metalness_PrimvarReader" />
+    </UsdUVTexture>
+```
+
+For **values**, it is defined at the `surfaceshader` input level next to the constant value, and for *rendered colors only*. (I.e. the `raw` color space is omitted.)
+
+```
+<open_pbr_surface name="Surface" type="surfaceshader">
+  <input name="base_color" type="color3" value="0.2, 0.35, 0.6" colorspace="srgb_rec709_scene" />
+  <input name="base_metalness" type="float" value="0.65" />
+```
+
+#### Color spaces and color management systems
+
+There are two main color spaces used for textures and values, depending on whether they represent *raw data* (e.g. normal, roughness, metalness) or *rendered colors* (e.g. base color, emission color).  
+While `raw` is always used for raw data, the color space for rendered colors depends on the color management system (CMS) used in Designer.
+
+Summary of color spaces used in exported MaterialX files:
+
+| CMS | Working color space | Data inputs | Color inputs |
+|:--|:--|:--|:--|
+| **Legacy** | `lin_rec709_scene` | `raw` | `srgb_rec709_scene` |
+| **OCIO** | From config file | `raw` | From config file|
+
 
 ### Limitations
 
