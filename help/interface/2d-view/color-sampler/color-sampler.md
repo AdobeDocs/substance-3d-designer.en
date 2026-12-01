@@ -56,7 +56,7 @@ The color thumbnails in the Information panel can also be dragged and dropped di
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70.00%" style="border: 0;" valign="top">
 
 The information is grouped into three types and two formats.
 
@@ -68,7 +68,7 @@ The information is grouped into three types and two formats.
   Integer / Floating point
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
 ![Sampled information](color-sampler.resources/color-sampler-information.png "Sampled information"){zoomable="yes"}
 
