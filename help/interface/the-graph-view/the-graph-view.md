@@ -79,15 +79,12 @@ By default, objects are <b>snapped to the grid</b> as they are moved. Hold Ctrl 
 
 ## Graph items
 
-Several helper objects are available to help organise and navigate the graph, especially when as it grows into a complex network of nodes which can be challenging to read:
+Several helper objects are available to help organize and navigate the graph, especially when as it grows into a complex network of nodes which can be challenging to read:
 
-<b>Dot nodes</b> let you reroute and merge connections, and can be used as <b>portals</b> to hide long or unwieldy connections;
-
-<b>Frames</b> helps you group nodes with a visible title and color-coding;
-
-<b>Comments</b> let you keep track of the purpose of a node or group of nodes, and make any other helpful annotations;
-
-<b>Navigation pins</b> enable the ability to quickly jump to points of interest in the graph.
+* <b>Dot nodes</b> let you reroute and merge connections, and can be used as <b>portals</b> to hide long or unwieldy connections;
+* <b>Frames</b> helps you group nodes with a visible title and color-coding;
+* <b>Comments</b> let you keep track of the purpose of a node or group of nodes, and make any other helpful annotations;
+* <b>Navigation pins</b> enable the ability to quickly jump to points of interest in the graph.
 
 >[!NOTE]
 >
@@ -97,63 +94,39 @@ Several helper objects are available to help organise and navigate the graph, es
 
 When clicking RMB in empty space in the graph, a contextual menu appears and can include the following options:
 
-<b>Add node:</b> Open the Node menu to add a node in the graph;
-
-<b>Add comment:</b> Add an unparented [Comment](../../interface/the-graph-view/graph-items/graph-items.md) graph object;
-
-<b>Add frame:</b> Add a [Frame](../../interface/the-graph-view/graph-items/graph-items.md) graph object;
-
-<b>Add pin:</b> Add a [Pin](../../interface/the-graph-view/graph-items/graph-items.md) graph object;
-
-<b>Add Dot node:</b> Add a [Dot](../../interface/the-graph-view/graph-items/graph-items.md) node;
-
-<b>View outputs in 3D view:</b> Assign all the graph's outputs to a material in the [3D view](../../interface/3d-view/3d-view.md) by matching usages, see [Interacting with the 3D view](#interacting-with-the-3d-view) below;
-
-<b>Reset and view outputs in 3D view:</b> Reset a material in the [3D view](../../interface/3d-view/3d-view.md) and assign all the graph's outputs to that material by matching usages, see [Interacting with the 3D view](#interacting-with-the-3d-view) below;
-
-<b>View output in 2D view:</b> Display one of the graph's outputs in the [2D view](../../interface/2d-view/2d-view.md), see [Interacting with the 2D view](#interacting-with-the-2d-view) below;
-
-<b>Compute node thumbnails:</b> Trigger the computation of the result of all nodes in the graph – which will be stored in the [image cache](../../interface/preferences-window/preferences-window.md) – and use their first output as their thumbnail;
-
-<b>Clear nodes thumbnails:</b> Clear the [image cache](../../interface/preferences-window/preferences-window.md) containing the result of all nodes in the graph, which in turn clears the node's thumbnails;
-
-<b>Save package:</b> Save the package which contains this graph;
-
-<b>Paste:</b> Paste the nodes currently copied in the clipboard, including their upstream connections, at the cursor's location. If the cursor is not in the Graph View viewport, the nodes are placed at the center of the viewport.
-
-<b>Paste without link:</b> Paste the nodes currently copied in the clipboard, excluding their upstream connections, at the cursor's location. If the cursor is not in the Graph View viewport, the nodes are placed at the center of the viewport.
-
-<b>Select all:</b> Select all nodes in the graph;
-
-<b>Previous pin:</b> Navigate to the previous [Pin](../../interface/the-graph-view/graph-items/graph-items.md) object in the graph;
-
-<b>Next pin:</b> Navigate to the next [Pin](../../interface/the-graph-view/graph-items/graph-items.md) object in the graph;
-
-<b>Copy selection:</b> Copy the selected node(s), connection(s) and parameter value(s) to the clipboard;
-
-<b>Delete selection:</b> Delete the selected node(s);
-
-<b>Delete and relink:</b> Delete the selected node(s) and replace them by direct connections from their upstream nodes to their downstream nodes, if possible;
-
-<b>Duplicate selection:</b> Duplicate the selected node(s) in the same graph, including their upstream connections, at the cursor's location. If the cursor is not in the Graph View viewport, the nodes are placed at the center of the viewport.
-
-<b>Duplicate selection without link:</b> Duplicate the selected node(s) in the same graph, excluding their upstream connections, at the cursor's location. If the cursor is not in the Graph View viewport, the nodes are placed at the center of the viewport.
-
-<b>Select upstream nodes:</b> Select all nodes upstream of the selected node(s);
-
-<b>Select downstream nodes:</b> Select all nodes downstream of the selected node(s);
-
-<b>Swap links\*:</b> Swap the connections between the selected pair of input and output connectors;
-
-<b>Disable node/selection:</b> Disable the selected node(s) so they have no impact on the result of the stream, see <b>Disabling nodes</b> below.
-
-<b>\*:</b> Only available when the selection includes two links, or three nodes where two of the nodes are connected to inputs of the same third node.
+| Option | Description |
+|---|---|
+| **Add node** | Open the Node menu to add a node in the graph. |
+| **Add comment** | Add an unparented [Comment](../../interface/the-graph-view/graph-items/graph-items.md) graph object. |
+| **Add frame** | Add a [Frame](../../interface/the-graph-view/graph-items/graph-items.md) graph object. |
+| **Add pin** | Add a [Pin](../../interface/the-graph-view/graph-items/graph-items.md) graph object. |
+| **Add Dot node** | Add a [Dot](../../interface/the-graph-view/graph-items/graph-items.md) node. |
+| **View outputs in 3D view** | Assign all the graph's outputs to a material in the [3D view](../../interface/3d-view/3d-view.md) by matching usages. See [Interacting with the 3D view](#interacting-with-the-3d-view) below. |
+| **Reset and view outputs in 3D view** | Reset a material in the [3D view](../../interface/3d-view/3d-view.md) and assign all the graph's outputs to that material by matching usages. See [Interacting with the 3D view](#interacting-with-the-3d-view) below. |
+| **View output in 2D view** | Display one of the graph's outputs in the [2D view](../../interface/2d-view/2d-view.md). See [Interacting with the 2D view](#interacting-with-the-2d-view) below. |
+| **Compute node thumbnails** | Trigger the computation of the result of all nodes in the graph – which will be stored in the [image cache](../../interface/preferences-window/preferences-window.md) – and use their first output as their thumbnail. |
+| **Clear nodes thumbnails** | Clear the [image cache](../../interface/preferences-window/preferences-window.md) containing the result of all nodes in the graph, which in turn clears the node's thumbnails. |
+| **Save package** | Save the package which contains this graph. |
+| **Paste** | Paste the nodes currently copied in the clipboard, including their upstream connections, at the cursor's location. If the cursor is not in the Graph View viewport, the nodes are placed at the center of the viewport. |
+| **Paste without link** | Paste the nodes currently copied in the clipboard, excluding their upstream connections, at the cursor's location. If the cursor is not in the Graph View viewport, the nodes are placed at the center of the viewport. |
+| **Select all** | Select all nodes in the graph. |
+| **Previous pin** | Navigate to the previous [Pin](../../interface/the-graph-view/graph-items/graph-items.md) object in the graph. |
+| **Next pin** | Navigate to the next [Pin](../../interface/the-graph-view/graph-items/graph-items.md) object in the graph. |
+| **Copy selection** | Copy the selected node(s), connection(s), and parameter value(s) to the clipboard. |
+| **Delete selection** | Delete the selected node(s). |
+| **Delete and relink** | Delete the selected node(s) and replace them by direct connections from their upstream nodes to their downstream nodes, if possible. |
+| **Duplicate selection** | Duplicate the selected node(s) in the same graph, including their upstream connections, at the cursor's location. If the cursor is not in the Graph View viewport, the nodes are placed at the center of the viewport. |
+| **Duplicate selection without link** | Duplicate the selected node(s) in the same graph, excluding their upstream connections, at the cursor's location. If the cursor is not in the Graph View viewport, the nodes are placed at the center of the viewport. |
+| **Select upstream nodes** | Select all nodes upstream of the selected node(s). |
+| **Select downstream nodes** | Select all nodes downstream of the selected node(s). |
+| **Swap links** | Swap the connections between the selected pair of input and output connectors.<br><br>Only available when the selection includes two links, or three nodes where two of the nodes are connected to inputs of the same third node. |
+| **Disable node/selection** | Disable the selected node(s) so they have no impact on the result of the stream. See **Disabling nodes** below. |
 
 ## Working with nodes
 
 Graphs are primarily vessels for nodes which can ingest, generate and modifiy data then output it as the graph's result. Using nodes involve the following concepts and actions.
 
-### Creating AND MANAGING NODES
+### Creating and managing nodes
 
 Nodes can be placed in graphs in 5 ways, regardless of the graph type:
 
@@ -192,6 +165,9 @@ Press <b>Spacebar</b> to access the <b>Node menu</b>.
 +++ Keyboard shortcuts
 
 Use the <b>keyboard shortcut</b> mapped to a node. Mapping is performed in the [Preferences window](../../interface/preferences-window/preferences-window.md).
+
+The node is created at the cursor's location in the Graph view.  
+If the cursor is out of the viewport, the node is created at the center of the viewport.
 
 ![Creating nodes with keyboard shortcuts](the-graph-view.resources/node-creation-shortcuts.gif "Creating nodes with keyboard shortcuts"){width="512px"}
 
@@ -288,51 +264,29 @@ Click <b>RMB</b> on a node and select the <b>Select downstream nodes</b> option:
 
 When clicking RMB on a node, a contextual menu appears and can include the following options:
 
-<b>View output in 2D view:</b> Display one of the node's outputs in the [2D view](../../interface/2d-view/2d-view.md), see [Interacting with the 2D view](#interacting-with-the-2d-view) below;
-
-<b>View in 3D view</b>: Assign all the node's outputs to a material in the [3D View](../../interface/3d-view/3d-view.md) by matching usages, see [Interacting with the 3D view](#interacting-with-the-3d-view) below;
-
-<b>Reset and view in 3D view:</b> Reset a material in the [3D view](../../interface/3d-view/3d-view.md) and assign all the node's outputs to that material by matching usages, see [Interacting with the 3D view](#interacting-with-the-3d-view) below;
-
-<b>View output in 3D view\*:</b> Assign a specific node output to a material in the [3D view](../../interface/3d-view/3d-view.md) by matching usages;
-
-<b>Add comment:</b> Create a [Comment](../../interface/the-graph-view/graph-items/graph-items.md) graph object and parent it to this node;
-
-<b>Add frame:</b> Create a [Frame](../../interface/the-graph-view/graph-items/graph-items.md) graph object and fit it to the selected node(s);
-
-<b>Copy info to clipboard:</b> Copy the node's unique identifier (UID) to the clipboard;
-
-<b>Expose parameters:</b> Display the [Expose node parameters](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) dialog for this node;
-
-<b>Create\*:</b> Create input and/or output nodes for each of this node's inputs and/or outputs;
-
-<b>Open reference\*:</b> Load the graph [referenced by this node](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) as a separate Graph view tab;
-
-<b>Open reference in context\*\*:</b> Load the graph [referenced by this node](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) in the context of the current graph, as a breadcrumb in the existing Graph View tab;
-
-<b>Create graph from selection:</b> Copy the selected node(s) into a new graph;
-
-<b>Copy selection:</b> Copy the selected node(s), connection(s) and parameter value(s) to the clipboard;
-
-<b>Delete selection:</b> Delete the selected node(s);
-
-<b>Delete and relink:</b> Delete the selected node(s) and replace them by direct connections from their upstream nodes to their downstream nodes, if possible;
-
-<b>Duplicate selection:</b> Duplicate the selected node(s) in the same graph including their upstream connections;
-
-<b>Duplicate selection without link:</b> Duplicate the selected node(s) in the same graph excluding their upstream connections;
-
-<b>Select upstream nodes:</b> Select all nodes upstream of the selected node(s);
-
-<b>Select downstream nodes:</b> Select all nodes downstream of the selected node(s);
-
-<b>Swap links\*\*\*:</b> Swap the connections between the selected pair of input and output connectors;
-
-<b>Disable node/selection:</b> Disable the node or selected node(s) so they have no impact on the result of the stream, see <b>Disabling nodes</b> below.
-
-<b>\*</b>: Only available for [graph instance](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) nodes.  
-<b>\*\*:</b> Only available for [graph instance](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) nodes and if the <b>Enable in-context editing</b> option is checked in the [Preferences](../../interface/preferences-window/preferences-window.md).  
-<b>\*\*\*:</b> Only available when the selection includes two links, or three nodes where two of the nodes are connected to inputs of the same third node.
+| Option | Description |
+|---|---|
+| **View output in 2D view** | Display one of the node's outputs in the [2D view](../../interface/2d-view/2d-view.md). See [Interacting with the 2D view](#interacting-with-the-2d-view) below. |
+| **View in 3D view** | Assign all the node's outputs to a material in the [3D View](../../interface/3d-view/3d-view.md) by matching usages. See [Interacting with the 3D view](#interacting-with-the-3d-view) below. |
+| **Reset and view in 3D view** | Reset a material in the [3D view](../../interface/3d-view/3d-view.md) and assign all the node's outputs to that material by matching usages. See [Interacting with the 3D view](#interacting-with-the-3d-view) below. |
+| **View output in 3D view** | Assign a specific node output to a material in the [3D view](../../interface/3d-view/3d-view.md) by matching usages.<br><br>Available for [graph instance](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) nodes. |
+| **Add comment** | Create a [Comment](../../interface/the-graph-view/graph-items/graph-items.md) graph object and parent it to this node. |
+| **Add frame** | Create a [Frame](../../interface/the-graph-view/graph-items/graph-items.md) graph object and fit it to the selected node(s). |
+| **Copy info to clipboard** | Copy the node's unique identifier (UID) to the clipboard. |
+| **Expose parameters** | Display the [Expose node parameters](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) dialog for this node. |
+| **Create** | Create input and/or output nodes for each of this node's inputs and/or outputs.<br><br>Available for [graph instance](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) nodes. |
+| **Open reference** | Load the graph [referenced by this node](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) as a separate Graph view tab.<br><br>Available for [graph instance](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) nodes. |
+| **Open reference in context** | Load the graph [referenced by this node](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) in the context of the current graph, as a breadcrumb in the existing Graph View tab.<br><br>Available for [graph instance](../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md) nodes when **Enable in-context editing** is checked in [Preferences](../../interface/preferences-window/preferences-window.md). |
+| **Create graph from selection** | Copy the selected node(s) into a new graph. |
+| **Copy selection** | Copy the selected node(s), connection(s), and parameter value(s) to the clipboard. |
+| **Delete selection** | Delete the selected node(s). |
+| **Delete and relink** | Delete the selected node(s) and replace them by direct connections from their upstream nodes to their downstream nodes, if possible. |
+| **Duplicate selection** | Duplicate the selected node(s) in the same graph, including their upstream connections. |
+| **Duplicate selection without link** | Duplicate the selected node(s) in the same graph, excluding their upstream connections. |
+| **Select upstream nodes** | Select all nodes upstream of the selected node(s). |
+| **Select downstream nodes** | Select all nodes downstream of the selected node(s). |
+| **Swap link** | Swap the connections between the selected pair of input and output connectors.<br><br>Available when the selection includes two links. |
+| **Disable node/selection** | Disable the node or selected node(s) so they have no impact on the result of the stream. See **Disabling nodes** below. |
 
 >[!IMPORTANT]
 >
@@ -445,58 +399,58 @@ To apply an node output in the [3D view](../../interface/3d-view/3d-view.md), cl
 
 The main toolbar can be found in every graph type, and provides general functions, as well as toggles for the visibility of the other toolbars. You can find these functions:
 
-![](the-graph-view.resources/graphtools-focusselection.png)&nbsp;&nbsp;<b>Focus selection</b> (F)  
+![](the-graph-view.resources/graphtools-focusselection.png) **Focus selection** (F)  
 Focus view on selection, or whole scene if selection is empty.
 
-![](the-graph-view.resources/graphtools-resetzoom.png)&nbsp;&nbsp;<b>Reset zoom</b> (Z)  
+![](the-graph-view.resources/graphtools-resetzoom.png) **Reset zoom** (Z)  
 Bring back the current zoom level to it's default state, and centers the view on the middle of the graph. Can mean zooming in or out.
 
-![](the-graph-view.resources/graphtools-exportview.png)&nbsp;&nbsp;<b>Export Graph view  
+![](the-graph-view.resources/graphtools-exportview.png)&nbsp;&nbsp; **Export Graph view**  
 </b>Exports the full graph at a 1:1 resolution as an image. Useful for sharing a screenshot of your entire graph.
 
-![](the-graph-view.resources/graphtools-nodeinfo.png)&nbsp;&nbsp;<b>Node information  
-</b>*- Display connector name:* Toggles the name display of each individual connector on a node.  
+![](the-graph-view.resources/graphtools-nodeinfo.png) **Node information**  
+*- Display connector name:* Toggles the name display of each individual connector on a node.  
 *- Display node badges:* Toggles node Badges on all nodes.  
 *- Display node size:* Toggles node resolution display ([Substance graph](../../compositing-graphs/substance-compositing-graphs.md) only).  
 *- Display timings:* Toggles display of millisecond timings for each node ([Substance graph](../../compositing-graphs/substance-compositing-graphs.md) only).  
 *- Limit text scaling when zooming out:* Keeps the text of [graph items](../../interface/the-graph-view/graph-items/graph-items.md) at a constant screen size past a zoom threshold, which keeps the text clearly visible when zooming out.
 
-![](the-graph-view.resources/image2020-6-26-16-26-52.png)<b> Node finder</b> (Ctrl+F)  
+![](the-graph-view.resources/image2020-6-26-16-26-52.png) **Node finder** (Ctrl+F)  
 Enables a tool to find nodes, exposed parameters and other variables in the graph. Learn more in the [dedicated page](../../interface/the-graph-view/node-finder/node-finder.md).
 
-![](the-graph-view.resources/graphtools-highlightflow.png)&nbsp;&nbsp;<b>Highlight flow  
-</b>Highlight any nodes connected before, or after the currently selected node. Good for tracing a complex path of nodes.
+![](the-graph-view.resources/graphtools-highlightflow.png) **Highlight flow**  
+Highlight any nodes connected before, or after the currently selected node. Good for tracing a complex path of nodes.
 
-![](the-graph-view.resources/graphtools-nodepalette.png)&nbsp;&nbsp;<b>Node palette  
-</b>Shows or hide the node toolbar, see below.
+![](the-graph-view.resources/graphtools-nodepalette.png) **Node palette**  
+Shows or hide the node toolbar, see below.
 
-![](the-graph-view.resources/graphtools-rectanglelinks.png)&nbsp;&nbsp;<b>Rectangle links  
-</b>Switch between rounded or rectangular-shaped links between nodes. Not available for [FX-Maps.](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)
+![](the-graph-view.resources/graphtools-rectanglelinks.png) **Rectangle links**  
+Switch between rounded or rectangular-shaped links between nodes. Not available for [FX-Maps.](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md)
 
-![](the-graph-view.resources/graphtools-nodealignment.png)&nbsp;&nbsp;<b>Node alignment tools  
-</b>Enables tools to arrange selected nodes in the graph. Learn more in the [dedicated page](../../interface/the-graph-view/node-alignment-tools/node-alignment-tools.md).
+![](the-graph-view.resources/graphtools-nodealignment.png) **Node alignment tools**  
+Enables tools to arrange selected nodes in the graph. Learn more in the [dedicated page](../../interface/the-graph-view/node-alignment-tools/node-alignment-tools.md).
 
-Only on [Substance graphs](../../compositing-graphs/substance-compositing-graphs.md):
+#### Substance graphs only
 
-![](the-graph-view.resources/graphtools-parentsize.png)&nbsp;&nbsp;<b>Parent size  
-</b>Toggles display of the Parent Resolution control settings, see below.
+![](the-graph-view.resources/graphtools-parentsize.png) **Parent size**  
+Toggles display of the Parent Resolution control settings, see below.
 
-![](the-graph-view.resources/graphtools-linkmodes.png)&nbsp;&nbsp;<b>Link Creation Modes</b> (1, 2, 3)  
+![](the-graph-view.resources/graphtools-linkmodes.png) **Link Creation Modes** (1, 2, 3)  
 Choose between Standard (1), Material (2) and Compact Material (3) link creation modes to link node connectors individually or in batch. Learn more in the [dedicated page](../../interface/the-graph-view/link-creation-modes/link-creation-modes.md).
 
-![](the-graph-view.resources/graphtools-timing.png)&nbsp;&nbsp;<b>Timings control  
-</b>Lets you reset all nodes and reset all timings.
+![](the-graph-view.resources/graphtools-timing.png) **Timings control**  
+Lets you reset all nodes and reset all timings.
 
-![](the-graph-view.resources/graph-cleaner.jpg)&nbsp;&nbsp;<b>Tools  
-</b>*- Clean:* Removes all nodes which are part of a stream not connected to an [Output](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) node.  
+![](the-graph-view.resources/graph-cleaner.jpg) **Tools**  
+*- Clean:* Removes all nodes which are part of a stream not connected to an [Output](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) node.  
 *- Export outputs:* Opens the [Bitmap Export interface](../../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md).  
 *- Reexport outputs:* Performs the previous export operation again.  
 *- PSD Exporter:* Opens the [PSD Exporter](../../compositing-graphs/exporting-psd-files/exporting-psd-files.md) interface.
 
-![](the-graph-view.resources/graphtools-cache.png)&nbsp;&nbsp;<b>Node image cache  
+![](the-graph-view.resources/graphtools-cache.png) **Node image cache**  
 </b>Toggles display of the node image cache toggle, see below.
 
-![](the-graph-view.resources/graph-cleaner.jpg) Remove unused nodes  
+![](the-graph-view.resources/graph-cleaner.jpg) **Remove unused nodes**  
 </b>Displays options for removing unused nodes in graphs, see below.
 
 ### Node palette
