@@ -18,12 +18,12 @@ The properties of materials can be extracted to be used in Substance graphs.
 
 ## New graph from textures
 
-The ‘Create graph from texture inputs action’ creates a new Substance graph with all the textures used by a material
+The 'Create graph from texture inputs action' creates a new Substance graph with all the textures used by a material
 
 A few things happen when using this action:
 
 * A Substance graph named after the material is created at the selected location.
-* A [bitmap resource](../../../../resources/bitmap-resource/bitmap-resource.md) is created for every texture used by the material, and placed in a folder named after the material, under a ‘Resources’ folder.
+* A [bitmap resource](../../../../resources/bitmap-resource/bitmap-resource.md) is created for every texture used by the material, and placed in a folder named after the material, under a 'Resources' folder.
 * In the graph, [Bitmap](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) nodes are created for each of these bitmap resources and automatically connected to [Output](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) nodes configured after the material properties using textures.
 * If each channel of a same texture is used to drive different material properties (the technique is called [channel packing](../../../essentials/glossary/glossary.md#c)), [Grayscale conversion](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/grayscale-conversion/grayscale-conversion.md) nodes are automatically added to select appropriate channels.
 * The graph is automatically connected to the material and its appearance should not change until you make edits in the graph.
@@ -75,16 +75,16 @@ A few things happen when using this action:
 
 ## Extract texture
 
-The ‘Extract texture to graph’ action creates a new Bitmap node in an existing graph for a texture used by a material.
+The 'Extract texture to graph' action creates a new Bitmap node in an existing graph for a texture used by a material.
 
 A few things happen when using this action:
 
-* A [bitmap resource](../../../../resources/bitmap-resource/bitmap-resource.md) is created for the texture used by the material, and placed in a folder named after the material, under a ‘Resources’ folder.
+* A [bitmap resource](../../../../resources/bitmap-resource/bitmap-resource.md) is created for the texture used by the material, and placed in a folder named after the material, under a 'Resources' folder.
 * In the selected graph, a [Bitmap](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) node is created for that bitmap resource and automatically connected to an [Output](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) node configured after the material property using that textures.
 
 If an Output configured for the material property *already exists* in the graph, then *no nodes are created* and only the bitmap resource creation is performed.
 
-E.g.: Extracting a texture for the ‘Base color’ property to a graph already hosting an Output node configured for ‘Base color’ will result in no nodes created in the graph.
+E.g.: Extracting a texture for the 'Base color' property to a graph already hosting an Output node configured for 'Base color' will result in no nodes created in the graph.
 
 <table>
 <tr style="border: 0;">
@@ -97,7 +97,7 @@ Action for material property in Properties dock
 </td>
 <td style="border: 0;" valign="top">
 
-![Extract texture to graph - 'Select destination graph' dialog](extracting-materials-values-and-textures.resources/extractTextureSelectGraph.png "Extract texture to graph - 'Select destination graph' dialog"){zoomable="yes"}
+![Extract texture to graph - 'Select destination graph' dialog](extracting-materials-values-and-textures.resources/extractSelectGraph.png "Extract texture to graph - 'Select destination graph' dialog"){zoomable="yes"}
 
 'Select destination graph' dialog
 
@@ -121,7 +121,7 @@ Result of the texture extraction
 
 +++
 
-The ‘Extract texture as resource’ action only creates a bitmap resource for the texture used by the material, and places it in a folder named after the material, under a ‘Resources’ folder.
+The 'Extract texture as resource' action only creates a bitmap resource for the texture used by the material, and places it in a folder named after the material, under a 'Resources' folder.
 
 >[!NOTE]
 >
@@ -129,16 +129,16 @@ The ‘Extract texture as resource’ action only creates a bitmap resource for 
 
 ## Extract value
 
-The ‘Extract value to graph’ action creates a new [Value processor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md) node in an existing graph for a material property value.
+The 'Extract value to graph' action creates a new [Value processor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md) node in an existing graph for a material property value.
 
 A few things happen when using this action:
 
 * In the selected graph, a [Value processor](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/value-processor/value-processor.md) node is created for that property value and automatically connected to an [Output](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/output/output.md) node configured after that material property.
-* In the Value processor node’s [Substance function graph](../../../../function-graphs/function-graphs.md), a [constant node](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/constant-nodes/constant-nodes.md) matching the value type is created, set to the extracted value as set as the graph’s output.
+* In the Value processor node's [Substance function graph](../../../../function-graphs/function-graphs.md), a [constant node](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/constant-nodes/constant-nodes.md) matching the value type is created, set to the extracted value as set as the graph's output.
 
 If an Output configured for the material property *already exists* in the graph, then *no nodes are created*.
 
-E.g.: Extracting a value for the ‘Anisotropy level’ property to a graph already hosting an Output node configured for ‘Anisotropy level’ will result in no nodes created in the graph.
+E.g.: Extracting a value for the 'Anisotropy level' property to a graph already hosting an Output node configured for 'Anisotropy level' will result in no nodes created in the graph.
 
 <table>
 <tr style="border: 0;">
@@ -151,7 +151,7 @@ Action for material property in Properties dock
 </td>
 <td style="border: 0;" valign="top">
 
-![Extract value to graph - 'Select destination graph' dialog](extracting-materials-values-and-textures.resources/extractValueSelectGraph.png "Extract value to graph - 'Select destination graph' dialog"){zoomable="yes"}
+![Extract value to graph - 'Select destination graph' dialog](extracting-materials-values-and-textures.resources/extractSelectGraph.png "Extract value to graph - 'Select destination graph' dialog"){zoomable="yes"}
 
 'Select destination graph' dialog
 
