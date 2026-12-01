@@ -48,7 +48,7 @@ For instance, the image on the right represents the image output by a [Paths Pol
 
 As such, the images they produce are not directly usable as a graphic element. They need to be processed by other nodes in the toolset that can convert them into a graphic result that can then be used with the rest of the nodes available for Substance graphs.
 
-As you work with paths and splines, you can preview these objects mapped in an image using the dedicated [Preview Paths](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) node for paths, and the dedicated <b>Preview</b> output for splines.
+As you work with paths and splines, you can preview these objects mapped in an image using the dedicated [Paths preview](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) node for paths, and the dedicated <b>Preview</b> output for splines.
 
 <table>
 <tr style="border: 0;">
@@ -105,9 +105,9 @@ More complex processing can be done on each point of a path with the help of the
 <tr style="border: 0;">
 <td width="100.00%" style="border: 0;" valign="top">
 
-### Preview Paths node
+### Paths preview node
 
-Previewing the result of Paths nodes is done using the dedicated [Preview Paths](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) node.  
+Previewing the result of Paths nodes is done using the dedicated [Paths preview](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) node.  
 This node does not have outputs. Double-click LMB on the node to display the preview in the [2D View](../../../interface/2d-view/2d-view.md).
 
 Separate paths have a unique color in the preview to easily tell apart each path.
@@ -135,7 +135,7 @@ A very useful combination for leveraging the splines toolset through paths is th
 
 ### Path format specifications
 
-The Preview Paths node is required because Paths nodes output the data of paths encoded in a color image.  
+The Paths preview node is required because Paths nodes output the data of paths encoded in a color image.  
 This encoding follows a specification described in the [Paths Format Specifications](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-format-spe/paths-format-specifications.md) page.
 
 You can use this specification to produce your own nodes using this format, and make the most of the [Paths Vertex Processor](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md) nodes.
@@ -185,7 +185,7 @@ This has an impact on nodes that need to combine splines together, such as [Spli
 
 Splines are passed from one node to another using a group of connectors:
 
-* <b>Spline Coords</b>*Color*The coordinates of the input splines’ points encoded in the RGBA channels of a color image.
+* <b>Spline Coords</b>*Color*The coordinates of the input splines' points encoded in the RGBA channels of a color image.
 * <b>Spline Data</b>*Color*Additional data of the input splines encoded in the RGBA channels of a color image.
 * <b>Spline Amount</b>*Integer*The number of input splines.
 

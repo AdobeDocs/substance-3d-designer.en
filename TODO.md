@@ -45,6 +45,7 @@
 * [ ] Update node connectors visuals in [inheritance-in-substance-compositing-graphs.md](help/compositing-graphs/inheritance-in-substance-compositing-graphs.md)
 * [ ] Decide wether to repeat the navigation pin gif on both [navigation-pin.md](help/interface/the-graph-view/graph-items/navigation-pin/navigation-pin.md) and [the-graph-view.md](help/interface/the-graph-view/the-graph-view.md) pages or display it on only one of them.
   * [ ] Once this is done, remove the [old gif](help/interface/the-graph-view/graph-items/navigation-pin/navigation-pin.resources/graph-pin_jumping.gif) from the Pin page.
+* [ ] Update the [3d-scene-resource.md ](help\resources\3d-scene-resource\3d-scene-resource.md) page (old gifs, scenes called meshes, obsolete info on the UDIM state of the scene)
 
 ### Fixes
 
