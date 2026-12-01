@@ -40,13 +40,17 @@
 ### Changes
 
 * [ ] Restructure [Working with splines](help/learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md) to prioritize splines
-* [ ] Update `values-in-compositing-graphs` page to account for new constant value nodes
+* [ ] Update `values-in-compositing-graphs` page to account for new constant value nodes (and remove mention of the yellow outline)
+* [ ] Update node connectors visuals in [inheritance-in-substance-compositing-graphs.md](help/compositing-graphs/inheritance-in-substance-compositing-graphs.md)
+* [ ] Decide wether to repeat the navigation pin gif on both [navigation-pin.md](help/interface/the-graph-view/graph-items/navigation-pin/navigation-pin.md) and [the-graph-view.md](help/interface/the-graph-view/the-graph-view.md) pages or display it on only one of them.
+  * [ ] Once this is done, remove the [old gif](help/interface/the-graph-view/graph-items/navigation-pin/navigation-pin.resources/graph-pin_jumping.gif) from the Pin page.
 
 ### Fixes
 
 * [ ] Fix size of icons in [overview.md](help/getting-started/overview/overview.md)
 * [ ] Fix broken image in `BnW spots 2` page
 * [ ] Fix link for 1st example image in node pages (E.g. new noises)
+* [ ] Confirm if empty column is supposed to be there at the end of [manage-parameters.md](help/compositing-graphs/manage-parameters/manage-parameters.md)
 
 ### Investigate
 
