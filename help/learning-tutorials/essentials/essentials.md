@@ -45,5 +45,3 @@ Get a firm understanding of Physically Based Rendering (PBR) and how to apply it
 </td>
 </tr>
 </table>
-
-
