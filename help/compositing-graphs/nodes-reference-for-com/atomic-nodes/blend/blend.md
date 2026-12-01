@@ -10,6 +10,7 @@ helpx_tags: ""
 title: Blend
 user-guide-description: ""
 user-guide-title: ""
+hold: true
 ---
 
 # Blend
@@ -18,7 +19,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Blend](blend.resources/comp_blend_1.png "Atomic node: Blend"){width="100%"}
+![Atomic node: Blend](../atomic-nodes.resources/comp_blend.png "Atomic node: Blend"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 
@@ -54,9 +55,9 @@ Its functionality is similar to having two layers above one another in [Substanc
 |  |  |
 | --- | --- |
 | <b>Opacity</b> *Float* | Opacity of the Foreground layer blending into the Background. It works independent to the Opacity input and acts as an additional multiplier to it. |
-| <b>Blending mode</b> *Integer* [Static](../../../../glossary/glossary.md) | Sets the blending operation to be used.   See the [dedicated page about blending modes](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blending-modes-des/blending-modes-description.md). |
-| <b>Alpha blending</b> *Integer* [Static](../../../../glossary/glossary.md) | Determines blending behavior when color inputs have Alpha channels:<ul data-preserve-html="true"> <li data-preserve-html="true">Use source alpha</li> <li data-preserve-html="true">Ignore alpha</li> <li data-preserve-html="true">Straight alpha blending</li> <li data-preserve-html="true">Premultiplied alpha blending</li> </ul> |
-| <b>Cropping area</b> *Float4* [Static](../../../../glossary/glossary.md) | Allow for setting a custom cropping region that behaves like an additional Opacity mask. Any area cropped shows only the background. |
+| <b>Blending mode</b> *Integer* [Static](../../../../learning-tutorials/essentials/glossary/glossary.md#s) | Sets the blending operation to be used.   See the [dedicated page about blending modes](../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blending-modes-des/blending-modes-description.md). |
+| <b>Alpha blending</b> *Integer* [Static](../../../../learning-tutorials/essentials/glossary/glossary.md#s) | Determines blending behavior when color inputs have Alpha channels:<ul data-preserve-html="true"> <li data-preserve-html="true">Use source alpha</li> <li data-preserve-html="true">Ignore alpha</li> <li data-preserve-html="true">Straight alpha blending</li> <li data-preserve-html="true">Premultiplied alpha blending</li> </ul> |
+| <b>Cropping area</b> *Float4* [Static](../../../../learning-tutorials/essentials/glossary/glossary.md#s) | Allow for setting a custom cropping region that behaves like an additional Opacity mask. Any area cropped shows only the background. |
 
 ## Input connectors
 

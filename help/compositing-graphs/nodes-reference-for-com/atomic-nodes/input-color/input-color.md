@@ -10,6 +10,7 @@ helpx_tags: ""
 title: Input color
 user-guide-description: ""
 user-guide-title: ""
+hold: true
 ---
 
 # Input color
@@ -18,7 +19,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Input color](input-color.resources/comp_inputcolor_1.png "Atomic node: Input color"){width="100%"}
+![Atomic node: Input color](../atomic-nodes.resources/comp_inputcolor.png "Atomic node: Input color"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 

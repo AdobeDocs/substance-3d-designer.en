@@ -10,6 +10,7 @@ helpx_tags: ""
 title: FX-Map
 user-guide-description: ""
 user-guide-title: ""
+hold: true
 ---
 
 # FX-Map
@@ -18,7 +19,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: FX-Map](fx-map.resources/fxmap.png "Atomic node: FX-Map"){width="100%"}
+![Atomic node: FX-Map](../atomic-nodes.resources/comp_fxmaps.png "Atomic node: FX-Map"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 
@@ -61,7 +62,7 @@ Keep in mind that unlike other nodes, the majority of an FX-Map's behavior is no
 | <b>Background</b> *Float/Float4* | Sets the background starting color onto which to composite results. |
 | <b>Render region</b> *Float4* | Lets you set the starting pixel range for each side of the FX-Map, resulting in a stretching effect. |
 | <b>Tiling region</b> *Float4* | Lets you offset the tiling distance of the FX-Map. |
-| <b>Cull outside</b> *Boolean* | Performs an optimization by [culling](../../../../glossary/glossary.md) patterns that fall outside of the normal range. |
+| <b>Cull outside</b> *Boolean* | Performs an optimization by [culling](../../../../learning-tutorials/essentials/glossary/glossary.md#c) patterns that fall outside of the normal range. |
 | <b>Roughness</b> *Float* | Functions as a depth and opacity multiplier. It applies a bias to the FX-map blending process. |
 | <b>Global opacity</b> *Float* | Sets the global opacity of the FX-map's output. |
 
@@ -80,3 +81,10 @@ Keep in mind that unlike other nodes, the majority of an FX-Map's behavior is no
 ## Examples
 
 ![](fx-map.resources/image2015-9-10-17-28-32.png)
+
+## Sample projects
+
+<table style="border: 0">
+{{sample-fx-maps-grid}}
+{{sample-fx-maps-noise}}
+</table>

@@ -10,6 +10,7 @@ helpx_tags: ""
 title: Transformation 2D
 user-guide-description: ""
 user-guide-title: ""
+hold: true
 ---
 
 # Transformation 2D
@@ -18,7 +19,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Transformation 2D](transformation-2d.resources/comp_transformation_1.png "Atomic node: Transformation 2D"){width="100%"}
+![Atomic node: Transformation 2D](../atomic-nodes.resources/comp_transformation.png "Atomic node: Transformation 2D"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 
@@ -50,7 +51,7 @@ It can however not be a perfect match for certain applications, so the following
 >
 > Disabling tiling
 > 
-> Set the [inheritance method](../../../../glossary/glossary.md) of the 'Tiling mode' [base parameter](../../../../glossary/glossary.md) to 'Absolute', which then lets you set the parameter value to 'No Tiling':
+> Set the [inheritance method](../../../../learning-tutorials/essentials/glossary/glossary.md#i) of the 'Tiling mode' [base parameter](../../../../learning-tutorials/essentials/glossary/glossary.md#b) to 'Absolute', which then lets you set the parameter value to 'No Tiling':
 > 
 > ![](transformation-2d.resources/tilingmode.png)
 
@@ -65,8 +66,8 @@ It can however not be a perfect match for certain applications, so the following
 | --- | --- |
 | <b>Transformation matrix</b> *Float4* | Open the underlying transform matrix for direct editing. Allows you to change rotation and scaling. Can also be adjusted through the gizmo in the 2D view.   Warning: they do not directly correlate to the view, and are relative adjustments that can be applied in steps. |
 | <b>Offset</b> *Float2* | Defines the 2D displacement of the image. Allows you to change the position or offset Can also be adjusted through the gizmo in the 2D view.   Does relate directly to the 2D view output. |
-| <b>Mipmap mode</b> *Integer* | Allows you to switch to a manual [mipmap](../../../../glossary/glossary.md) level, which reduces artifacts in an image using texture filtering. |
-| <b>Mipmap level</b> *Integer* | Sets the [mipmap](../../../../glossary/glossary.md) level to be used.     *Available when 'Mipmap mode' is set to 'Manual'* |
+| <b>Mipmap mode</b> *Integer* | Allows you to switch to a manual [mipmap](../../../../learning-tutorials/essentials/glossary/glossary.md#m) level, which reduces artifacts in an image using texture filtering. |
+| <b>Mipmap level</b> *Integer* | Sets the [mipmap](../../../../learning-tutorials/essentials/glossary/glossary.md#m) level to be used.     *Available when 'Mipmap mode' is set to 'Manual'* |
 | <b>Matte color</b> *Float4* | The color used as background when tiling of transformation is disabled. I.e., sets the color used when the transformed input does not cover an area of the output.   Can be made transparent if working in RGBA color. |
 | <b>Filtering</b> *Integer* | Sets the downsampling method used. Does not work particularly well with Mipmap Level being reduced. |
 

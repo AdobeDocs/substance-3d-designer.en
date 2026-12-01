@@ -10,6 +10,7 @@ helpx_tags: ""
 title: Levels
 user-guide-description: ""
 user-guide-title: ""
+hold: true
 ---
 
 # Levels
@@ -18,7 +19,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Levels](levels.resources/comp_levels_1.png "Atomic node: Levels"){width="100%"}
+![Atomic node: Levels](../atomic-nodes.resources/comp_levels.png "Atomic node: Levels"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 

@@ -10,6 +10,7 @@ helpx_tags: ""
 title: Curve
 user-guide-description: ""
 user-guide-title: ""
+hold: true
 ---
 
 # Curve
@@ -18,7 +19,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Curve](curve.resources/comp_curve_1.png "Atomic node: Curve"){width="100%"}
+![Atomic node: Curve](../atomic-nodes.resources/comp_curve.png "Atomic node: Curve"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 

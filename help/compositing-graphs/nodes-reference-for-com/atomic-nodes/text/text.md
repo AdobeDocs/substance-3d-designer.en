@@ -10,6 +10,7 @@ helpx_tags: ""
 title: Text
 user-guide-description: ""
 user-guide-title: ""
+hold: true
 ---
 
 # Text
@@ -18,7 +19,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Text](text.resources/comp_text_1.png "Atomic node: Text"){width="100%"}
+![Atomic node: Text](../atomic-nodes.resources/comp_text.png "Atomic node: Text"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 

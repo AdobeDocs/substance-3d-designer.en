@@ -10,6 +10,7 @@ helpx_tags: ""
 title: Gradient (Dynamic)
 user-guide-description: ""
 user-guide-title: ""
+hold: true
 ---
 
 # Gradient (Dynamic)
@@ -18,7 +19,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Gradient dynamic](gradient-dynamic.resources/comp_dyngradient_1.png "Atomic node: Gradient dynamic"){width="100%"}
+![Atomic node: Gradient dynamic](../atomic-nodes.resources/comp_dyngradient.png "Atomic node: Gradient dynamic"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 

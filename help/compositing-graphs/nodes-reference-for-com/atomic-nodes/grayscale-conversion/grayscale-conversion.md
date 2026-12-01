@@ -10,6 +10,7 @@ helpx_tags: ""
 title: Grayscale conversion
 user-guide-description: ""
 user-guide-title: ""
+hold: true
 ---
 
 # Grayscale conversion
@@ -18,7 +19,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td style="border: 0; width:33.33%; vertical-align:top" width="33.33%" valign="top">
 
-![Atomic node: Grayscale conversion](grayscale-conversion.resources/comp_grayscaleconversion_1.png "Atomic node: Grayscale conversion"){width="100%"}
+![Atomic node: Grayscale conversion](../atomic-nodes.resources/comp_grayscaleconversion.png "Atomic node: Grayscale conversion"){width="200px"}
 
 <b>In:</b> Atomic Nodes
 
