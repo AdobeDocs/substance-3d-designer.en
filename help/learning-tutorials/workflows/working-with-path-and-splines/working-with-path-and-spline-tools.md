@@ -116,7 +116,7 @@ Separate paths have a unique color in the preview to easily tell apart each path
 </td>
 <td width="33.33%" style="border: 0;" valign="top">
 
-![Paths preview node](working-with-path-and-spline-tools.resources/paths_preview_node.jpg "Paths preview node")
+![Paths preview node](working-with-path-and-spline-tools.resources/paths_preview_node.png "Paths preview node")
 
 </td>
 </tr>
