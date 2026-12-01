@@ -305,6 +305,8 @@ Badges, connectors and information displayed below the node are all ignored.
 </tr>
 </table>
 
++++
+
 +++ Docked nodes
 
 <table>
