@@ -32,6 +32,14 @@ nudge: true
     + [Working with splines](/help/learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md)
     + [Working with SDF functions](/help/learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 + [Glossary](/help/glossary/glossary.md)
++ {hide-from-toc} Before you start{#before-you-start}
+  + [Before you start](/help/before-you-start/before-you-start.md)
+  + [Activation and licenses](/help/before-you-start/activation-and-licenses/activation-and-licenses.md)
+  + [System requirements](/help/before-you-start/system-requirements/system-requirements.md)
+  + Overview{#overview}
+    + [Overview](/help/before-you-start/overview/overview.md)
+    + [What is a package? (.sbs file)](/help/before-you-start/overview/what-is-a-3d-file/what-is-a-substance-3d-file.md)
+  + [Workflow overview](/help/before-you-start/workflow-overview/workflow-overview.md)
 + Getting started{#getting-started}
   + [Getting started](/help/getting-started/getting-started.md)
   + [Activation and licenses](/help/getting-started/activation-and-licenses/activation-and-licenses.md)
