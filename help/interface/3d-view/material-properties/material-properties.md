@@ -27,7 +27,7 @@ transmission and fuzz.
 The default [graph templates](../../../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md#graph-templates) and the [material samples](../../../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md#material-samples) included in Designer are all based on the OpenPBR model.
 
 This shader's properties follow the [OpenPBR parameter reference](https://academysoftwarefoundation.github.io/OpenPBR/#parameterreference), and are *shared* across the Rasterizer,
-GPU Pathtracer and OpenGL [3D renderers](../3d-renderers/3d-renderers.md).
+GPU path tracer and OpenGL [3D renderers](../3d-renderers/3d-renderers.md).
 
 +++ UVs
 
@@ -199,7 +199,7 @@ The Adobe Standard Material (ASM) model was introduced in Designer 11.2 and has 
 up to version 15.1.
 
 While Designer moved to OpenPBR as its new default model, ASM is still included and its properties are also shared
-across the Rasterizer, GPU Pathtracer and OpenGL [3D renderers](../3d-renderers/3d-renderers.md).
+across the Rasterizer, GPU path tracer and OpenGL [3D renderers](../3d-renderers/3d-renderers.md).
 
 The model is documented [here](https://experienceleague.adobe.com/en/docs/substance-3d/general-knowledge/asm/adobe-standard-material).
 
@@ -210,6 +210,6 @@ The model is documented [here](https://experienceleague.adobe.com/en/docs/substa
 The purpose of the UsdPreviewSurface model is previewing materials with a basic feature set promoting compatibility
 across renderers that include USD and/or Hydra.
 
-In Designer, this material model is only supported by the Rasterizer and GPU Pathtracer [3D renderers](../3d-renderers/3d-renderers.md).
+In Designer, this material model is only supported by the Rasterizer and GPU path tracer [3D renderers](../3d-renderers/3d-renderers.md).
 
 The model is documented [here](https://openusd.org/dev/spec_usdpreviewsurface.html).

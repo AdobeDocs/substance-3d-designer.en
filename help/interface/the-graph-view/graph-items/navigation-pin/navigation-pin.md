@@ -21,7 +21,7 @@ user-guide-title: ""
 ![Graph item: Navigation pin](../graph-items.resources/graphatomic_pin.png "Graph item: Navigation pin"){width="200px"}
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75.00%" style="border: 0;" valign="top">
 
 A Pin is a helper that lets you quickly jump across specific locations in graphs.
 
@@ -35,30 +35,35 @@ You may set a custom label using their <b>Description</b> property.
 
 Pins may be created in any of the following ways:
 
-+++Node menu
-Press <b>Spacebar</b> in the Graph view to open the <b>Node menu</b>, and select the 'Pin' item in the list.
++++ Node menu
+
+Press **Spacebar** in the Graph view to open the **Node menu**, and select the 'Pin' item in the list.
 
 Type 'pin' in the search field to surface the item and find it more quickly.
 
 +++
 
-+++Shortcut
++++ Shortcut
+
 If a keyboard shortcut is mapped to the 'Pin' item in the [Preferences](../../../../interface/preferences-window/preferences-window.md), press that shortcut when the Graph View has focus.
 
 +++
 
-+++Contextual menu
-In the Graph View, press <b>RMB</b> in empty space and select the <b>Add Pin</b> option.
++++ Contextual menu
+
+In the Graph View, press **RMB** in empty space and select the **Add Pin** option.
 
 +++
 
-+++Graph toolbar
-In the Graph View toolbar, click the 'Pin' button in the <b>Node Palette</b>.
++++ Graph toolbar
+
+In the Graph View toolbar, click the 'Pin' button in the **Node Palette**.
 
 +++
 
-+++Library
-In the Library, select the <b>Graph Items</b> category then drag and drop the 'Pin' item into the Graph View.
++++ Library
+
+In the Library, select the **Graph Items** category then drag and drop the 'Pin' item into the Graph View.
 
 +++
 
@@ -68,8 +73,8 @@ In the Library, select the <b>Graph Items</b> category then drag and drop the 'P
 
 ## Jumping to pins
 
-In any graph type, pressing the <b>F2</b> cycles through all pins in that graph in order of creation.
+In any graph type, pressing the **F2** cycles through all pins in that graph in order of creation.
 
 Pins will be framed in the viewport at the current zoom level.
 
-![Pins: Jumping to pins](navigation-pin.resources/graph-pin_jumping.gif "Pins: Jumping to pins")
+![Pins: Jumping to pins](navigation-pin.resources/graph-pin_jumping.gif "Pins: Jumping to pins"){width="80%" zoomable="yes" align="center"}

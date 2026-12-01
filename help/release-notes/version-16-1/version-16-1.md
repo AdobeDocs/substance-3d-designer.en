@@ -46,16 +46,15 @@ The new design applies to all graph types: Substance graphs, function graphs and
 
 ### Smoother interactions
 
-Search has been reworked too: the search bar is now <b>always at hand</b> in the top right corner of the graph, and fuzzy search returns more relevant results.
+Search has been reworked too: the [search bar](../../interface/the-graph-view/node-finder/node-finder.md) is now **always at hand** in the top right corner of the graph, and fuzzy search returns more relevant results.
 A few quality of life improvements also make day-to-day graph editing faster:
-<ul>
-    <li>Nodes added with shortcuts are now created <b>at the cursor location</b>.</li>
-    <li>Items are highlighted on hover, and hovered nodes are displayed on top of overlapping nodes.</li>
-    <li>Framing with the <code>F</code> key ignores selected connections and focuses on selected nodes.</li>
-    <li>New frames can be created with a <b>random color</b>.</li>
-    <li>Hold <code>Alt</code> when drawing a selection box to leave frames out of the selection.</li>
-    <li>The <b>Display connector names</b> option is now available in FX-Map graphs.</li>
-</ul>
+
+* Nodes added with shortcuts are now created **at the cursor location**.
+* Items are highlighted on hover, and hovered nodes are displayed on top of overlapping nodes.
+* Framing with the `F` key ignores selected connections and focuses on selected nodes.
+* New frames can be created with a **random color**.
+* Hold `Alt` when drawing a selection box to leave frames out of the selection.
+* The **Display connector names** option is now available in FX-Map graphs.
 
 
 ## MaterialX export
@@ -68,10 +67,10 @@ Following the [OpenPBR support introduced in Designer 16.0](../version-16-0/vers
 
 ### Exporting a graph as MaterialX
 
-<table style="border: none">
+<table style="border: 0">
     <tr style="vertical-align: top; border: 0">
         <td width="50%" style="border: 0">
-            <p>Right-click a Substance graph in the Explorer and select <b>Export as MaterialX</b>, or open the new <b>MaterialX</b> tab in the <a href="../../compositing-graphs/exporting-bitmaps/exporting-bitmaps.md">Export outputs</a> window.</p>
+            <p>Right-click a Substance graph in the Explorer and select <b>Export as MaterialX</b>, or open the new <a href="../../compositing-graphs/export-materialx/export-materialx.md">MaterialX tab</a> in the 'Export outputs' window.</p>
             <p>Designer generates a <code>.mtlx</code> file along with all the textures of the graph:</p>
             <ul>
                 <li>Choose a <b>dedicated folder</b> for the texture maps.</li>
@@ -95,18 +94,18 @@ Following the [OpenPBR support introduced in Designer 16.0](../version-16-0/vers
 
 ## Illustrator files import
 
-Bring your vector artwork straight into Designer! Adobe Illustrator files (`.ai`) can now be used as [bitmap resources](../../resources/bitmap-resource/bitmap-resource.md), just like Photoshop documents.
+Bring your vector artwork straight into Designer! Adobe Illustrator files (`.ai`) can now be [used as bitmap resources](../../resources/ai-artboard-resource/ai-artboard-resource.md), just like [Photoshop documents](../../resources/psd-resource/psd-resource.md).
 
 Logos, decals, labels, patterns... Keep designing in Illustrator, and reuse your artwork as the starting point for endless material variations.
 
 ### Linking Illustrator files
 
-<table style="border: none">
+<table style="border: 0">
     <tr style="vertical-align: top; border: 0">
         <td width="60%" style="border: 0">
             <p><a href="../../resources/importing-linking-and-new/importing-linking-and-new-resources.md#linked-resources">Link</a> an <code>.ai</code> file through <b>Link > Illustrator file</b> in the Explorer, or simply drag and drop it in the Explorer or in the graph.</p>
             <p>If the file contains several artboards, the <b>Select images</b> dialog lets you pick the ones you need. Each artboard becomes a resource of its own, nested under its <code>.ai</code> file in the Explorer, the same way layers of Photoshop documents now are.</p>
-            <p>The <b>Show Layers in Photoshop Documents</b> setting now applies to Illustrator artboards as well.</p>
+            <p>The <b>Show layers in Photoshop Documents</b> option in the 'Library' section of the <a href="../../interface/preferences-window/project-settings/project-settings.md"> Project settings</a> now also applies to Illustrator artboards.</p>
         </td>
         <td width="40%" style="text-align: right; margin-left: 32px; border: 0">
             <img class="modal-image" src="./version-16-1.resources/version-16-1-illustrator-explorer.png" alt="Illustrator artboards in the Explorer" />
@@ -118,7 +117,7 @@ Logos, decals, labels, patterns... Keep designing in Illustrator, and reuse your
 
 ### Using artboards in graphs
 
-Artboards are rasterized in Bitmap nodes, which are created with the **native resolution** of the artboard and render it using the **format of the node**. Combined with the new [bitmap resizing options](#bitmap-resizing), your artwork is placed exactly the way you want.
+Artboards are rasterized in Bitmap nodes, which are created with the **native resolution** of the artboard and render it using the **format of the node**. Combined with the new [bitmap resizing options](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md#parameters), your artwork is placed exactly the way you want.
 
 As the `.ai` file is linked, changes saved in Illustrator are **reloaded automatically** in Designer, so you can keep iterating on your artwork without re-importing it. The same goes for layers of Photoshop documents.
 
@@ -144,7 +143,7 @@ Bitmaps rarely match the size of your graph. The [Bitmap](../../compositing-grap
         </td>
     </tr>
 </table>
-<table style="border: none">
+<table style="border: 0">
     <tr style="vertical-align: top; border: 0">
         <td width="60%" style="border: 0">
             <p>New parameters are available on the Bitmap node:</p>
@@ -174,7 +173,7 @@ The [vector editing tools](../../resources/vector-graphics-svg-res/vector-editin
 
 ### Graph icons
 
-Graph icons are now generated with the new 3D View renderer for more accurate previews, and hovering the icon in the Properties shows a larger preview.
+Graph icons are now generated with our new in-house [3D renderers](../../interface/3d-view/3d-renderers/3d-renderers.md) for more accurate previews, and hovering the icon in the Properties shows a larger preview.
 
 
 ## Release notes

@@ -23,9 +23,9 @@ user-guide-title: ""
 </td>
 <td width="75%" style="border: 0;" valign="top">
 
-The <b>Dot</b> node is a helper that lets you simplify and clean up graphs by rerouting and grouping connections. It is especially useful for graphs with many long connections running over other connections or nodes.
+The **Dot** node is a helper that lets you simplify and clean up graphs by rerouting and grouping connections. It is especially useful for graphs with many long connections running over other connections or nodes.
 
-A pair of Dot nodes can be used as <b>portals</b> to hide a connection going over a long distance, or in places where routing the connection would be challenging.
+A pair of Dot nodes can be used as **portals** to hide a connection going over a long distance, or in places where routing the connection would be challenging.
 
 </td>
 </tr>
@@ -49,7 +49,7 @@ Press the **Alt** key while dragging a new connection from a node connector to i
 
 You may continue dragging the new connection and repeat the operation to route that connection how you like.
 
-![Dot: Creating from connector](dot-node.resources/graph-dot_create-from-connector.gif "Dot: Creating from connector"){zoomable="yes" align="center"}
+![Dot: Creating from connector](dot-node.resources/graph-dot_create-from-connector.gif "Dot: Creating from connector"){width="80%" zoomable="yes" align="center"}
 
 +++
 
@@ -57,7 +57,7 @@ You may continue dragging the new connection and repeat the operation to route t
 
 Press **Spacebar** to display the **Node menu**, then select the 'Dot' item or type `dot` in the search field to surface the item and find it more quickly.
 
-![Dot node in Node menu](dot-node.resources/dot-node-insert-menu.png "Dot node in Node menu"){zoomable="yes" align="center"}
+![Dot node in Node menu](dot-node.resources/dot-node-insert-menu.png "Dot node in Node menu"){width="80%" zoomable="yes" align="center"}
 
 +++
 
@@ -65,7 +65,7 @@ Press **Spacebar** to display the **Node menu**, then select the 'Dot' item or t
 >
 > When a Dot node is created, its 'Name' property automatically gains focus so you can immediately edit the node's name.
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
 <td width="60%" style="border: 0;" valign="top">
 
@@ -84,7 +84,7 @@ Hold **Alt** while moving a Dot node over links originating from the same source
 
 ## Portals
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
 <td width="15%" style="border: 0;" valign="top">
 
@@ -93,17 +93,17 @@ Hold **Alt** while moving a Dot node over links originating from the same source
 </td>
 <td width="85%" style="border: 0;" valign="top">
 
-Dot nodes can be used as <b>portals</b> to send data over a long distance in the graph without having a cumbersome long link that hurts readability. This effectively hides the link between Dot nodes.
+Dot nodes can be used as **portals** to send data over a long distance in the graph without having a cumbersome long link that hurts readability. This effectively hides the link between Dot nodes.
 
 </td>
 </tr>
 </table>
 
-![Dot node as portal](dot-node.resources/dot-node-portal-demo.gif "Dot node as portal"){zoomable="yes" align="center"}
+![Dot node as portal](dot-node.resources/dot-node-portal-demo.gif "Dot node as portal"){width="80%" zoomable="yes" align="center"}
 
 ### Creating portals
 
-A portal is automatically created between two Dot nodes – a transmitter and a receiver – when the transmitter Dot node is named. Naming a Dot node is done by setting a unique identifier in its <b>Name</b> property.
+A portal is automatically created between two Dot nodes – a transmitter and a receiver – when the transmitter Dot node is named. Naming a Dot node is done by setting a unique identifier in its **Name** property.
 
 When one or more named Dot nodes exist in a graph, any Dot node can be connected to it as a receiver by:
 
@@ -129,7 +129,7 @@ A portal is deleted when the transmitter's **Name** is cleared, or when the hidd
 >
 > Using Dot nodes as portals is not supported in [FX-Map graphs](../../../../function-graphs/fxmaps/fxmaps.md).
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td width="50%" style="border: 0;" valign="top">
 

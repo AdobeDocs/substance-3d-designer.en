@@ -16,13 +16,13 @@ user-guide-title: ""
 
 This page presents the ways of arranging the panels in [Adobe Substance 3D Designer's](https://www.adobe.com/products/substance3d-designer.html) user interface, and leveraging their features to enhance your workflows.
 
-<table>
-<tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
-
 ## Windows menu
 
 This menu lets you manage the main user interface elements of Designer. Each option is described in the <b>Windows</b> section of [this page](../the-main-toolbar/the-main-toolbar.md) about the main toolbar. Here, we will provide additional concepts related to this menu.
+
+<table style="border: 0">
+<tr style="border: 0;">
+<td width="70.00%" style="border: 0;" valign="top">
 
 ### Display/Hide a view
 
@@ -38,9 +38,9 @@ The <b>New Explorer</b>, <b>New 3D view</b> and <b>New Library view</b> options 
 * If empty docks are *not* available, a *new dock* is created to hold the new view
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
-![Windows menu](customizing-your-workspace.resources/windows-menu-1.png "Windows menu")
+![Windows menu](customizing-your-workspace.resources/windows-menu-1.png "Windows menu"){zoomable="yes"}
 
 </td>
 </tr>

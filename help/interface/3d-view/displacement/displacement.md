@@ -63,7 +63,7 @@ per mesh or per material.
 
 ### Per mesh
 
-When using the [Rasterizer](../3d-renderers/3d-renderers.md#rasterizer) or [GPU Pathtracer](../3d-renderers/3d-renderers.md#gpu-pathtracer) renderer, each Mesh object in the scene has a *separate*
+When using the [Rasterizer](../3d-renderers/3d-renderers.md#rasterizer) or [GPU path tracer](../3d-renderers/3d-renderers.md#gpu-pathtracer) renderer, each Mesh object in the scene has a *separate*
 subdivision value.
 
 Subdivision is contextual: it is optimized in such a way that only surface with a *non-uniform height value* or 
@@ -89,7 +89,7 @@ height value or texture.
 You can visualize the result of tessellation by checking the **wireframe** of the mesh.<br>
 The steps to displaying the wireframe for each renderer are described below:
 
-### Rasterizer/GPU Pathtracer
+### Rasterizer/GPU path tracer
 
 Use the <img src="../3d-view.resources/3d-view-scene-toolbar-render-settings.png" width=22 /> **Renderer settings**
 button, then in the Properties dock go to **Render settings > Diagnostic mode** and select the **Wireframe

@@ -174,7 +174,7 @@ On this page you can find an overview of all shortcuts for Substance 3D Designer
 | Copy render to clipboard | Alt + C | ⌥ + C |
 | Reset camera position | R | R |
 | Reset camera state | ⇧ + R | ⇧ + R |
-| Select mesh (Rasterizer and GPU Pathtracer only) | ⇧ + LMB | ⇧ + LMB |
+| Select mesh (Rasterizer and GPU path tracer only) | ⇧ + LMB | ⇧ + LMB |
 | Frame selection | F | F |
 
 {style="table-layout:fixed"}

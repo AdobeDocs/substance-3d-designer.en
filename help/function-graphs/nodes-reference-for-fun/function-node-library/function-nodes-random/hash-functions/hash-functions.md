@@ -16,14 +16,14 @@ user-guide-title: ""
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Hash node: icon](hash-functions.resources/hash-icon.png "Hash node: icon"){width="200px"}
 
 <b>In:</b> Functions &gt; Random
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Description
 
@@ -39,7 +39,7 @@ When a Hash node outputs a value of multiple components, each component has a di
 
 Available versions, with their input type and output type:
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -66,20 +66,21 @@ Available versions, with their input type and output type:
 
 ## Input connectors
 
-|  |  |
-| --- | --- |
-| <b>Input</b> | The value used as a seed to compute the pseudo-random output. |
+| Name | Description |
+| :-- | :-- |
+| **Input** | The value used as a seed to compute the pseudo-random output. |
 
 ## Examples
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
 
 ![Hash 14 example](hash-functions.resources/hash14-example.png "Hash 14 example"){zoomable="yes"}
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
+
 
 ![Hash 32 example](hash-functions.resources/hash32-example.png "Hash 32 example"){zoomable="yes"}
 

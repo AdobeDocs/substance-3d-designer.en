@@ -7,14 +7,14 @@ description: "Designer > Substance compositing graphs > Nodes reference for Subs
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Twist (inexact) icon](./3d-sdf-transform-twist.png "Twist (inexact)")
 
-<b>In:</b> SDF function &gt; Transform
+**In:** SDF function > Transform
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Description
 
@@ -24,18 +24,16 @@ Twist an SDF shape around its local Z axis between a start and end point, at an 
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
 > To learn more about concepts and workflows involving SDF functions, go to the dedicated page: [Working with SDF functions](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Inputs
 
-|  |  |
+| Name | Description |
 | :--- | :--- |
-| <b>SDF</b> *Float* | The input SDF shape. |
-| <b>Angle</b> *Float* | The angle, in turns, of the rotation applied at the end of the twist. |
-| <b>Start</b> *Float* | The world position on the Z axis where the twisting starts. All the volume beneath is not twisted. |
-| <b>End</b> *Float* | The world position on the Z axis where the twisting ends. All the volume above is uniformly rotated at the specified angle. |
-| <b>P</b> *Float3* | The transformed world space position. Use this input to apply additional transformations using the <b>Offset P</b> and <b>Rotate P</b> nodes.<br><br><i>Default: The untransformed world space position.</i> |
+| **SDF** *Float* | The input SDF shape. |
+| **Angle** *Float* | The angle, in turns, of the rotation applied at the end of the twist. |
+| **Start** *Float* | The world position on the Z axis where the twisting starts. All the volume beneath is not twisted. |
+| **End** *Float* | The world position on the Z axis where the twisting ends. All the volume above is uniformly rotated at the specified angle. |
+| **P** *Float3* | The transformed world space position. Use this input to apply additional transformations using the <b>Offset P</b> and <b>Rotate P</b> nodes.<br><br><i>Default: The untransformed world space position.</i> |

@@ -11,6 +11,7 @@
 ### Additions
 
 * [ ] Graph legend
+* [ ] Tutorial links (While loop, ...)
 * [ ] Shortcuts: Add touchpad shortcuts for macOS
 * [ ] Entry points for Python API documentation on AdobeDocs
 * [ ] Examples in 'Documentation pop-up' page
@@ -61,22 +62,25 @@
 
 ### Graph redesign
 
-* [ ] Compositing graphs
+* [X] Compositing graphs
   * [X] Atomic nodes
   * [ ] Related pages
 * [ ] Function graphs:
   * [ ] Atomic nodes
   * [ ] Category colors
 * [ ] FX-Maps
-* [ ] Graph view visuals
-* [ ] Graph items
-* [ ] Node finder
+* [X] Graph view visuals
+* [X] Graph items
+* [X] Node finder
 
 ### Learning hub (`learning` branch)
 
 - [ ] Understand what blocks downloading SBS files (Asked [here](https://adobe-3di.slack.com/archives/CMF1JGMLY/p1790005804708379))
-- [ ] Understand how we can live-test pages without being public-facing or included in ToC
-- [ ] Explorer filtering options for list of samples: Microsite? ([Example](https://experienceleague.adobe.com/en/tools/campaign-error-codes)) --> Evaluate having an in-app Library 
+- [X] Understand how we can live-test pages without being public-facing or included in ToC:
+  - Page: Add `hold: true` to the front matter
+  - ToC: Add `{hide-from-toc}` tag on ToC items
+- [X] Explore filtering options for list of samples: Microsite? ([Example](https://experienceleague.adobe.com/en/tools/campaign-error-codes))
+  - Evaluate having an in-app Library 
 - [ ] Automate building sample item
   - [ ] Ingest metadata from file (JSON, YAML, ...) --> Use SBS info (use graph attributes + metadata if present)
   - [ ] Populate min version from SBS version
@@ -105,11 +109,13 @@ Microsite for glossary?
 * [X] Add `export-materialx` page
 * [X] Update `exporting-bitmaps` page
 * [X] Update `glossary` page
+* [X] Detail the handling of color spaces
 
 ### Others
 
 * [X] Update `bitmap` atomic node page to include new parameters
 * [X] Update `frame` page with new modifier to ignore frames in marquee selection
-* [ ] Add links to new content in `version-16-1` page
+* [X] Add links to new content in `version-16-1` page
 * [X] New option in Preferences for random frame color
 * [ ] Update `vector-editing-tools` page visuals with new interaction visualizations
+* [X] Rename 'GPU Pathtracer' to 'GPU path tracer'

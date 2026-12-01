@@ -28,7 +28,7 @@ It is displayed by clicking its dedicated toggle button ![](scene-browser.resour
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70.00%" style="border: 0;" valign="top">
 
 The scene browser displays a list of objects arranged in a hierarchical tree.
 
@@ -37,7 +37,7 @@ Objects are parented to other objects, up to the scene's root. A parent object h
 Some objects have properties that can be displayed and edited in the [Properties](../../../interface/properties/properties.md) dock when selected: Environment, camera, lights, `Mesh` objects and material [overrides](../../../learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md).
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
 ![Scene browser - Scene tree](scene-browser.resources/sceneBrowser-sceneTree.png "Scene browser - Scene tree"){zoomable="yes"}
 
@@ -57,7 +57,7 @@ Meshes have additional information: Vertex count, face count and UV count.
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70.00%" style="border: 0;" valign="top">
 
 Designer adds some objects to any loaded scene. Objects added by Designer are labeled in <b>bold</b>.
 
@@ -66,7 +66,7 @@ When using the 'Edit ...' action in the Lights, Camera and Environment menus, th
 These objects are included in the scene when [exported](../../../learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md).
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30.00%" style="border: 0;" valign="top">
 
 ![Scene browser - Objects added by Designer listed in bold](scene-browser.resources/sceneBrowser-addedByDesigner.png "Scene browser - Objects added by Designer listed in bold"){zoomable="yes"}
 

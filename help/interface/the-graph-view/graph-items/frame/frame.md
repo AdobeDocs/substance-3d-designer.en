@@ -21,7 +21,7 @@ user-guide-title: ""
 ![Graph item: Frame](../graph-items.resources/graphatomic_frame.png "Graph item: Frame"){width="200px"}
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75.00%" style="border: 0;" valign="top">
 
 A frame eases the readability and layout of graphs, by visually grouping objects in that graph and letting you easily move all those objects together.
 
@@ -288,7 +288,7 @@ The yellow symbol in each illustration represents the point or area that needs t
 
 +++ Nodes
 
-<table>
+<table style="border: 0>
 <tr style="border: 0;">
 <td width="75%" style="border: 0;" valign="top">
 
@@ -309,7 +309,7 @@ Badges, connectors and information displayed below the node are all ignored.
 
 +++ Docked nodes
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
 <td width="60%" style="border: 0;" valign="top">
 
@@ -332,16 +332,16 @@ If multiple nodes are docked into a chain, the host node of the last docked node
 
 +++ Tall nodes
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="80%" style="border: 0;" valign="top">
+<td width="75%" style="border: 0;" valign="top">
 
 Nodes may be of different heights, depending on their number of input or output connectors.
 
 As connectors are displayed or hidden, added or removed, the node's height adjusts from its *center*.
 
 </td>
-<td width="20%" style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
 ![Frame inclusion: tall nodes](frame.resources/frame_inclusion_node_tall.png "Frame inclusion: tall nodes")
 
@@ -353,8 +353,7 @@ As connectors are displayed or hidden, added or removed, the node's height adjus
 
 +++ Dot nodes
 
-The **center point** of the Dot is used.
-
+The **center point** of the Dot is used.  
 Connectors, portal icons and names are all ignored.
 
 ![Frame inclusion: Dot nodes](frame.resources/frame_inclusion_dot.png "Frame inclusion: Dot nodes")
@@ -363,17 +362,28 @@ Connectors, portal icons and names are all ignored.
 
 +++ Comments
 
+
+<table style="border: 0; table-layout: fixed">
+<tr style="border: 0;">
+<td width="50%" style="border: 0;" valign="top">
+
 The **center point** of the comment's *bounding box* (yellow outline) is used.
 
-Parented comments do not follow the inclusion rules for comments.
-
+Parented comments do not follow the inclusion rules for comments.  
 Instead, the <b>center point</b> of the *parent* node is used.
 
 Badges, connectors and information displayed below the node are all ignored.
 
-![Frame inclusion: parented comments](frame.resources/frame_inclusion_comment_parented.png "Frame inclusion: parented comments")
+</td>
+<td width="50%" style="border: 0;" valign="top">
 
 ![Frame inclusion: comments](frame.resources/frame_inclusion_comment.png "Frame inclusion: comments")
+
+</td>
+</tr>
+</table>
+
+![Frame inclusion: parented comments](frame.resources/frame_inclusion_comment_parented.png "Frame inclusion: parented comments"){width="256px"}
 
 +++
 
@@ -387,13 +397,24 @@ The **tip** of the pin icon is used.
 
 +++ Frames
 
+<table style="border: 0">
+<tr style="border: 0;">
+<td width="60%" style="border: 0;" valign="top">
+
 The **bounding box** of the nested frame is used.
 
 This means a nested frame must be entirely within another frame's bounds to be included in the latter.
 
 The title is ignored.
 
+</td>
+<td width="40%" style="border: 0;" valign="top">
+
 ![Frame inclusion: nested frames](frame.resources/frame_inclusion_frame.png "Frame inclusion: nested frames")
+
+</td>
+</tr>
+</table>
 
 +++
 
@@ -409,7 +430,7 @@ To do this, click **RMB** on the frame's title or header bar – see [Appearance
 >
 > The option is available if at least *one* graph object meets the frame's [inclusion rules](../../../../interface/the-graph-view/graph-items/frame/frame.md).
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
@@ -430,7 +451,7 @@ If no included object can be fit into that space, the frame's height is adjusted
 
 +++ Example
 
-![Frames: Fit size to content (GIF)](frame.resources/graph-frames_fit-size-to-content.gif "Frames: Fit size to content (GIF)"){width="640px" align="center"}
+![Frames: Fit size to content (GIF)](frame.resources/graph-frames_fit-size-to-content.gif "Frames: Fit size to content (GIF)"){width="80%" align="left" zoomable="yes"}
 
 +++
 
@@ -452,21 +473,21 @@ If an object is not fully enclosed by the frame's bounds but still satisfies its
 
 +++ Example
 
-![Frames: Auto-expand (GIF)](frame.resources/graph-frames_auto-expand.gif "Frames: Auto-expand (GIF)"){width="640px" align="center"}
+![Frames: Auto-expand (GIF)](frame.resources/graph-frames_auto-expand.gif "Frames: Auto-expand (GIF)"){width="80%" align="left" zoomable="yes"}
 
 +++
 
 ## Interacting with frames and content independently
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="70%" style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 Hold `Alt` (Windows, Linux) / `⌥` (macOS) before moving a frame to move it independently of its content. 
 The frame's content will stay in place while the frame is moved.
 
 </td>
-<td width="30%" style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![Frames: Move frame only](frame.resources/graph-frames-move-frame-only.gif "Frames: Move frame only"){zoomable="yes"}
 
@@ -474,15 +495,15 @@ The frame's content will stay in place while the frame is moved.
 </tr>
 </table>
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="70%" style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 Hold `Alt` (Windows, Linux) / `⌥` (macOS) before drawing a marquee selection to ignore the frame in the selection.  
 Only the frame's content will be added to the selection.
 
 </td>
-<td width="30%" style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![Frames: Marquee select content only](frame.resources/graph-frames-marquee-select-content-only.gif "Frames: Marquee select content only"){zoomable="yes"}
 

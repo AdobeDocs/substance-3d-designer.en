@@ -24,12 +24,12 @@ Go to the dedicated page to learn more: [Linking, Importing and New resources](.
 
 <table>
 <tr style="border: 0;">
-<td width="16.67%" style="border: 0;" valign="top">
+<td width="15.00%" style="border: 0;" valign="top">
 
 ![icon-graph-2-dark.png](../assets/icons/icon-graph-2-dark.png)
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="85.00%" style="border: 0;" valign="top">
 
 **Graphs**
 
@@ -44,12 +44,12 @@ Graph resources are the main resources created inside Designer. Each have their 
 
 <table>
 <tr style="border: 0;">
-<td width="16.67%" style="border: 0;" valign="top">
+<td width="15.00%" style="border: 0;" valign="top">
 
 ![icon-resource-3d-scene-dark.png](../assets/icons/icon-resource-3d-scene-dark.png)
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="85.00%" style="border: 0;" valign="top">
 
 **Supported resources**
 
@@ -66,12 +66,12 @@ Supported resources include file types that can be used directly in Designer by 
 
 <table>
 <tr style="border: 0;">
-<td width="16.67%" style="border: 0;" valign="top">
+<td width="15.00%" style="border: 0;" valign="top">
 
 ![resources-ps-ai.png](resources.resources/resources-ps-ai.png)
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="85.00%" style="border: 0;" valign="top">
 
 **Extracted resources**
 
@@ -87,12 +87,12 @@ These file types cannot be used directly in Designer, but their contents can be 
 
 <table>
 <tr style="border: 0;">
-<td width="16.67%" style="border: 0;" valign="top">
+<td width="15.00%" style="border: 0;" valign="top">
 
 ![icon-resource-generic-dark.png](../assets/icons/icon-resource-generic-dark.png)
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="85.00%" style="border: 0;" valign="top">
 
 **Generic resources**
 
