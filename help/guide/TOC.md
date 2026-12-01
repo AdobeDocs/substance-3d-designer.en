@@ -12,6 +12,7 @@ nudge: true
   + [Learning hub](/help/learning-tutorials/learning-hub.md)
   + [Getting started](/help/learning-tutorials/getting-started/getting-started.md)
   + Essentials{#essentials}
+    + [Essentials](/help/learning-tutorials/essentials/essentials.md)
     + Key concepts{#key-concepts}
       + [Substance graph key concepts](/help/learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)
     + Best practices{#best-practices}
