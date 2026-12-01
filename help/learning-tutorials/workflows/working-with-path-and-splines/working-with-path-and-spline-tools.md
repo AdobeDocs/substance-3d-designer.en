@@ -91,7 +91,7 @@ The [Paths Polygon](../../../compositing-graphs/nodes-reference-for-com/node-lib
 Alternatively, paths can be extracted from a grayscale image using the [Mask to Paths](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md) node.  
 This is currently the only way of producing complex shapes, and it lets you leverage the entire library of [Substance graph nodes](../../../compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md) to produce the shapes that will eventually be converted into paths.
 
-![Paths generation nodes](working-with-path-and-spline-tools.resources/Paths_Generation.jpg "Paths generation nodes"){width="600px"}
+![Paths generation nodes](working-with-path-and-spline-tools.resources/paths_generation.png "Paths generation nodes"){width="600px"}
 
 ### Editing paths
 
@@ -115,7 +115,7 @@ Separate paths have a unique color in the preview to easily tell apart each path
 </td>
 <td width="33.33%" style="border: 0;" valign="top">
 
-![Preview Paths node](working-with-path-and-spline-tools.resources/PreviewPaths_Node.jpg "Preview Paths node")
+![Paths preview node](working-with-path-and-spline-tools.resources/paths_preview_node.jpg "Paths preview node")
 
 </td>
 </tr>
@@ -131,7 +131,7 @@ A very useful combination for leveraging the splines toolset through paths is th
 
 <b>Mask &gt; Mask to Paths &gt; Paths to Spline</b>
 
-![Path to Spline](working-with-path-and-spline-tools.resources/Spline_PathToSpline.jpg "Path to Spline")
+![Paths to Spline](working-with-path-and-spline-tools.resources/paths_to_spline.png "Paths to Spline")
 
 ### Path format specifications
 
@@ -179,7 +179,7 @@ Therefore, it is very important to consider the order in which you append spline
 
 This has an impact on nodes that need to combine splines together, such as [Spline Bridge (List)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-list/spline-bridge-list.md), [Spline Bridge Mapper](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-mapper-gra/spline-bridge-mapper-grayscale.md) and [Spline Merge List](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-merge-list/spline-merge-list.md).
 
-![Appending splines with link creation modes](working-with-path-and-spline-tools.resources/LinkCreationMode_Splines.gif "Appending splines with link creation modes")
+![Appending splines with link creation modes](working-with-path-and-spline-tools.resources/splines_link_modes.gif "Appending splines with link creation modes")
 
 ### Spline inputs and outputs
 
@@ -206,7 +206,7 @@ This preview can be tweaked in the node parameters, using the parameters in the 
 </td>
 <td style="border: 0;" valign="top">
 
-![Preview output on spline node](working-with-path-and-spline-tools.resources/Spline_PreviewOutput.jpg "Preview output on spline node")
+![Preview output on spline node](working-with-path-and-spline-tools.resources/spline_preview_output.png "Preview output on spline node")
 
 </td>
 </tr>
