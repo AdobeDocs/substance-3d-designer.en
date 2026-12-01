@@ -152,14 +152,14 @@ Please refer to the [Projects settings](../../interface/preferences-window/proje
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![In-context editing disabled](preferences-window.resources/substance3ddesigner_incontext_no.gif "In-context editing disabled")
+![In-context editing disabled](preferences-window.resources/in-context-editing-disabled.gif "In-context editing disabled")
 
 *Open Reference*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![In-context editing enabled](preferences-window.resources/substance3ddesigner_incontext_yes.gif "In-context editing enabled")
+![In-context editing enabled](preferences-window.resources/in-context-editing-enabled.gif "In-context editing enabled")
 
 *Open Reference In Context*
 
