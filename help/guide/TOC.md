@@ -73,6 +73,7 @@ nudge: true
       + [Frame](/help/interface/the-graph-view/graph-items/frame/frame.md)
       + [Comment](/help/interface/the-graph-view/graph-items/comment/comment.md)
       + [Pin](/help/interface/the-graph-view/graph-items/navigation-pin/navigation-pin.md)
+  + {hide-from-toc} [Keyboard shortcuts](/help/interface/shortcuts/shortcuts.md)  
   + Library{#library}
     + [Library](/help/interface/the-library/the-library.md)
     + [Managing custom content and filters](/help/interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)
@@ -791,6 +792,7 @@ nudge: true
 + Release notes{#release-notes}
   + [Release notes](/help/release-notes/release-notes.md)
   + [All changes](/help/release-notes/all-changes/all-changes.md)
+  + {hide-from-toc} [Version 16.1](/help/release-notes/version-16-1/version-16-1.md)
   + [Version 16.0](/help/release-notes/version-16-0/version-16-0.md)
   + [Version 15.1](/help/release-notes/version-15-1/version-15-1.md)
   + [Version 15.0](/help/release-notes/version-15-0/version-15-0.md)
