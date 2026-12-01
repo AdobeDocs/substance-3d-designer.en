@@ -8,6 +8,29 @@ nudge: true
 # Substance 3D Designer {#using}
 
 + [User guide](/help/home/home.md)
++ {hide-from-toc} Learning & tutorials{#learning-tutorials}
+  + [Learning hub](/help/learning-tutorials/learning-hub.md)
+  + [Getting started](/help/learning-tutorials/getting-started/getting-started.md)
+  + Essentials{#essentials}
+    + Key concepts{#key-concepts}
+      + [Substance graph key concepts](/help/learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)
+    + Best practices{#best-practices}
+      + [Best practices](/help/learning-tutorials/essentials/best-practices/best-practices.md)
+      + [Filesize reduction guidelines](/help/learning-tutorials/essentials/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md)
+      + [Graph creation etiquette](/help/learning-tutorials/essentials/best-practices/graph-creation-etiquette/graph-creation-etiquette.md)
+      + [Performance optimization guidelines](/help/learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)
+    + [Glossary](/help/learning-tutorials/essentials/glossary/glossary.md)
+    + [Samples](/help/learning-tutorials/all-samples/all-samples.md)
+  + [New features](/help/release-notes/version-16-1/version-16-1.md)
+  + Workflows{#workflows}
+    + [Workflow guides](/help/learning-tutorials/workflows/workflows.md)
+    + Working with 3D scenes{#working-with-3d-scenes}
+      + [Working with 3D scenes](/help/learning-tutorials/workflows/working-with-3d-scenes/working-with-3d-scenes.md)
+      + [Overriding scene materials](/help/learning-tutorials/workflows/working-with-3d-scenes/overriding-scene-materials/overriding-scene-materials.md)
+      + [Extracting materials' values and textures](/help/learning-tutorials/workflows/working-with-3d-scenes/extracting-materials/extracting-materials.md)
+      + [Exporting scenes](/help/learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)
+    + [Working with splines](/help/learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md)
+    + [Working with SDF functions](/help/learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 + [Glossary](/help/glossary/glossary.md)
 + Getting started{#getting-started}
   + [Getting started](/help/getting-started/getting-started.md)
