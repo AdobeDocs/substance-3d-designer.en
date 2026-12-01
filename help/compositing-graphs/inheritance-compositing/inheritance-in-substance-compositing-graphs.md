@@ -16,7 +16,7 @@ user-guide-title: ""
 
 This page describes how inheritance is applied in [Substance graphs](../../compositing-graphs/substance-compositing-graphs.md) within [Substance 3D Designer](https://www.adobe.com/products/substance3d-designer.html), and the impact it has on the graph's output.
 
-![Inheritance methods](inheritance-in-substance-compositing-graphs.resources/inheritance-overview-1.png "Inheritance methods"){width="1400px"}
+![Inheritance methods](inheritance-in-substance-compositing-graphs.resources/inheritance-overview-1.png "Inheritance methods"){zoomable="yes"}
 
 ## Overview
 
@@ -28,7 +28,7 @@ All nodes in a Substance graph can *inherit* the value of some parameters from a
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Icon for 'Absolute' inheritance method](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-absolute.png "Icon for 'Absolute' inheritance method"){width="128px"}
+![Icon for 'Absolute' inheritance method](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-absolute.png "Icon for 'Absolute' inheritance method"){width="128"}
 
 <b>Absolute</b>
 
@@ -37,7 +37,7 @@ No inheritance, the value is defined *arbitrarily and locally* for the parameter
 </td>
 <td style="border: 0;" valign="top">
 
-![Icon for 'Relative to input' inheritance method](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Icon for 'Relative to input' inheritance method"){width="128px"}
+![Icon for 'Relative to input' inheritance method](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Icon for 'Relative to input' inheritance method"){width="128"}
 
 <b>Relative to input</b>
 
@@ -46,7 +46,7 @@ The value is inherited from the data connected to the *Primary input* of the nod
 </td>
 <td style="border: 0;" valign="top">
 
-![Icon for 'Relative to parent' inheritance method](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "Icon for 'Relative to parent' inheritance method"){width="128px"}
+![Icon for 'Relative to parent' inheritance method](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "Icon for 'Relative to parent' inheritance method"){width="128"}
 
 <b>Relative to parent</b>
 
@@ -56,7 +56,7 @@ The value is inherited from the *parent* of the node or graph
 </tr>
 </table>
 
-![Inheritance methods demonstration](inheritance-in-substance-compositing-graphs.resources/inheritance-overview.gif "Inheritance methods demonstration")
+![Inheritance methods demonstration](inheritance-in-substance-compositing-graphs.resources/inheritance-overview.gif "Inheritance methods demonstration"){zoomable="yes"}
 
 Inheritance methods are applied for a node’s [Base parameters](../../compositing-graphs/graph-parameters/graph-parameters.md), which is the set of common parameters all nodes have which control *fundamental aspects* of their behaviour. These parameters include:
 
@@ -136,7 +136,7 @@ When a graph has multiple inputs, each input may inherit from its discrete input
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Icon for 'Relative to input' inheritance method](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Icon for 'Relative to input' inheritance method"){width="128px"}
+![Icon for 'Relative to input' inheritance method](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-input.png "Icon for 'Relative to input' inheritance method"){width="128"}
 
 <b>Relative to input</b>
 
@@ -145,7 +145,7 @@ The input inherits from its discrete input data, regardless of the graph’s Bas
 </td>
 <td style="border: 0;" valign="top">
 
-![Icon for 'Relative to parent' inheritance method](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "Icon for 'Relative to parent' inheritance method"){width="128px"}
+![Icon for 'Relative to parent' inheritance method](inheritance-in-substance-compositing-graphs.resources/ds-inheritance-relative-to-parent.png "Icon for 'Relative to parent' inheritance method"){width="128"}
 
 <b>Relative to parent</b>
 
@@ -164,24 +164,26 @@ The input inherits from the graph, and the data it receives is adapted according
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 <table>
 <tr style="border: 0;">
-<td style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
-![Primary input color/grayscale](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-both.png){width="48px"}
-
-</td>
-<td style="border: 0;" valign="top">
-
-![Primary input color](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-color.png){width="48px"}
+![Primary input color/grayscale](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-both.png){width="64"}
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
-![Primary input grayscale](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-grayscale.png){width="48px"}
+![Primary input color](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-color.png){width="64"}
 
+</td>
+<td width="25%" style="border: 0;" valign="top">
+
+![Primary input grayscale](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input-grayscale.png){width="64"}
+
+</td>
+<td width="25%" style="border: 0;" valign="top">
 </td>
 </tr>
 </table>
@@ -189,9 +191,9 @@ The input inherits from the graph, and the data it receives is adapted according
 One of the inputs may be set as the graph’s **Primary input**, by clicking **RMB** on that [Input](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/input-color/input-color.md) node and selecting the **Set as Primary Input** option in the contextual menu.
 
 </td>
-<td style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
-![Input connector types](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input.png "Input connector types")
+![Input connector types](inheritance-in-substance-compositing-graphs.resources/inheritance-primary-input.png "Input connector types"){zoomable="yes"}
 
 </td>
 </tr>
@@ -277,6 +279,6 @@ In particular, the *Primary input* concept is easily *overlooked* and can result
 
 The [Blend](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/blend/blend.md) node is very susceptible to this, as it is used very frequently. Its <b>Background</b> input is its Primary input.
 
-![Output size inheritance](inheritance-in-substance-compositing-graphs.resources/inheritance-blend.png "Output size inheritance"){width="512px"}
+![Output size inheritance](inheritance-in-substance-compositing-graphs.resources/inheritance-blend.png "Output size inheritance"){width="512px" zoomable="yes"}
 
 You need to pay attention to the order in which you blend the two inputs: the input which resolution and precision you wish to retain down the graph should be connected to the Background input, if the blending mode you need makes it possible. If not, then you may need to tweak the Blend node’s Base parameters and their inheritance method to compensate.
