@@ -174,14 +174,14 @@ If you have any question that is not answered in this manual, feel free to ask o
 </td>
 <td width="50%" style="border: 0;" valign="top">
 
-[![Our community](home.resources/home-our-community-card.png)](../our-community/our-community.md)
+![Our community](home.resources/home-our-community-card.png)
 
 * [Forum](https://community.adobe.com/substance-3d-designer-47)
 * [Discord](https://discord.com/invite/adobe-substance-3d-179919948569640960)
 * [Reddit](https://www.reddit.com/r/Substance3D/)
 * [YouTube](https://www.youtube.com/substance3d)
 * [Instagram](https://www.instagram.com/substance3dart)
-* [X](https://x.com/Substance3D?lang=en)
+* [X.com](https://x.com/Substance3D?lang=en)
 * [Behance](https://www.behance.net/galleries/substance-3d-designer)
 
 </td>
