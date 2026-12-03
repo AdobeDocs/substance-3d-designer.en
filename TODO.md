@@ -47,6 +47,7 @@
   * [ ] Once this is done, remove the [old gif](help/interface/the-graph-view/graph-items/navigation-pin/navigation-pin.resources/graph-pin_jumping.gif) from the Pin page.
 * [ ] Update the [3d-scene-resource.md ](help\resources\3d-scene-resource\3d-scene-resource.md) page (old gifs, scenes called meshes, obsolete info on the UDIM state of the scene)
 * [ ] Update the [working-with-sdf-functions.md](help\learning-tutorials\workflows\working-with-sdf-functions.md) page at the 'The 'P' input' section, where the GIF has changed and the description needs to be updated accordingly
+8 [ ] In the node reference pages, refresh panel visuals (not nodes), they are not mechanically obsolete but look very outdated (especially Gradient and Levels for example)
 
 ### Fixes
 
