@@ -12,6 +12,7 @@ nudge: true
   + [Learning hub](/help/learning-tutorials/learning-hub.md)
   + [Getting started](/help/learning-tutorials/getting-started/getting-started.md)
   + Essentials{#essentials}
+    + [Essentials](/help/learning-tutorials/essentials/essentials.md)
     + Key concepts{#key-concepts}
       + [Substance graph key concepts](/help/learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)
     + Best practices{#best-practices}
@@ -21,7 +22,6 @@ nudge: true
       + [Performance optimization guidelines](/help/learning-tutorials/essentials/best-practices/performance-optimization/performance-optimization-guidelines.md)
     + [Glossary](/help/learning-tutorials/essentials/glossary/glossary.md)
     + [Samples](/help/learning-tutorials/all-samples/all-samples.md)
-  + [New features](/help/release-notes/version-16-1/version-16-1.md)
   + Workflows{#workflows}
     + [Workflow guides](/help/learning-tutorials/workflows/workflows.md)
     + Working with 3D scenes{#working-with-3d-scenes}
@@ -769,6 +769,7 @@ nudge: true
 + Release notes{#release-notes}
   + [Release notes](/help/release-notes/release-notes.md)
   + [All changes](/help/release-notes/all-changes/all-changes.md)
+  + [Version 16.1](/help/release-notes/version-16-1/version-16-1.md)
   + [Version 16.0](/help/release-notes/version-16-0/version-16-0.md)
   + [Version 15.1](/help/release-notes/version-15-1/version-15-1.md)
   + [Version 15.0](/help/release-notes/version-15-0/version-15-0.md)

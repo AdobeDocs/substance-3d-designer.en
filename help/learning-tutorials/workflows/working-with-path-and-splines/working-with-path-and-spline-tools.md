@@ -29,7 +29,7 @@ Each can build closed or open shapes.
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### Node output
 
@@ -38,7 +38,7 @@ The nodes output images that carry <b>encoded data</b> representing paths and sp
 For instance, the image on the right represents the image output by a [Paths Polygon](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md) node.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Paths Polygon output](working-with-path-and-spline-tools.resources/PathsPolygon_Data.jpg "Paths Polygon output")
 
@@ -52,7 +52,7 @@ As you work with paths and splines, you can preview these objects mapped in an i
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### 2D View interaction
 
@@ -61,7 +61,7 @@ A significant number of nodes in the toolset offer the ability to perform edits 
 For instance, spline generation nodes such as [Spline (Cubic)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-cubic/spline-cubic.md) or [Spline (Poly Quadratic)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-poly-quadratic/spline-poly-quadratic.md) let you move the control points of the splines. For paths, [Quad Transform on Path](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md) has similar controls when selected.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Spline Cubic in 2D View](working-with-path-and-spline-tools.resources/SplineCubic-Demo.gif "Spline Cubic in 2D View")
 
@@ -80,7 +80,7 @@ Path and spline tools require intensive computations, so much so that you should
 
 You should notice a significant performance improvement when changing any of these two settings to the recommended state.
 
-![Path tools in Library](working-with-path-and-spline-tools.resources/PathsTools.jpg "Path tools in Library")
+![Path tools in Library](working-with-path-and-spline-tools.resources/PathsTools.jpg "Path tools in Library"){align="center" width="80%" zoomable="yes"}
 
 ## Path tools
 
@@ -91,7 +91,7 @@ The [Paths Polygon](../../../compositing-graphs/nodes-reference-for-com/node-lib
 Alternatively, paths can be extracted from a grayscale image using the [Mask to Paths](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md) node.  
 This is currently the only way of producing complex shapes, and it lets you leverage the entire library of [Substance graph nodes](../../../compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md) to produce the shapes that will eventually be converted into paths.
 
-![Paths generation nodes](working-with-path-and-spline-tools.resources/paths_generation.png "Paths generation nodes"){width="600px"}
+![Paths generation nodes](working-with-path-and-spline-tools.resources/paths_generation.png "Paths generation nodes"){align="center" width="80%" zoomable="yes"}
 
 ### Editing paths
 
@@ -103,7 +103,7 @@ More complex processing can be done on each point of a path with the help of the
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ### Paths preview node
 
@@ -113,9 +113,9 @@ This node does not have outputs. Double-click LMB on the node to display the pre
 Separate paths have a unique color in the preview to easily tell apart each path.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
-![Paths preview node](working-with-path-and-spline-tools.resources/paths_preview_node.jpg "Paths preview node")
+![Paths preview node](working-with-path-and-spline-tools.resources/paths_preview_node.png "Paths preview node")
 
 </td>
 </tr>
@@ -131,7 +131,7 @@ A very useful combination for leveraging the splines toolset through paths is th
 
 <b>Mask &gt; Mask to Paths &gt; Paths to Spline</b>
 
-![Paths to Spline](working-with-path-and-spline-tools.resources/paths_to_spline.png "Paths to Spline")
+![Paths to Spline](working-with-path-and-spline-tools.resources/paths_to_spline.png "Paths to Spline"){align="center" width="80%" zoomable="yes"}
 
 ### Path format specifications
 
@@ -140,7 +140,7 @@ This encoding follows a specification described in the [Paths Format Specificati
 
 You can use this specification to produce your own nodes using this format, and make the most of the [Paths Vertex Processor](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-vertex-processor/paths-vertex-processor.md) nodes.
 
-![Spline tools in Library](working-with-path-and-spline-tools.resources/SplineTools.jpg "Spline tools in Library")
+![Spline tools in Library](working-with-path-and-spline-tools.resources/SplineTools.jpg "Spline tools in Library"){align="center" width="80%" zoomable="yes"}
 
 ## Spline tools
 
@@ -179,7 +179,7 @@ Therefore, it is very important to consider the order in which you append spline
 
 This has an impact on nodes that need to combine splines together, such as [Spline Bridge (List)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-list/spline-bridge-list.md), [Spline Bridge Mapper](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-bridge-mapper-gra/spline-bridge-mapper-grayscale.md) and [Spline Merge List](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-merge-list/spline-merge-list.md).
 
-![Appending splines with link creation modes](working-with-path-and-spline-tools.resources/splines_link_modes.gif "Appending splines with link creation modes")
+![Appending splines with link creation modes](working-with-path-and-spline-tools.resources/splines_link_modes.gif "Appending splines with link creation modes"){align="center" width="80%" zoomable="yes"}
 
 ### Spline inputs and outputs
 
@@ -206,7 +206,7 @@ This preview can be tweaked in the node parameters, using the parameters in the 
 </td>
 <td style="border: 0;" valign="top">
 
-![Preview output on spline node](working-with-path-and-spline-tools.resources/spline_preview_output.png "Preview output on spline node")
+![Preview output on spline node](working-with-path-and-spline-tools.resources/spline_preview_output.png "Preview output on spline node"){zoomable="yes"}
 
 </td>
 </tr>
@@ -214,7 +214,7 @@ This preview can be tweaked in the node parameters, using the parameters in the 
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75%" style="border: 0;" valign="top">
 
 ### Render as segments
 
@@ -223,7 +223,7 @@ Splines are curves with no inherent resolution, which means they can be scaled u
 To draw spline as pixels, the toolset simplifies them into lines or segments drawn along the trajectory of the splines.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
 ![Spline rendered as segments](working-with-path-and-spline-tools.resources/Spline_Segments.jpg "Spline rendered as segments")
 

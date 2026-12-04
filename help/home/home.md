@@ -14,16 +14,16 @@ user-guide-title: ""
 
 # Substance 3D Designer user guide
 
-![Substance 3D Designer main window](home.resources/ds-main-window.png "Substance 3D Designer main window")
+![Substance 3D Designer main window](home.resources/ds-main-window.png "Substance 3D Designer main window"){zoomable="yes"}
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="15%" style="border: 0;" valign="top">
+<td width="10%" style="border: 0;" valign="top">
 
 ![Substance 3D Designer icon](../assets/icons/ds-icon.png)
 
 </td>
-<td width="85%" style="border: 0;" valign="top">
+<td width="90%" style="border: 0;" valign="top">
 
 [Substance 3D Designer](https://www.adobe.com/products/substance3d-designer.html) is a material authoring software which lets you **generate textures** from procedural patterns and noises using a **node graph**. It also included powerful solutions for visualizing 3D scenes and **baking textures**.
 
@@ -31,13 +31,9 @@ user-guide-title: ""
 </tr>
 </table>
 
-A word or concept used in Designer is unfamiliar to you? Go to our [glossary](../learning-tutorials/essentials/glossary/glossary.md) to learn about it.
-
-If you have any question that is not answered in this manual, feel free to ask on our [Community Support forum](https://community.adobe.com/t5/substance-3d-designer/ct-p/ct-substance-3d-designer). You can also download our [Physically Based Rendering guide](https://substance3d.adobe.com/tutorials/courses/the-pbr-guide-part-1) if you wish to learn more about PBR.
-
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![home-before-you-start-card.png](home.resources/home-before-you-start-card.png)](../before-you-start/before-you-start.md)
 
@@ -47,7 +43,7 @@ If you have any question that is not answered in this manual, feel free to ask o
 * [Workflow overview](../before-you-start/workflow-overview/workflow-overview.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![Learning hub](home.resources/home-learning-hub-card.png)](../learning-tutorials/learning-hub.md)
 
@@ -64,13 +60,13 @@ If you have any question that is not answered in this manual, feel free to ask o
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![Interface](home.resources/home-interface-card.png)](../interface/interface.md)
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 * [Home screen](../interface/home-screen/home-screen.md)
 * [Arranging the workspace](../interface/customizing-your-wor/customizing-your-workspace.md)
@@ -80,7 +76,7 @@ If you have any question that is not answered in this manual, feel free to ask o
 * [Graph view](../interface/the-graph-view/the-graph-view.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 * [Library](../interface/the-library/the-library.md)
 * [Properties](../interface/properties/properties.md)
@@ -94,13 +90,13 @@ If you have any question that is not answered in this manual, feel free to ask o
 </table>
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![Substance graphs](home.resources/home-substance-graphs-card.png)](../compositing-graphs/substance-compositing-graphs.md)
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 * [Key concepts](../learning-tutorials/essentials/key-concepts/substance-graph-key-concepts.md)
 * [Creating a graph](../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md)
@@ -110,7 +106,7 @@ If you have any question that is not answered in this manual, feel free to ask o
 * [Output size](../compositing-graphs/output-size/output-size.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 * [Values](../compositing-graphs/values-compositing-graphs/values-in-substance-compositing-graphs.md)
 * [Publishing to SBSAR](../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)
@@ -129,7 +125,7 @@ If you have any question that is not answered in this manual, feel free to ask o
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![Resources](home.resources/home-resources-card.png)](../resources/resources.md)
 
@@ -142,7 +138,7 @@ If you have any question that is not answered in this manual, feel free to ask o
 * [Warnings from dependencies](../resources/warnings-from-dep/warnings-from-dependencies.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![Pipeline and project configuration](home.resources/home-pipeline-project-config-card.png)](../pipeline-and-project-con/pipeline-and-project-configuration.md)
 
@@ -158,7 +154,7 @@ If you have any question that is not answered in this manual, feel free to ask o
 
 <table style="border: 0; table-layout: fixed;">
 <tr style="border: 0;">
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 [![Technical issues](home.resources/home-technical-issues-card.png)](../technical-issues/technical-issues.md)
 
@@ -172,7 +168,7 @@ If you have any question that is not answered in this manual, feel free to ask o
 * [User interface issues](../technical-issues/user-interface-issues/user-interface-issues.md)
 
 </td>
-<td width="50%" style="border: 0;" valign="top">
+<td style="border: 0;" valign="top">
 
 ![Our community](home.resources/home-our-community-card.png)
 
