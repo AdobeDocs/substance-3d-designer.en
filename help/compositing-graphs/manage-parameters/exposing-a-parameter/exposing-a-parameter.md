@@ -16,7 +16,7 @@ user-guide-title: ""
 
 Exposing parameters is one of the most powerful tools and is key to opening up your graphs to other applications such as Substance 3D Painter, Substance 3D Sampler and Substance Integrations for Maya and 3DS Max.
 
-This page explains all required concepts to get started exposing. It's recommended [that you first learn what a Graph Instance is ](../../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)before continuing on this page. It's also good to have a grasp on[ the difference between Publish and Exporting, as well as the filetypes involved.](../../../getting-started/overview/overview.md)
+This page explains all required concepts to get started exposing. It's recommended [that you first learn what a Graph Instance is ](../../../compositing-graphs/creating-compositing-gra/graph-instances-sub-gra/graph-instances-sub-graphs.md)before continuing on this page. It's also good to have a grasp on[ the difference between Publish and Exporting, as well as the filetypes involved.](../../../before-you-start/overview/overview.md)
 
 ![Exposing parameters simplified](exposing-a-parameter.resources/parameters-5.png "Exposing parameters simplified")
 
@@ -98,7 +98,7 @@ There are some limitations tied to exposing parameters, as listed in the table b
 | --- | --- |
 | [Gradient Ramp](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/gradient-map/gradient-map.md), [Curve Editor](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/curve/curve.md), [Font](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/text/text.md), [Levels Histogram](../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/levels/levels.md) | Require widgets which are not available for user-created parameters. |
 
-Another significant limitation is related to [static parameters](../../../glossary/glossary.md). These cannot be changed in a [published Substance 3D asset (SBSAR)](../../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md).
+Another significant limitation is related to [static parameters](../../../learning-tutorials/essentials/glossary/glossary.md#s). These cannot be changed in a [published Substance 3D asset (SBSAR)](../../publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md).
 
 Static parameters – as opposed to dynamic parameters – *cannot be edited on-the-fly* after the graph has been *cooked* – i.e., processed in order to run its algorithm quickly and efficiently. Cooking occurs in Designer every time the graph is *edited* or *published*.
 

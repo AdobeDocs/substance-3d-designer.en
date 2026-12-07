@@ -7,14 +7,14 @@ description: "Designer > Substance compositing graphs > Nodes reference for Subs
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Intersection icon](./3d-sdf-op-intersection.png "Intersection")
 
-<b>In:</b> SDF function &gt; Operator
+**In:** SDF function > Operator
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Description
 
@@ -24,15 +24,13 @@ Returns the volume common to two SDF shapes, effectively the volume created wher
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> To learn more about concepts and workflows involving SDF functions, go to the dedicated page: [Working with SDF functions](../../working-with-sdf-functions.md)
+> To learn more about concepts and workflows involving SDF functions, go to the dedicated page: [Working with SDF functions](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Inputs
 
-|  |  |
+| Name | Description |
 | :--- | :--- |
-| <b>SDF 1</b> *Float* | The first SDF shape. |
-| <b>SDF 2</b> *Float* | The second SDF shape. |
+| **SDF 1** *Float* | The first SDF shape. |
+| **SDF 2** *Float* | The second SDF shape. |

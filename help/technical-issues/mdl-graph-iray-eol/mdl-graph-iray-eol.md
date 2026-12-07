@@ -18,7 +18,7 @@ user-guide-title: ""
 
 MDL graphs and the Iray renderer were both <b>removed</b> in version <b>16.0.0</b> of Substance 3D Designer.
 
-For photorealistic 3D renders, you may use our GPU Pathtracer renderer. This renderer is developed in-house and will be progressively rolled across Substance 3D applications. 
+For photorealistic 3D renders, you may use our GPU path tracer renderer. This renderer is developed in-house and will be progressively rolled across Substance 3D applications. 
 
 Regarding MDL support, it is being removed a part of Substance 3D moving forward with [MaterialX](https://materialx.org/) as its shading language of choice for interchangeable, widely-supported material definitions.
 

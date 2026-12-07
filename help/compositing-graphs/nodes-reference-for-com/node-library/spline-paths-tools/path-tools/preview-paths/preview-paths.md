@@ -1,18 +1,18 @@
 ---
 helpx_url: "https://helpx.adobe.com/substance-3d-designer/substance-compositing-graphs/nodes-reference-for-substance-compositing-graphs/node-library/spline-paths-tools/path-tools/preview-paths.html"
 breadcrumb-title: ""
-description: Use the Preview Paths node to visualize path data in the 2D view for debugging and verification.
+description: Use the Paths preview node to visualize path data in the 2D view for debugging and verification.
 helpx_creative_field: ""
-helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Preview Paths
+helpx_description: Designer > Substance compositing graphs > Nodes reference for Substance compositing graphs > Node library > Spline  Path Tools > Path Tools > Paths preview
 helpx_experience_level: ""
 helpx_learn_topic: ""
 helpx_tags: ""
-title: Preview Paths
+title: Paths preview
 user-guide-description: ""
 user-guide-title: ""
 ---
 
-# Preview Paths
+# Paths preview
 
 <table>
 <tr style="border: 0;">

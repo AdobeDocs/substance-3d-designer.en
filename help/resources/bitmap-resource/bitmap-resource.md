@@ -14,55 +14,82 @@ user-guide-title: ""
 
 # Bitmap resource
 
-A bitmap resource is a resource in a Substance Package. It is different from the [atomic bitmap node. The atomic Bitmap node](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md) is a specific representation of that bitmap inside[ a Substance graph](../../compositing-graphs/substance-compositing-graphs.md).
+A bitmap resource is a resource in a [package](../../learning-tutorials/essentials/glossary/glossary.md#p).
 
-Bitmaps are some of the most common non-Graph resources in Substance 3D Designer, usually their usage falls in one of the following categories:
+It can used in Substance graphs through the [Bitmap node](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md), fed as an input in the [bakers](../../bakers/bakers.md), directly applied as a texture in the [3D View](../../interface/3d-view/3d-view.md), ...
 
-* A baked map, either [baked internally by Designer](../../bakers/bakers.md), or externally by another application.
-* A helper texture, like a pattern, grunge map or decal.
-* A simple grayscale mask for blending, either created internally using [the bitmap node](../../compositing-graphs/nodes-reference-for-com/atomic-nodes/bitmap/bitmap.md), or with an external app.
 
-## Bitmap storage
+## Storage
 
 Bitmaps are usually the largest resource that Designer deals with. That's why it's good you understand how Designer handles these files with its two main filetypes.
 
 ### In Substance 3D files (SBS)
 
-How bitmaps are stored in SBS depends on if you [Link or Import them, make sure you are familiar with the concept first.](../../resources/importing-linking-and-new/importing-linking-and-new-resources.md) Imported bitmaps can be edited using the [Bitmap painting tools](../../resources/bitmap-resource/bitmap-painting-tools/bitmap-painting-tools.md).
+How bitmaps are stored in SBS depends on if you [link or import them](../../resources/importing-linking-and-new/importing-linking-and-new-resources.md), make sure you are familiar with the concept first.  
+Created or Imported bitmaps can be edited using the [Bitmap painting tools](../../resources/bitmap-resource/bitmap-painting-tools/bitmap-painting-tools.md).
 
-Unlike SVG (Vector Graphics) Resources, Bitmaps are always stored externally, even when created as a new resource, or imported. For new Substance Packages, they are kept in memory, until the .SBS file is saved to disk. Once saved to disk, bitmaps are stored in a */resources* folder next to the SBS file.
+Unlike SVG (Vector graphics) resources, bitmaps are always stored externally:
+* **Linked** bitmaps are referenced in-place at their current location on disk, and Designer keeps a reference to that location in the package data.
+* **Created or imported** bitmaps in new packages are kept in a temporary location until the package file is saved to disk. Once saved to disk, bitmaps are stored in a `<package_name>.resources` folder next to the package.
 
 ### In Substance 3D assets (SBSAR)
 
-In [SBSAR files](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md), Bitmaps are embedded, meaning they have a large impact on the final SBSAR filesize. You can read more about the impact on filesize further on this page. When SBSAR files are published, only bitmaps that are used to compute an output of a graph are embedded. Any unused bitmaps are optimized and excluded from the final SBSAR package, with no effect on the filesize.
+In [SBSAR files](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md), bitmaps actively involved in the result of graphs are *embedded* in the file. This means they have a large impact on the final SBSAR filesize.
+
+>[!TIP]
+>
+> You can read more about this impact in the [Filesize reduction guidelines](../../learning-tutorials/essentials/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md) page in the [Best practices](../../learning-tutorials/essentials/best-practices/best-practices.md) section.  
+> The page offers recommendations for minimizing the filesize of bitmaps embedded into SBSAR files.
+
 
 ## File type, color mode and resolution
 
-Substance 3D Designer can easily edit and re-arrange data from bitmaps, but it is best to keep the following in mind:
+While many image file types are supported, choose one that is best for your use case.  
+Relevant criteria include:
+* **Compression:** Lossless vs lossy, and the effect on filesize.
+* **Bit depth:** Support for smooth gradients, floating point precision and HDR images.
+* **Color mode:** RGB, RGBA, grayscale.
 
-* Set your resolutions to be power of 2 compliant, that means follow standard realtime texture size like <b>256, 512, 1024 ,2048,</b> etc. Designer will rescale textures outside of this range to the closest matching resolution. Note that they don't have to be in square proportions.
-* Many filetypes are supported, but choose one that is best for your usecase. <b>Lossless compression or even uncompressed</b> filetypes like PNG or TGA give better quality than JPG or DDS.
-* Make sure to <b>set up your color mode correctly</b>, depending on whether you need color, grayscale or an alpha channel.
 
-## Bitmap attributes
+## Attributes
 
-Bitmap Resources in a package have a number of attributes that you can customize. Most attributes don't have a major purpose and are for library filters, though a minority affects filesize..
+Bitmap resources in a package have a number of attributes that you can customize.  
+Most attributes don't have a major purpose and are for library filters, though a minority affects filesize.
 
-| Attribute name | Purpose |
-| --- | --- |
-| Identifier | Used for referencing the bitmap resource in a package, must be unique. |
-| File path | The path on disk of the bitmap referenced by the resource. |
-| Description | The description displayed in the [Explorer](../../interface/the-explorer-window/the-explorer-window.md) and [Library](../../interface/the-library/the-library.md) tooltips for this resource. |
-| Category | Used for [sorting and curating the resource](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md) in the [Library](../../interface/the-library/the-library.md). |
-| Label | Used for [sorting and curating the resource](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md) in the [Library](../../interface/the-library/the-library.md). |
-| Author | Used for [sorting and curating the resource](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md) in the [Library](../../interface/the-library/the-library.md). |
-| Author URL | Used for [sorting and curating the resource](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md) in the [Library](../../interface/the-library/the-library.md). |
-| Tags | Used for [sorting and curating the resource](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md) in the [Library](../../interface/the-library/the-library.md). |
-| User data | Optional extra data, not used on bitmaps. |
-| Show in Library | Determines if bitmap should be hidden in [the Library view.](../../interface/the-library/the-library.md) |
-| Bitmap format | Either Raw or Jpeg, has great effect on SBSAR filesize. See our [filesize reduction guidelines](../../best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md) to learn more. |
-| Bitmap compression quality | Only has an affect with Jpeg compression, determines quality/filesize balance. |
+| Name | Description |
+| :-- | :-- |
+| **Identifier** | Used for referencing the bitmap resource in a package, must be unique. |
+| **File path** | The path on disk of the bitmap referenced by the resource. |
+| **Description** | The description displayed in the [Explorer](../../interface/the-explorer-window/the-explorer-window.md) and [Library](../../interface/the-library/the-library.md) tooltips for this resource. |
+| **Category** | Used for [sorting and curating the resource](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md) in the [Library](../../interface/the-library/the-library.md). |
+| **Label** | Used for [sorting and curating the resource](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md) in the [Library](../../interface/the-library/the-library.md). |
+| **Author** | Used for [sorting and curating the resource](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md) in the [Library](../../interface/the-library/the-library.md). |
+| **Author URL** | Used for [sorting and curating the resource](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md) in the [Library](../../interface/the-library/the-library.md). |
+| **Tags** | Used for [sorting and curating the resource](../../interface/the-library/managing-custom-content/managing-custom-content-and-filters.md) in the [Library](../../interface/the-library/the-library.md). |
+| **User data** | Optional extra data, not used on bitmaps. |
+| **Show in Library** | Determines if bitmap should be hidden in [the Library view.](../../interface/the-library/the-library.md) |
+| **Bitmap format** | Either Raw or Jpeg, has great effect on SBSAR filesize. See our [filesize reduction guidelines](../../learning-tutorials/essentials/best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md) to learn more. |
+| **Bitmap compression quality** | Only has an affect with Jpeg compression, determines quality/filesize balance. |
 
-## Filesize reduction
 
-See the [Filesize reduction guidelines](../../best-practices/filesize-reduction-gui/filesize-reduction-guidelines.md) page in the [Best practices](../../best-practices/best-practices.md) section for our recommendations regarding minizing the filesize of bitmaps embedded into [published Substance 3D assets (SBSAR)](../../compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md).
+## Bitmap resources from Photoshop and Illustrator files
+
+<table style="border: 0;">
+<tr style="border: 0;">
+<td width="30%" style="border: 0;" valign="top">
+
+![psd-filetype-icon.png](bitmap-resource.resources/psd-filetype-icon.png){width="64"}
+![ai-filetype-icon.png](bitmap-resource.resources/ai-filetype-icon.png){width="64"}
+
+</td>
+<td width="70%" style="border: 0;" valign="top">
+
+Adobe Photoshop (`.psd`) and Adobe Illustrator (`.ai`) files can be imported into Designer. The layers and artboards included in these files are extracted and converted into bitmap resources.
+
+Learn more in the dedicated pages:
+* [Importing Photoshop files](../psd-resource/psd-resource.md)
+* [Importing Illustrator files](../ai-artboard-resource/ai-artboard-resource.md)
+
+</td>
+</tr>
+</table>

@@ -21,7 +21,7 @@ user-guide-title: ""
 [![AxF file icon](axf-appearance-exchange-format.resources/axf-file-icon.png)](https://www.xrite.com/axf)
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75.00%" style="border: 0;" valign="top">
 
 Substance 3D Designer supports [X-Rite's Appearance eXchange Format.](https://www.xrite.com/axf) The creators of the format describe it as follows:
 
@@ -207,7 +207,7 @@ The graph's <b>Physical Size</b> property is used to set the <b>Physical Size</b
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="40.00%" style="border: 0;" valign="top">
 
 ### Export dialog
 
@@ -216,9 +216,9 @@ The <b>AxF</b> export dialog is available in the <b>Export outputs</b> dialog as
 In the [Graph View](../../interface/the-graph-view/the-graph-view.md) toolbar, open the ![](axf-appearance-exchange-format.resources/tools.jpg) <b>Tools</b> menu and select the <b>Export outputs...</b> option to display the dialog, then select the <b>AxF</b> tab.
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="60.00%" style="border: 0;" valign="top">
 
-![AxF: Export option in Graph View toolbar](axf-appearance-exchange-format.resources/axf_graph-export.png "AxF: Export option in Graph View toolbar")
+![AxF: Export option in Graph View toolbar](axf-appearance-exchange-format.resources/axf_graph-export.png "AxF: Export option in Graph View toolbar"){zoomable="yes"}
 
 </td>
 </tr>

@@ -20,63 +20,38 @@ Graph items are special objects that help you organize your graphs, improve thei
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-[![Dot node icon](graph-items.resources/graphatomic-dot.png){width="128px"}](../../../interface/the-graph-view/graph-items/dot-node/dot-node.md)
+[![Graph item: Dot node (also Portal)](graph-items.resources/graphatomic_dot.png)](dot-node/dot-node.md "Graph item: Dot node (also Portal)"){width="200"}
 
-## Dot node (also Portal)
-
-</td>
-<td style="border: 0;" valign="top">
-
-[![Frame icon](graph-items.resources/graphatomic-frame.png){width="128px"}](../../../interface/the-graph-view/graph-items/frame/frame.md)
-
-## Frame
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
+**Dot node (also Portal)**
 
 Reroute and merge connections, or transmit them to another receiver Dot node.
 
 </td>
 <td style="border: 0;" valign="top">
 
+[![Graph item: Frame](graph-items.resources/graphatomic_frame.png)](frame/frame.md "Graph item: Frame"){width="200"}
+
+**Frame**
+
 Group nodes with label and color-coding, then move them easily.
 
 </td>
 </tr>
-</table>
-
-<table>
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-[![Comment icon](graph-items.resources/graphatomic-comment.png){width="128px"}](../../../interface/the-graph-view/graph-items/comment/comment.md)
+[![Graph item: Comment](graph-items.resources/graphatomic_comment.png)](comment/comment.md "Graph item: Comment"){width="200"}
 
-## Comment
-
-</td>
-<td style="border: 0;" valign="top">
-
-[![Navigation pin icon](graph-items.resources/graphatomic-pin.png){width="128px"}](../../../interface/the-graph-view/graph-items/navigation-pin/navigation-pin.md)
-
-## Pin
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr style="border: 0;">
-<td style="border: 0;" valign="top">
+**Comment**
 
 Annotate your graph.
 
 </td>
 <td style="border: 0;" valign="top">
+
+[![Graph item: Pin](graph-items.resources/graphatomic_pin.png)](navigation-pin/navigation-pin.md "Graph item: Pin"){width="200"}
+
+**Pin**
 
 Mark points of interest in your graph, then quickly jump to them.
 

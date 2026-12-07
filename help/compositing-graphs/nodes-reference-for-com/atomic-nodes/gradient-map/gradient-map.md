@@ -58,10 +58,10 @@ This window offers controls to edit the reference gradient used by the Gradient 
 
 It can be opened from the Gradient Map node's <b>Properties</b> in the following ways:
 
-* Click LMB on the <b>Gradient Editor</b> button;
-* Double-click LMB on a pin in the gradient bar. The clicked pin will then be automatically selected in the Gradient Editor so you can directly edit its values.
+* Click LMB on the <b>Gradient editor</b> button;
+* Double-click LMB on a pin in the gradient bar. The clicked pin will then be automatically selected in the Gradient editor so you can directly edit its values.
 
-![Gradient Editor](gradient-map.resources/image2017-2-17-16-13-5.png "Gradient Editor")
+![Gradient editor](gradient-map.resources/gradient_editor.png "Gradient editor")
 
 ### Editing the gradient pins
 
@@ -71,7 +71,7 @@ Each pin sets a color at its position along the gradient.
 
 The portions of the gradient before and after the first and last pins are set to those pin's colors respectively.
 
-![Gradient Editor - Gradient view](gradient-map.resources/image2017-2-17-17-27-46.png "Gradient Editor - Gradient view")
+![Gradient editor - Gradient view](gradient-map.resources/image2017-2-17-17-27-46.png "Gradient editor - Gradient view")
 
 The following controls are available to edit pins:
 
@@ -88,7 +88,7 @@ The new pin will be set to the gradient's color at that position.
 </td>
 <td style="border: 0;" valign="top">
 
-![Gradient Editor - Add pin](gradient-map.resources/move-pin.gif "Gradient Editor - Add pin")
+![Gradient editor - Add pin](gradient-map.resources/insertpin.gif "Gradient editor - Add pin")
 
 </td>
 </tr>
@@ -104,12 +104,12 @@ Hold LMB and drag the selected pins along the gradient bar to move them.
 
 You can also set the position of a pin with a numerical value by selecting it and using the <b>Position</b> parameter. The position is a value in the &#91;0;1&#93; range where 0 is the start of the gradient and 1 is its end.
 
-![Gradient Editor - Pin position parameter](gradient-map.resources/image2015-8-27-13-56-2.png "Gradient Editor - Pin position parameter")
+![Gradient editor - Pin position parameter](gradient-map.resources/pinposition.png "Gradient editor - Pin position parameter")
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Gradient Editor - Move pin](gradient-map.resources/movepin2.gif "Gradient Editor - Move pin")
+![Gradient editor - Move pin](gradient-map.resources/movepin.gif "Gradient editor - Move pin")
 
 </td>
 </tr>
@@ -131,7 +131,7 @@ Select the pins and press Delete, or drag the pins off the gradient bar to delet
 </td>
 <td style="border: 0;" valign="top">
 
-![Gradient Editor - Delete pin](gradient-map.resources/removepin.gif "Gradient Editor - Delete pin")
+![Gradient editor - Delete pin](gradient-map.resources/removepin.gif "Gradient editor - Delete pin")
 
 </td>
 </tr>
@@ -148,7 +148,7 @@ Mirrors the positions of the selected pins on the gradient.
 </td>
 <td style="border: 0;" valign="top">
 
-![Gradient editor: Invert positions](gradient-map.resources/invert.gif "Gradient editor: Invert positions")
+![Gradient editor - Invert positions](gradient-map.resources/invert.gif "Gradient editor - Invert positions")
 
 </td>
 </tr>
@@ -165,7 +165,7 @@ Removes all the pins from the gradient bar.
 </td>
 <td style="border: 0;" valign="top">
 
-![Gradient Editor - Clear all](gradient-map.resources/remove.gif "Gradient Editor - Clear all")
+![Gradient editor - Clear all](gradient-map.resources/clearall.gif "Gradient editor - Clear all")
 
 </td>
 </tr>
@@ -182,6 +182,8 @@ This button desaturates the colors set on the selected pins.
 ### Interpolation modes
 
 Once pins are set up, you can control how colors transition from one pin to the next using the available interpolation modes:
+
+![Gradient editor - Interpolation modes](gradient-map.resources/interpolationmodes.gif "Gradient editor - Interpolation modes")
 
 +++Linear
 The default interpolation mode: applies a simple linear interpolation between each pin, so the gradient progresses uniformly.
@@ -211,11 +213,11 @@ This results in hard steps between colors, and only the colors set by the pins a
 
 +++
 
-### color picker
+### Color picker
 
-![Gradient Editor - Color picker](gradient-map.resources/image2017-2-17-18-21-29.png "Gradient Editor - Color picker")
+![Gradient editor - Color picker](gradient-map.resources/colorpicker.png "Gradient editor - Color picker")
 
-The Color Picker lets you set a color in several ways:
+The Color picker lets you set a color in several ways:
 
 * <b>Gradient and hue bar</b>
 
@@ -228,7 +230,7 @@ The Color Picker lets you set a color in several ways:
   </td>
   <td style="border: 0;" valign="top">
 
-  ![Color Picker - Gradient area and hue bar](gradient-map.resources/colorpalette.gif "Color Picker - Gradient area and hue bar")
+  ![Color picker - Gradient area and hue bar](gradient-map.resources/colorpalette.gif "Color picker - Gradient area and hue bar")
 
   </td>
   </tr>
@@ -247,7 +249,7 @@ The Color Picker lets you set a color in several ways:
   </td>
   <td style="border: 0;" valign="top">
 
-  ![Color Picker - RGB, HSV and Alpha sliders](gradient-map.resources/image2017-2-17-18-31-41.png "Color Picker - RGB, HSV and Alpha sliders")
+  ![Color picker - RGB, HSV and Alpha sliders](gradient-map.resources/sliders.png "Color picker - RGB, HSV and Alpha sliders")
 
   </td>
   </tr>
@@ -264,7 +266,7 @@ The Color Picker lets you set a color in several ways:
   </td>
   <td style="border: 0;" valign="top">
 
-  ![Color Picker - Pick on screen](gradient-map.resources/pick.gif "Color Picker - Pick on screen")
+  ![Color picker - Pick on screen](gradient-map.resources/pick.gif "Color picker - Pick on screen")
 
   </td>
   </tr>
@@ -280,7 +282,7 @@ The lower half displays the previously used color. Double-click LMB on it to rev
 </td>
 <td width="16.67%" style="border: 0;" valign="top">
 
-![Color Picker - Revert color](gradient-map.resources/image2015-8-27-14-40-39.png "Color Picker - Revert color")
+![Color picker - Revert color](gradient-map.resources/revertcolor.png "Color picker - Revert color")
 
 </td>
 </tr>
@@ -309,7 +311,7 @@ Additionally, the following capabilities are available below the color thumbnail
 </td>
 <td width="25.00%" style="border: 0;" valign="top">
 
-![Color Picker - Buttons](gradient-map.resources/invert2.gif "Color Picker - Buttons")
+![Color picker - Buttons](gradient-map.resources/colorthumb_buttons.gif "Color picker - Buttons")
 
 </td>
 </tr>
@@ -319,7 +321,7 @@ Additionally, the following capabilities are available below the color thumbnail
 
 The Gradient Eyedropper is one of the most useful features this node offers, as you can create complex gradients just by drawing a line on a reference picture.
 
-![Gradient Editor - Gradient Picker](gradient-map.resources/pickgradient.gif "Gradient Editor - Gradient Picker")
+![Gradient editor - Gradient picker](gradient-map.resources/gradient_eyedropper.gif "Gradient editor - Gradient picker")
 
 The <b>Precision</b> slider will help you adjust your newly created gradient by increasing or decreasing the number of keys: the lower their values, the more precise your gradient will match your picked values.
 

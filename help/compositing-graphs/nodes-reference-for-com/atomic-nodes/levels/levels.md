@@ -54,14 +54,14 @@ The node offers two interfaces to adjust its values: histogram and sliders. You 
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-The highlighted yellow button toggles the interface between the histogram (top) value sliders (bottom)
+The framed button toggles the interface between the histogram (top) value sliders (bottom).
 
 </td>
 <td width="66.67%" style="border: 0;" valign="top">
 
-![](levels.resources/levels-2-1.png)
+![](levels.resources/button_hist.png)
 
-![](levels.resources/levels-1-1.png)
+![](levels.resources/button_sliders.png)
 
 </td>
 </tr>
@@ -84,7 +84,7 @@ Check out this video overview of the Levels node and its histogram editor:
 
 In the 'Specific parameters' header bar, you can find buttons to access convenient functions of the histogram:
 
-![Levels node quick actions](levels.resources/levels-2.png "Levels node quick actions")
+![Levels node quick actions](levels.resources/specific_params.png "Levels node quick actions")
 
 <b>1 - Invert:</b> Swaps the values of the 'Level out low' and 'Level out high' parameters.
 
@@ -96,7 +96,7 @@ In the 'Specific parameters' header bar, you can find buttons to access convenie
 
 The histogram editor is intended for visual, quick adjustments where accurate values are not really needed, and exposing parameters is not of importance. It is generally the fastest and easiest way to work with Levels.
 
-![](levels.resources/levels-histo.gif)
+![](levels.resources/histogram_usage.gif)
 
 Depending on the input type (Color or Grayscale) you can use the dropdown above the Histogram to choose which channel you are modifying.
 

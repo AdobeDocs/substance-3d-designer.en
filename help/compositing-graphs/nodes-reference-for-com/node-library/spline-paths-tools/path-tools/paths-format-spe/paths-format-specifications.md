@@ -267,7 +267,7 @@ You can check the `*paths\_trace*` [Fx-Map](../../../../../../compositing-graphs
 
 
 
-![Use case of sample_next in Preview Paths (path_trace)](paths-format-specifications.resources/paths-spec_fxmap-sample-next_01.png "Use case of sample_next in Preview Paths (path_trace)")
+![Use case of sample_next in Paths preview (path_trace)](paths-format-specifications.resources/paths-spec_fxmap-sample-next_01.png "Use case of sample_next in Paths preview (path_trace)")
 
 
 
@@ -319,7 +319,7 @@ The [Fx-Map](../../../../../../compositing-graphs/nodes-reference-for-com/atomic
 
 You need to be familiar with Fx-Map in the first place. If that's not the case, please check the [specific documentation](../../../../../../compositing-graphs/nodes-reference-for-com/atomic-nodes/fx-map/fx-map.md).
 
-We recommend that you look at the implementation of [Preview Paths](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) in <b>*paths\_trace.sbs*</b> and [Paths Polygon](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md) in <b>*paths\_polygon.sbs*</b> to get an idea about how to read and write (respectively) path using an Fx-Map.
+We recommend that you look at the implementation of [Paths preview](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md) in <b>*paths\_trace.sbs*</b> and [Paths Polygon](../../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md) in <b>*paths\_polygon.sbs*</b> to get an idea about how to read and write (respectively) path using an Fx-Map.
 
 +++
 
