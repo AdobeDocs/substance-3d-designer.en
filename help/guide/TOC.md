@@ -721,11 +721,6 @@ nudge: true
       + Random{#random}
         + [Random](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/function-nodes-random.md)
         + [Hash functions](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/hash-functions/hash-functions.md)
-+ Working with 3D scenes{#working-with-3d-scenes}
-  + [Working with 3D scenes](/help/working-with-3d-scenes/working-with-3d-scenes.md)
-  + [Overriding scene materials](/help/working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)
-  + [Extracting materials' values and textures](/help/working-with-3d-scenes/extracting-materials-val/extracting-materials-values-and-textures.md)
-  + [Exporting scenes](/help/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)
 + Bakers{#bakers}
   + [Bakers](/help/bakers/bakers.md)
   + [Bakers legacy interface](/help/bakers/bakers-legacy-interface/bakers-legacy-interface.md)
