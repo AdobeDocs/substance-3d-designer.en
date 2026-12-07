@@ -80,25 +80,25 @@ In order to obtain precise results, the curve nodes offers different modes for e
 </tr>
 </table>
 
-![](curve.resources/image2017-2-17-14-13-27.png)  Reset the point mode to the default value.
+![](curve.resources/reset.png){width="20px"}  Reset the point mode to the default value.
 
-![](curve.resources/image2017-2-17-14-12-6.png)  Lock/Unlock the 2 bezier handlers so the user can move them together or independently.
+![](curve.resources/lock.png){width="20px"}  Lock/Unlock the 2 bezier handlers so the user can move them together or independently.
 
-![](curve.resources/image2017-2-17-14-14-0.png)  Both side of the point are controlled by a Bezier handler.
+![](curve.resources/bezier_both.png){width="20px"} Both side of the point are controlled by a Bezier handler.
 
-![](curve.resources/image2017-2-17-14-16-22.png)  The right side of the point is controlled by a Bezier handler while the left side remains flat.
+![](curve.resources/bezier_r.png){width="20px"} The right side of the point is controlled by a Bezier handler while the left side remains flat.
 
-![](curve.resources/image2017-2-17-14-18-25.png)  The left side of the point is controlled by a Bezier handler while the right side remains flat.
+![](curve.resources/bezier_l.png){width="20px"} The left side of the point is controlled by a Bezier handler while the right side remains flat.
 
-![](curve.resources/image2017-2-17-14-19-32.png)  The point sides remain flat
+![](curve.resources/flat.png){width="20px"} The point sides remain flat
 
 ![](curve.resources/curvepointsmodes.gif)
 
 ### Show input histogram
 
-You can show/hide the histogram of your input just by clicking on ![](curve.resources/image2017-2-17-14-50-13.png)
+You can show/hide the histogram of your input by clicking ![](curve.resources/histogram.png){width="20px"}.
 
-![](curve.resources/image2017-2-17-14-48-35.png)
+![](curve.resources/input_histogram.png)
 
 ### Controlling each channel individually (color input)
 
@@ -119,9 +119,9 @@ Just select the curve you want to ajust in the dropdown list located on the top 
 </tr>
 </table>
 
-While in RGB curve mode, you canhide/show the individual channel curves by pressing/unpressing ![](curve.resources/image2017-2-17-14-55-0.png):
+While in RGB curve mode, you can toggle the individual channel curves by clicking ![](curve.resources/channels.png){width="20px"}.
 
-![](curve.resources/image2017-2-17-14-55-38.png)
+![](curve.resources/channels_curves.png)
 
 ### Aligning, mirroring and flipping
 
@@ -165,7 +165,7 @@ Draw a selection box.
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/ctrl.gif)
+![](curve.resources/lmb_drag.gif){width="512px"}
 
 </td>
 </tr>
@@ -182,7 +182,7 @@ Constrain the movement on the X or Y axis.
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/shift.gif)
+![](curve.resources/shift_drag.gif){width="512px"}
 
 </td>
 </tr>
@@ -199,7 +199,7 @@ Temporarily break the handles to move them independently.
 </td>
 <td style="border: 0;" valign="top">
 
-![](curve.resources/altclick.gif)
+![](curve.resources/alt_lmb_drag.gif){width="512px"}
 
 </td>
 </tr>
@@ -209,11 +209,11 @@ Temporarily break the handles to move them independently.
 
 While tweaking the handlers, you may be in a case where one handler is going over the curve view.
 
-In that case, you can use the ![](curve.resources/image2017-2-20-19-11-53.png) button to fit the size to the content.
+In that case, you can use the ![](curve.resources/fit.png){width="20px"} button to fit the size to the content.
 
-The ![](curve.resources/image2017-2-20-19-12-45.png) button resets the zoom level to 1
+The ![](curve.resources/frame.png){width="20px"} button resets the zoom level to 1.
 
-![](curve.resources/viewzoom.gif)
+![](curve.resources/adjust_frame.gif){width="512px"}
 
 ## Input connectors
 
