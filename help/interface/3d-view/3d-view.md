@@ -74,7 +74,7 @@ You can interact with meshes directly in the viewport:
 
 <b>Press F to focus on a selected mesh</b>. Focusing a mesh moves the camera to frame it and orbit around it.
 
-<b>Click RMB while a mesh is selected</b> to access its [material actions](#material-actions) in a contextual menu.
+<b>Click RMB while a mesh is selected</b> to access its material actions in a contextual menu.
 
 <b>Press Escape to unselect.</b> The cursor does not need to be on the mesh.
 
@@ -473,7 +473,7 @@ Displays the settings of the current renderer in the [Properties](../properties/
 
 <img src="3d-view.resources/3d-view-scene-toolbar-pathtracer.png" width=24 />&nbsp;&nbsp;<b>Enable Pathtracer</b>
 
-Toggles the selection of the [GPU path tracer](3d-renderers/3d-renderers.md#gpu-pathtracer) renderer.
+Toggles the selection of the [GPU path tracer](3d-renderers/3d-renderers.md#gpu-path-tracer) renderer.
 
 <br>
 
@@ -485,7 +485,7 @@ Toggles the rendering of real-time shadows in the [Rasterizer](3d-renderers/3d-r
 
 <img src="3d-view.resources/3d-view-scene-toolbar-ground-plane.png" width=24 />&nbsp;&nbsp;<b>Enable ground plane</b>
 
-Toggles the rendering of the ground plane in the [Rasterizer](3d-renderers/3d-renderers.md#rasterizer) and [GPU path tracer](3d-renderers/3d-renderers.md#gpu-pathtracer) renderers.
+Toggles the rendering of the ground plane in the [Rasterizer](3d-renderers/3d-renderers.md#rasterizer) and [GPU path tracer](3d-renderers/3d-renderers.md#gpu-path-tracer) renderers.
 
 <br>
 

@@ -65,7 +65,7 @@ The <b>New bitmap</b> window will open, letting you set the *name*, *resolution*
 
 The painting tools and options are arranged in *toolbars* within the [2D view](../../../interface/2d-view/2d-view.md) panel. These toolbars can be relocated to *any side* of the panel or as a *floating toolbar*, by clicking and holding <b>LMB</b> on their *handle* – displayed as a triple line – then releasing <b>LMB</b> at the desired location.
 
-Two toolbars are displayed when the painting tools are enabled: the [Tool selection toolbar](#bitmappaintingtools-toolselectiontoolbar) and the Tool options toolbar, which are described below.
+Two toolbars are displayed when the painting tools are enabled: the [Tool selection toolbar](#tool-selection-toolbar) and the Tool options toolbar, which are described below.
 
 ## Tool selection toolbar
 
@@ -83,7 +83,7 @@ The painting tools can be found in the **Tool selection toolbar**, which is plac
 
 ## Tool options toolbar
 
-The options for the tools available in the [Tool selection toolbar](#bitmappaintingtools-toolselectiontoolbar) can be found in the Tool options toolbar, which is placed on the *top side* of the [2D view](../../../interface/2d-view/2d-view.md) panel by default.
+The options for the tools available in the [Tool selection toolbar](#tool-selection-toolbar) can be found in the Tool options toolbar, which is placed on the *top side* of the [2D view](../../../interface/2d-view/2d-view.md) panel by default.
 
 <table>
 <tr style="border: 0;">

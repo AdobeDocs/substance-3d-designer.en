@@ -16,11 +16,11 @@ user-guide-title: ""
 
 This page lists common causes for Substance 3D Designer failing to start correctly, and offers troubleshooting steps for each, grouped by operating system:
 
-[Designer 15.0 and higher](#version-15-0)
+[Designer 15.0 and higher](#designer-150-and-higher)
 
-[Windows 10/11](#windows-10-11)
+[Windows 10/11](#windows-1011)
 
-[Windows 7/8/8.1](#windows-7-8)
+[Windows 7/8/8.1](#windows-7881)
 
 [Linux](#linux)
 

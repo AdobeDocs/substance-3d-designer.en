@@ -35,7 +35,7 @@ Learn more: [Official website](https://materialx.org/)
 <tr style="border: 0;">
 <td width="60%" style="border: 0;" valign="top">
 
-Exporting to MaterialX is done from the [Export outputs](../exporting-bitmaps/exporting-bitmaps.md#export-dialog) dialog.  
+Exporting to MaterialX is done from the [Export outputs](../exporting-bitmaps/exporting-bitmaps.md#displaying-the-export-outputs-dialog) dialog.  
 The `MaterialX` tab can be directly accessed from a dedicated action in the Explorer.
 
 The selected graph outputs will be included in the exported MaterialX file, provided they meet *all* of these requirements:

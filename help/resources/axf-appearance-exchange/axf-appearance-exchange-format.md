@@ -33,12 +33,12 @@ Substance 3D Designer supports [X-Rite's Appearance eXchange Format.](https://ww
 
 In simple terms, AxF files host a number of textures extracted by X-Rite's TAC7 scanner hardware, coupled with metadata that describe additional properties of the material. That means an AxF is more than just texture data: it also carries shading properties.
 
-AxF files are *not* imported as a package [resource](../../resources/resources.md). Rather, the [import process](#import) involves extracting textures and metadata from the AxF file then using those to prepare graphs created from [dedicated templates](#graph-templates).
+AxF files are *not* imported as a package [resource](../../resources/resources.md). Rather, the [import process](#importing-axf-files) involves extracting textures and metadata from the AxF file then using those to prepare graphs created from [dedicated templates](#graph-templates).
 
 The available templates are aimed at two AxF workflows:
 
 * <b>Converting</b> an SVBRDF material in an AxF file into a PBR material;
-* <b>Editing</b> an SVBRDF material in place and [exporting it](#export) to an existing AxF file as a new layer.
+* <b>Editing</b> an SVBRDF material in place and [exporting it](#exporting-axf-files) to an existing AxF file as a new layer.
 
 >[!NOTE]
 >
@@ -270,7 +270,7 @@ The number of channels is specified differently depending on the type of data su
 
 ## Viewing AxF files in the 3D View
 
-The method to render AxF SVBRDF materials in the [3D View](../../interface/3d-view/3d-view.md) depends on the [import setup](#import).
+The method to render AxF SVBRDF materials in the [3D View](../../interface/3d-view/3d-view.md) depends on the [import setup](#importing-axf-files).
 
 +++Convert to PBR
 

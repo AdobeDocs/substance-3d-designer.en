@@ -288,7 +288,7 @@ The yellow symbol in each illustration represents the point or area that needs t
 
 +++ Nodes
 
-<table style="border: 0>
+<table style="border: 0">
 <tr style="border: 0;">
 <td width="75%" style="border: 0;" valign="top">
 

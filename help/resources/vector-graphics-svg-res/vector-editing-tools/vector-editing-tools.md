@@ -32,7 +32,7 @@ Edits can be *undone individually*, and all the other features of the 2D View pa
 </td>
 <td style="border: 0;" valign="top">
 
-![](vector-editing-tools.resources/2dview-vectorediting-main.png){zoomable="true"}
+![](vector-editing-tools.resources/2dview-vectorediting-main.png){zoomable="yes"}
 
 </td>
 </tr>
@@ -118,7 +118,7 @@ If the current *outline* color is *black* – i.e. luminance 0 or RGB (0, 0, 0) 
 
 +++ Transformation
 
-![Transformation tool](vector-editing-tools.resources/2dview-vectorediting-transformation.png "Transformation tool"){zoomable="true"}
+![Transformation tool](vector-editing-tools.resources/2dview-vectorediting-transformation.png "Transformation tool"){zoomable="yes"}
 
 ![](vector-editing-tools.resources/2dview-vectorediting-icon-transformation.png) The **Transformation** tool (V) can select shapes, which are then included in a transformation gizmo.  
 This gizmo lets you perform the following actions:
@@ -133,7 +133,7 @@ This gizmo lets you perform the following actions:
 
 +++ Node
 
-![Node tool](vector-editing-tools.resources/2dview-vectorediting-node.png "Node tool"){zoomable="true"}
+![Node tool](vector-editing-tools.resources/2dview-vectorediting-node.png "Node tool"){zoomable="yes"}
 
 ![](vector-editing-tools.resources/2dview-vectorediting-icon-node.png) The **Node** tool (A) lets you select individual vertices (i.e. nodes) of the selected shape and edit its position and handles, as well as add and remove vertices. Once a shape is selected, the following actions can be performed:
 
@@ -151,7 +151,7 @@ This gizmo lets you perform the following actions:
 
 +++ Shape
 
-![Shape tool](vector-editing-tools.resources/2dview-vectorediting-main.png "Shape tool"){zoomable="true"}
+![Shape tool](vector-editing-tools.resources/2dview-vectorediting-main.png "Shape tool"){zoomable="yes"}
 
 ![](vector-editing-tools.resources/2dview-vectorediting-icons-shape.png) The **Shapes** tool (M) offers a set of primitive shapes, using the current *fill* color, which can be built from and edited:
 
@@ -166,7 +166,7 @@ To draw a primitive, Hold LMB anywhere in the canvas from any of its *corners*. 
 
 +++ Pen
 
-![Pen tool](vector-editing-tools.resources/2dview-vectorediting-pen.png "Pen tool"){zoomable="true"}
+![Pen tool](vector-editing-tools.resources/2dview-vectorediting-pen.png "Pen tool"){zoomable="yes"}
 
 ![](vector-editing-tools.resources/2dview-vectorediting-icon-pen.png) The **Pen** tool (P) lets you draw a new custom shape, using the current *fill* color. Two modes are available: **Path** and **Freehand**.
 
@@ -194,7 +194,7 @@ Vertices are *automatically placed* along the stroke so that the resulting path 
 
 +++ Extrude
 
-![Extrude tool](vector-editing-tools.resources/2dview-vectorediting-extrude.png "Extrude tool"){zoomable="true"}
+![Extrude tool](vector-editing-tools.resources/2dview-vectorediting-extrude.png "Extrude tool"){zoomable="yes"}
 
 ![](vector-editing-tools.resources/2dview-vectorediting-icon-extrude.png) The **Extrude** tool (E) *adds together* a shape of a *set diameter*, drawn along a path using the selected *drawing mode*, and applies the result in the canvas following the *merging mode* set in the options toolbar.
 
@@ -219,7 +219,7 @@ When the drawing is completed, the shape is added together and merged with the c
 
 ## Shape operations
 
-![Shape operations](vector-editing-tools.resources/2dview-vectorediting-shape-operations.png "Shape operations"){zoomable="true"}
+![Shape operations](vector-editing-tools.resources/2dview-vectorediting-shape-operations.png "Shape operations"){zoomable="yes"}
 
 In addition to the tools listed above, a number of operations can be performed on *selected shapes*, using the contextual menu available when clicking RMB. These operations nearly all have a keyboard shortcut (in parentheses below) are organised in the following categories:
 
