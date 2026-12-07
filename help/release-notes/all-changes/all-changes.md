@@ -18,7 +18,7 @@ user-guide-title: ""
 
 ### 16.1.0
 
-*(Released November 20, 2026)*
+*(Released December 8, 2026)*
 
 **Added:**
 
@@ -27,6 +27,7 @@ user-guide-title: ""
 * &#91;3D View&#93; Rename 'GPU Pathtracer' to 'GPU path tracer'
 * &#91;Bitmap&#93; Add resizing options to the Bitmap node (resize mode, alignment, padding color)
 * &#91;Bitmap&#93; Update Bitmap node parameters descriptions
+* &#91;Engine&#93; Update to version 9.7.0
 * &#91;Export&#93; Export Substance graphs as MaterialX
 * &#91;Export&#93; Hide the color space combobox
 * &#91;Export&#93; Rename 'Batch' tab to 'Batch textures'
@@ -56,13 +57,12 @@ user-guide-title: ""
 * &#91;Properties&#93; Generate graph icons with the new 3D View renderer
 * &#91;Properties&#93; Rename 'NormalXYZ' Color Space attribute to 'DirectX/OpenGL'
 * &#91;Search&#93; Make the search tools always visible in the graph
-* &#91;SVG&#93; Add cosmetic construction pen vocabulary and refactor shape and path modifiers
+* &#91;SVG&#93; Cursor feedback for the transformation gizmo
 * &#91;SVG&#93; Enhanced path generator
 * &#91;SVG&#93; Enhanced shape generator
 * &#91;SVG&#93; Full support of locking the shapes' aspect ratio
 * &#91;ThirdParty&#93; Update to Qt 6.8.9
 * &#91;USD Export&#93; Use the origin of textures to name exported textures instead of a generic name
-
 
 **Fixed:**
 
@@ -86,10 +86,12 @@ user-guide-title: ""
 * &#91;Import&#93; Thumbnails are not centered in the 'Select images' dialog (macOS only)
 * &#91;Library&#93; Random crash when graph thumbnails are computed
 * &#91;PSD&#93; Files with .PSD extension (uppercase) are not imported as .psd
+* &#91;Resources&#93; Linking a package as a resource also links its content
 * &#91;Search&#93; Fix fuzzy search issues
 * &#91;SVG&#93; Shape and path drawing preview ignores current fill and stroke colors
 * &#91;UI&#93; 'Plugin manager' dialog has no title bar and cannot be moved (macOS only)
 * &#91;UI&#93; Curve keys are stuck when editing in context
+
 
 ### 16.0.7
 
