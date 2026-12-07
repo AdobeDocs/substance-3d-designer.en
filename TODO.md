@@ -43,11 +43,11 @@
 * [ ] Restructure [Working with splines](help/learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md) to prioritize splines
 * [ ] Update `values-in-compositing-graphs` page to account for new constant value nodes (and remove mention of the yellow outline)
 * [X] Update node connectors visuals in [inheritance-in-substance-compositing-graphs.md](/help/compositing-graphs/inheritance-compositing/inheritance-in-substance-compositing-graphs.md)
-* [ ] Decide wether to repeat the navigation pin gif on both [navigation-pin.md](help/interface/the-graph-view/graph-items/navigation-pin/navigation-pin.md) and [the-graph-view.md](help/interface/the-graph-view/the-graph-view.md) pages or display it on only one of them.
+* [ ] Decide whether to repeat the navigation pin gif on both [navigation-pin.md](help/interface/the-graph-view/graph-items/navigation-pin/navigation-pin.md) and [the-graph-view.md](help/interface/the-graph-view/the-graph-view.md) pages or display it on only one of them.
   * [ ] Once this is done, remove the [old gif](help/interface/the-graph-view/graph-items/navigation-pin/navigation-pin.resources/graph-pin_jumping.gif) from the Pin page.
 * [ ] Update the [3d-scene-resource.md ](help\resources\3d-scene-resource\3d-scene-resource.md) page (old gifs, scenes called meshes, obsolete info on the UDIM state of the scene)
 * [ ] Update the [working-with-sdf-functions.md](help\learning-tutorials\workflows\working-with-sdf-functions.md) page at the 'The 'P' input' section, where the GIF has changed and the description needs to be updated accordingly
-8 [ ] In the node reference pages, refresh panel visuals (not nodes), they are not mechanically obsolete but look very outdated (especially Gradient and Levels for example)
+* [ ] In the node reference pages, refresh panel visuals (not nodes), they are not mechanically obsolete but look very outdated (especially Gradient and Levels for example)
 
 ### Fixes
 
@@ -78,7 +78,7 @@
 
 ### Learning hub (`learning` branch)
 
-- [ ] Understand what blocks downloading SBS files (Asked [here](https://adobe-3di.slack.com/archives/CMF1JGMLY/p1790005804708379))
+- [X] Understand what blocks downloading SBS files (Asked [here](https://adobe-3di.slack.com/archives/CMF1JGMLY/p1790005804708379))
 - [X] Understand how we can live-test pages without being public-facing or included in ToC:
   - Page: Add `hold: true` to the front matter
   - ToC: Add `{hide-from-toc}` tag on ToC items
@@ -89,7 +89,7 @@
   - [ ] Populate min version from SBS version
     - [ ] Set up and query reference for SBS version per Designer version
   - [X] Inline thumbnail (click to enlarge)
-  - [ ] `Beginner-friendly` marker
+  - [X] `Beginner-friendly` marker
 - [ ] Provide sample authors with SBS validation tool
 - [X] Mention downloadable SBS files from 3D assets (with active subscription)
 

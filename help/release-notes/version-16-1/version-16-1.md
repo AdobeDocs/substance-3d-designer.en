@@ -7,7 +7,7 @@ description: Review release notes for Substance 3D Designer version 16.1 to lear
 
 This 16.1 version brings a brand-new graph design for better readability, a native MaterialX export to use your materials in any compatible pipeline, and the import of Illustrator files to reuse your vector artwork directly in your graphs. It also introduces new resizing options for bitmaps.
 
-*Release date: December 8*
+*Release date: December 8, 2026*
 
 <img src="./version-16-1.resources/version-16-1-banner.png" alt="Substance 3D Designer version 16.1 banner" style="margin-top: 32px; margin-bottom: 32px">
 
@@ -180,7 +180,7 @@ Graph icons are now generated with our new in-house [3D renderers](../../interfa
 
 ### 16.1.0
 
-*(Released December 8)*
+*(Released December 8, 2026)*
 
 ### Added
 
@@ -253,4 +253,3 @@ Graph icons are now generated with our new in-house [3D renderers](../../interfa
 * &#91;SVG&#93; Shape and path drawing preview ignores current fill and stroke colors
 * &#91;UI&#93; 'Plugin manager' dialog has no title bar and cannot be moved (macOS only)
 * &#91;UI&#93; Curve keys are stuck when editing in context
-
