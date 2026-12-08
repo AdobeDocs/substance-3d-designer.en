@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Extracting materials values and textures
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Extracting materials values and textures

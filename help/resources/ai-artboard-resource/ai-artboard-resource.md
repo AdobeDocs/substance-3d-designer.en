@@ -1,5 +1,4 @@
 ---
-hold: true
 title: "Importing Illustrator files"
 description: "Designer > Resources > Importing Illustrator files"
 ---

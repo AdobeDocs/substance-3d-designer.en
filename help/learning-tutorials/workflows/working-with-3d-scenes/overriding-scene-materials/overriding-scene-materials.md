@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Overriding scene materials
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Overriding scene materials

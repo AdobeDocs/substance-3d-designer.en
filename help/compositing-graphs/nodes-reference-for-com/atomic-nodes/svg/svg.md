@@ -10,7 +10,6 @@ helpx_tags: ""
 title: SVG
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # SVG

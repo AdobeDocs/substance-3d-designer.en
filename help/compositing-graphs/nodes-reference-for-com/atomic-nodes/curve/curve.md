@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Curve
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Curve

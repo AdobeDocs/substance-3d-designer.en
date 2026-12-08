@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Working with SDF functions
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Working with SDF functions

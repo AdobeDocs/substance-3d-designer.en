@@ -10,7 +10,6 @@ helpx_tags: ""
 title: HSL
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # HSL

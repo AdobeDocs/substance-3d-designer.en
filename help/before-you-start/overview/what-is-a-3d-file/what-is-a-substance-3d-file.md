@@ -10,7 +10,6 @@ helpx_tags: ""
 title: What is a Substance 3D File
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # What is a package? (.sbs file)

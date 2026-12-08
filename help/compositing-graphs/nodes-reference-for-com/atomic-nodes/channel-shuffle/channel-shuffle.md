@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Channels shuffle
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Channels shuffle

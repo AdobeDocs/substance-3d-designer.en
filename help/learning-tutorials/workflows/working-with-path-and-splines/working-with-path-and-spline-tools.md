@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Working with Path  Spline tools
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Working with Path &amp; Spline tools

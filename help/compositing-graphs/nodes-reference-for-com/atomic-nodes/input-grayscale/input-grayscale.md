@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Input grayscale
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Input grayscale

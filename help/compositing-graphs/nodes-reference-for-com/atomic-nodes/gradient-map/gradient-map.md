@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Gradient map
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Gradient map

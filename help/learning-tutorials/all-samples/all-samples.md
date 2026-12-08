@@ -1,7 +1,6 @@
 ---
 title: All samples
 description: Find all sample projects and graphs produced by the Substance 3D Designer team, including the sample files used in the tutorials.
-hold: true
 ---
 
 # All samples

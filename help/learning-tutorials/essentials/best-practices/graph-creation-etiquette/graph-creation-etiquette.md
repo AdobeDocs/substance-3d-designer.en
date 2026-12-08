@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Graph Creation Etiquette
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Graph Creation Etiquette

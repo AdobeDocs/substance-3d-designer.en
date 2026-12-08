@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Normal
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Normal

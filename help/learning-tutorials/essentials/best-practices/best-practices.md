@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Best Practices
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Best Practices

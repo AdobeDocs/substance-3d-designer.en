@@ -10,7 +10,6 @@ helpx_tags: ""
 title: FX-Map
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # FX-Map

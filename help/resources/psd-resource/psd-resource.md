@@ -1,5 +1,4 @@
 ---
-hold: true
 title: "Importing Photoshop files"
 description: "Designer > Resources > Importing Photoshop files"
 ---

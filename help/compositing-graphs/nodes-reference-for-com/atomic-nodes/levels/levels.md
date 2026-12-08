@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Levels
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Levels

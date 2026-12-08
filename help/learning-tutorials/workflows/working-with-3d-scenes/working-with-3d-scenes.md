@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Working with 3D scenes
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Working with 3D scenes

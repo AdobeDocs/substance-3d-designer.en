@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Substance 3D Designer user guide
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Substance 3D Designer user guide

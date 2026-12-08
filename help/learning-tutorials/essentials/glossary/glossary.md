@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Glossary
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Learn about terms and concepts used in Designer.

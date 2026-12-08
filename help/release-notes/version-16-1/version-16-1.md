@@ -1,5 +1,4 @@
 ---
-hold: true
 title: Version 16.1
 description: Review release notes for Substance 3D Designer version 16.1 to learn about new features, improvements, and bug fixes.
 ---

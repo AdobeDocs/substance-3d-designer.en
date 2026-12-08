@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Directional blur
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Directional blur
