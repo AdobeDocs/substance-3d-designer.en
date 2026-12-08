@@ -20,7 +20,7 @@ user-guide-title: ""
 <tr style="border: 0;">
 <td width="10%" style="border: 0;" valign="top">
 
-![Substance 3D Designer icon](../assets/icons/ds-icon.png)
+![Substance 3D Designer icon](../assets/icons/ds-icon.png){width="64"}
 
 </td>
 <td width="90%" style="border: 0;" valign="top">
