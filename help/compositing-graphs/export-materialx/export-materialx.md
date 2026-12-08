@@ -22,7 +22,7 @@ Learn more: [Official website](https://materialx.org/)
 </td>
 <td width="25%" style="border: 0;" valign="top">
 
-<img src="export-materialx.resources/materialx-logo.png" alt="MaterialX Logo" />
+![MaterialX logo](export-materialx.resources/materialx-logo.png){width="256"}
 
 </td>
 </tr>
