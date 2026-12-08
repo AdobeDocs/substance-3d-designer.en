@@ -62,7 +62,6 @@ nudge: true
       + [Frame](/help/interface/the-graph-view/graph-items/frame/frame.md)
       + [Comment](/help/interface/the-graph-view/graph-items/comment/comment.md)
       + [Pin](/help/interface/the-graph-view/graph-items/navigation-pin/navigation-pin.md)
-  + [Keyboard shortcuts](/help/interface/shortcuts/shortcuts.md)  
   + Library{#library}
     + [Library](/help/interface/the-library/the-library.md)
     + [Managing custom content and filters](/help/interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)

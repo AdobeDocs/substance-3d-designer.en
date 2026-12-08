@@ -27,7 +27,7 @@ Designer's main toolbar at the top of the main window has two parts: the main me
 
 | Icon | Action | Description |
 |:--|:--|:--|
-    | ![](the-main-toolbar.resources/newsubstance.png) | **New Substance graph** | Opens the [New graph](../../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md) window. |
+| ![](the-main-toolbar.resources/newsubstance.png) | **New Substance graph** | Opens the [New graph](../../compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md) window. |
 | ![](the-main-toolbar.resources/open.png)| **Open** | Open an existing [Substance package (.SBS, .SBSAR, .SBSASM)](../../before-you-start/overview/overview.md). |
 | ![](the-main-toolbar.resources/saveall.png)| **Save All** | Saves all packages listed in the [Explorer](../../interface/the-explorer-window/the-explorer-window.md). |
 | ![](the-main-toolbar.resources/undo.png)| **Undo** | Undo the last operation. |
