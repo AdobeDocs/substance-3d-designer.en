@@ -67,11 +67,8 @@ It can be opened from the Gradient Map node's <b>Properties</b> in the following
 
 The colors and their positions along the gradient is controlled by pins placed along the gradient bar.
 
-Each pin sets a color at its position along the gradient.
-
+Each pin sets a color at its position along the gradient.  
 The portions of the gradient before and after the first and last pins are set to those pin's colors respectively.
-
-![Gradient editor - Gradient view](gradient-map.resources/image2017-2-17-17-27-46.png "Gradient editor - Gradient view")
 
 The following controls are available to edit pins:
 
