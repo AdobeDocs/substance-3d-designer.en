@@ -1,7 +1,6 @@
 ---
 title: "Learning hub"
 description: "Designer > Learning hub"
-hold: true
 ---
 
 # Learning hub

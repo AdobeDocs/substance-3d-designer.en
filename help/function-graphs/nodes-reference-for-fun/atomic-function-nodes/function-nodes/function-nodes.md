@@ -20,174 +20,264 @@ Although their input connectors are generally not typed, they do not support all
 
 ## Node list
 
-+++Pow
+<table style="border: 0">
+<tr style="border: 0;">
+<td width="25%" style="border: 0;" valign="top">
+
 ![Pow node icon](function-nodes.resources/Pow_Node.jpg "Pow node icon")
 
+</td>
+<td width="75%" style="border: 0;" valign="top">
 
+**Pow**
 
-Returns the first input raised to the power of the second input: <b>X^Y</b>.
+Returns the first input raised to the power of the second input: `X^Y`
 
-+++
+</td>
+</tr>
+<tr style="border: 0;">
+<td width="25%" style="border: 0;" valign="top">
 
-+++2Pow
 ![2Pow node icon](function-nodes.resources/2Pow_Node.jpg "2Pow node icon")
 
+</td>
+<td width="75%" style="border: 0;" valign="top">
 
+**2Pow**
 
-Returns 2 to the power of its input value: <b>2^X</b>.
+Returns 2 to the power of its input value: `2^X`
 
-+++
+</td>
+</tr>
+<tr style="border: 0;">
+<td width="25%" style="border: 0;" valign="top">
 
-+++Square root
 ![Square Root node icon](function-nodes.resources/SquareRoot_Node.jpg "Square Root node icon")
 
+</td>
+<td width="75%" style="border: 0;" valign="top">
 
+**Square root**
 
-Returns the square root of its input value: <b>√X</b>.
+Returns the square root of its input value: `√X`
 
-+++
+</td>
+</tr>
+<tr style="border: 0;">
+<td width="25%" style="border: 0;" valign="top">
 
-+++Exponential
 ![Exponential node icon](function-nodes.resources/Exponential_Node.jpg "Exponential node icon")
 
+</td>
+<td width="75%" style="border: 0;" valign="top">
 
+**Exponential**
 
-Returns the exponential value of its input value: <b>e^X</b>
+Returns the exponential value of its input value: `e^X`  
+`e` is approximately equal to 2.7182818.
 
-<b>e</b> is approximately equal to 2.7182818.
+</td>
+</tr>
+<tr style="border: 0;">
+<td width="25%" style="border: 0;" valign="top">
 
-+++
-
-+++Logarithm
 ![Logarithm node icon](function-nodes.resources/Logarithm_Node.jpg "Logarithm node icon")
 
+</td>
+<td width="75%" style="border: 0;" valign="top">
 
+**Logarithm**
 
-Returns the natural logarithm of its input value: <b>ln(X)</b>.
+Returns the natural logarithm of its input value: `ln(X)`
 
-+++
+</td>
+</tr>
+<tr style="border: 0;">
+<td width="25%" style="border: 0;" valign="top">
 
-+++Logarithm base 2
 ![Logarithm Base 2 node icon](function-nodes.resources/LogarithmBase2_Node.jpg "Logarithm Base 2 node icon")
 
+</td>
+<td width="75%" style="border: 0;" valign="top">
 
+**Logarithm base 2**
 
-Returns the base 2 logarithm of its input value: <b>log2(X)</b>.
+Returns the base 2 logarithm of its input value: `log2(X)`
 
-+++
+</td>
+</tr>
+<tr style="border: 0;">
+<td width="25%" style="border: 0;" valign="top">
 
-+++Absolute
 ![Absolute node icon](function-nodes.resources/Absolute_Node.jpg "Absolute node icon")
 
+</td>
+<td width="75%" style="border: 0;" valign="top">
 
+**Absolute**
 
-Returns the absolute value of its input: <b>abs(X)</b>.
+Returns the absolute value of its input: `abs(X)`
 
-+++
+</td>
+</tr>
+<tr style="border: 0;">
+<td width="25%" style="border: 0;" valign="top">
 
-+++Ceil
 ![Ceil node icon](function-nodes.resources/Ceil_Node.jpg "Ceil node icon")
 
+</td>
+<td width="75%" style="border: 0;" valign="top">
 
+**Ceil**
 
-Rounds its input value up. It returns the smallest integer value not less than X: <b>ceil(X)</b>.
+Rounds its input value up. It returns the smallest integer value not less than X: `ceil(X)`
 
-+++
+</td>
+</tr>
+<tr style="border: 0;">
+<td width="25%" style="border: 0;" valign="top">
 
-+++Floor
 ![Floor node icon](function-nodes.resources/Floor_Node.jpg "Floor node icon")
 
+</td>
+<td width="75%" style="border: 0;" valign="top">
 
+**Floor**
 
-Rounds its input value down. It returns the largest integer value not greater than X: <b>floor(X)</b>.
+Rounds its input value down. It returns the largest integer value not greater than X: `floor(X)`
 
-+++
+</td>
+</tr>
+<tr style="border: 0;">
+<td width="25%" style="border: 0;" valign="top">
 
-+++Linear interpolation
 ![Linear Interpolation node icon](function-nodes.resources/LinearInterpolation_Node.jpg "Linear Interpolation node icon")
 
+</td>
+<td width="75%" style="border: 0;" valign="top">
 
+**Linear interpolation**
 
-Returns the linear interpolation between two values in function of a floating value: <b>(1 - X)\*A + X\*B</b>.
+Returns the linear interpolation between two values in function of a floating value: `(1 - X) * A + X * B`
 
-+++
+</td>
+</tr>
+<tr style="border: 0;">
+<td width="25%" style="border: 0;" valign="top">
 
-+++Minimum
 ![Minimum node icon](function-nodes.resources/Minimum_Node.jpg "Minimum node icon")
 
+</td>
+<td width="75%" style="border: 0;" valign="top">
 
+**Minimum**
 
-Returns the lowest of the two input values: <b>min(A, B)</b>.
+Returns the lowest of the two input values: `min(A, B)`
 
-+++
+</td>
+</tr>
+<tr style="border: 0;">
+<td width="25%" style="border: 0;" valign="top">
 
-+++Maximum
 ![Maximum node icon](function-nodes.resources/Maximum_Node.jpg "Maximum node icon")
 
+</td>
+<td width="75%" style="border: 0;" valign="top">
 
+**Maximum**
 
-Returns the highest of the two input values: <b>max(A, B)</b>.
+Returns the highest of the two input values: `max(A, B)`
 
-+++
+</td>
+</tr>
+<tr style="border: 0;">
+<td width="25%" style="border: 0;" valign="top">
 
-+++Cosine
 ![Cosine node icon](function-nodes.resources/Cosine_Node.jpg "Cosine node icon")
 
+</td>
+<td width="75%" style="border: 0;" valign="top">
 
+**Cosine**
 
-Returns the cosine of its input value in radians: <b>cos(X)</b>.
+Returns the cosine of its input value in radians: `cos(X)`
 
-+++
+</td>
+</tr>
+<tr style="border: 0;">
+<td width="25%" style="border: 0;" valign="top">
 
-+++Sine
 ![Sine node icon](function-nodes.resources/Sine_Node.jpg "Sine node icon")
 
+</td>
+<td width="75%" style="border: 0;" valign="top">
 
+**Sine**
 
-Returns the sine of its input value in radians: <b>sin(X)</b>.
+Returns the sine of its input value in radians: `sin(X)`
 
-+++
+</td>
+</tr>
+<tr style="border: 0;">
+<td width="25%" style="border: 0;" valign="top">
 
-+++Tangent
 ![Tangent node icon](function-nodes.resources/Tangent_Node.jpg "Tangent node icon")
 
+</td>
+<td width="75%" style="border: 0;" valign="top">
 
+**Tangent**
 
-Returns the tangent of its input value in radians: <b>tan(X)</b>.
+Returns the tangent of its input value in radians: `tan(X)`
 
-+++
+</td>
+</tr>
+<tr style="border: 0;">
+<td width="25%" style="border: 0;" valign="top">
 
-+++Arc tangent 2
 ![Arc Tangent 2 node icon](function-nodes.resources/ArcTangent2_Node.jpg "Arc Tangent 2 node icon")
 
+</td>
+<td width="75%" style="border: 0;" valign="top">
 
+**Arc tangent 2**
 
 Returns the angle between the input 2D vector and the horizontal.
 
-It is the reciprocal of the <b>Cartesian</b> function.
+It is the reciprocal of the **Cartesian** function.  
+It is not necessary to switch the X and Y component of the input vector as in the usual `atan2` function.
 
-It is not necessary to switch the X and Y component of the input vector as in the usual <b>atan2</b> function.
+</td>
+</tr>
+<tr style="border: 0;">
+<td width="25%" style="border: 0;" valign="top">
 
-+++
-
-+++Cartesian
 ![Absolute node icon](function-nodes.resources/Absolute_Node.jpg "Absolute node icon")
 
+</td>
+<td width="75%" style="border: 0;" valign="top">
 
+**Cartesian**
 
 Converts polar coordinates to cartesian coordinates.
 
-It is the reciprocal of the <b>Arc tangent 2 </b>function: <b>Length \* Float2(cos(Angle), sin(Angle).</b>
-
+It is the reciprocal of the **Arc tangent 2** function:  `Length * Float2(cos(Angle), sin(Angle))`  
 Polar coordinates are a distance from the origin and an angle in radians from the horizontal.
 
-+++
+</td>
+</tr>
+<tr style="border: 0;">
+<td width="25%" style="border: 0;" valign="top">
 
-+++Random
 ![Random node icon](function-nodes.resources/Random_Node.jpg "Random node icon")
 
+</td>
+<td width="75%" style="border: 0;" valign="top">
 
+**Random**
 
-Returns a random value between 0 and the input value <b>X</b>.
+Returns a random value between 0 and the input value `X`
 
-+++
+</td>
+</tr>
+</table>

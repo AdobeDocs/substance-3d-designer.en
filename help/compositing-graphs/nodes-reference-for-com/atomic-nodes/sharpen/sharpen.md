@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Sharpen
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Sharpen

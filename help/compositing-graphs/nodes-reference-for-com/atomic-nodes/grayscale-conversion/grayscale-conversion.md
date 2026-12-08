@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Grayscale conversion
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Grayscale conversion

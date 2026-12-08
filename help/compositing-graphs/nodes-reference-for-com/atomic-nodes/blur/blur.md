@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Blur
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Blur

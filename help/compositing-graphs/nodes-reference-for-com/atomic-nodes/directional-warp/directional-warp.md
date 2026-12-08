@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Directional warp
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Directional warp

@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Gradient (Dynamic)
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Gradient (Dynamic)

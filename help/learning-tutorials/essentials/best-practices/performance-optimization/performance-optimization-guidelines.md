@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Performance optimization guidelines
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Performance optimization guidelines

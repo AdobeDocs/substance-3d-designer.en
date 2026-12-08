@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Blend
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Blend

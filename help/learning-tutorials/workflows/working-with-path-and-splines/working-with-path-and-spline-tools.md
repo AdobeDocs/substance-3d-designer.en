@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Working with Path  Spline tools
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Working with Path &amp; Spline tools
@@ -30,7 +29,7 @@ Each can build closed or open shapes.
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### Node output
 
@@ -39,7 +38,7 @@ The nodes output images that carry <b>encoded data</b> representing paths and sp
 For instance, the image on the right represents the image output by a [Paths Polygon](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md) node.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Paths Polygon output](working-with-path-and-spline-tools.resources/PathsPolygon_Data.jpg "Paths Polygon output")
 
@@ -53,7 +52,7 @@ As you work with paths and splines, you can preview these objects mapped in an i
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ### 2D View interaction
 
@@ -62,7 +61,7 @@ A significant number of nodes in the toolset offer the ability to perform edits 
 For instance, spline generation nodes such as [Spline (Cubic)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-cubic/spline-cubic.md) or [Spline (Poly Quadratic)](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-tools/spline-poly-quadratic/spline-poly-quadratic.md) let you move the control points of the splines. For paths, [Quad Transform on Path](../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md) has similar controls when selected.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Spline Cubic in 2D View](working-with-path-and-spline-tools.resources/SplineCubic-Demo.gif "Spline Cubic in 2D View")
 
@@ -104,7 +103,7 @@ More complex processing can be done on each point of a path with the help of the
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ### Paths preview node
 
@@ -114,7 +113,7 @@ This node does not have outputs. Double-click LMB on the node to display the pre
 Separate paths have a unique color in the preview to easily tell apart each path.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![Paths preview node](working-with-path-and-spline-tools.resources/paths_preview_node.png "Paths preview node")
 

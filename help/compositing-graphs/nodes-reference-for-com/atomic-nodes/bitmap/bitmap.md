@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Bitmap
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Bitmap

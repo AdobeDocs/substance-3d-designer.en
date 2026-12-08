@@ -1,7 +1,6 @@
 ---
 title: "Essential knowledge"
 description: "Designer > Learning hub > Essential knowledge"
-hold: true
 ---
 
 # Essential knowledge

@@ -16,14 +16,14 @@ user-guide-title: ""
 
 This page describes nodes of [Function graphs](../../../../function-graphs/the-function-graph/the-function-graph.md) which purpose is controlling the *flow of execution*.
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
 ![If...Else node](../../../../assets/IfElse_Node.jpg "If...Else node")
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75%" style="border: 0;" valign="top">
 
 ## If...Else
 
@@ -33,26 +33,29 @@ Similarly to programming langages, the If... Else node introduces the possibilit
 </tr>
 </table>
 
-You will use this node in conjunction with the[ Logical nodes](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/logical-nodes/logical-nodes.md) and the [Comparison nodes](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/comparison-nodes/comparison-nodes.md) that will help you build the condition to check.
+You will use this node in conjunction with the [Logical nodes](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/logical-nodes/logical-nodes.md) and the [Comparison nodes](../../../../function-graphs/nodes-reference-for-fun/atomic-function-nodes/comparison-nodes/comparison-nodes.md) that will help you build the condition to check.
 
-+++Input connectors
-<b>Condition</b> *Boolean*  
++++ Input connectors
+
+**Condition** *Boolean*  
 The condition that controls the node's output.
 
-<b>If</b> *Variabe type*The value output by the node if <b>Condition</b> is *True*.
+**If** *Variable type*  
+The value output by the node if **Condition** is *True*.
 
-<b>Else</b> *Variabe type*The value output by the node if <b>Condition</b> is *False*.
+**Else** *Variable type*  
+The value output by the node if **Condition** is *False*.
 
 +++
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
 ![Sequence node](../../../../assets/Sequence_Node.jpg "Sequence node")
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75%" style="border: 0;" valign="top">
 
 ## Sequence
 
@@ -66,29 +69,30 @@ This is critical for controlling the state of variables are they are created, re
 
 You may learn more about the Sequence node in the [Using the Set/Sequence nodes](../../../../function-graphs/fxmaps/using-functions-in-fxmaps/using-the-set-sequence/using-the-set-sequence-nodes.md) page of this documentation.
 
-+++Input connectors
-<b>In</b> *Variable type*  
++++ Input connectors
+
+**In** *Variable type*  
 The portion of the graph that should be computed first
 
-<b>Last</b> *Variable type*  
+**Last** *Variable type*  
 The portion of the graph that should be computed last
 
 +++
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
 ![Whle Loop node](../../../../assets/WhileLoop-Node.jpg "Whle Loop node")
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75%" style="border: 0;" valign="top">
 
 ## While Loop
 
-Executes the <b>Init</b> branch once, then iterates over the <b>Exit Cond.</b> and <b>Loop Body</b> branches until the <b>Exit Cond.</b> branch returns *True*.
+Executes the **Init** branch once, then iterates over the **Exit Cond.** and **Loop Body** branches until the **Exit Cond.** branch returns *True*.
 
-Once the loop is completed, the node outputs the result of the <b>Loop Body</b>'s last iteration.
+Once the loop is completed, the node outputs the result of the **Loop Body**'s last iteration.
 
 </td>
 </tr>
@@ -101,31 +105,31 @@ This means you may add to an index value every iteration and check its value in 
 
 >[!IMPORTANT]
 >
-> Nodes connected to the <b>Exit Cond.</b> and <b>Loop Body</b> branches cannot be connected to other branches of the graph.
+> Nodes connected to the **Exit Cond.** and **Loop Body** branches cannot be connected to other branches of the graph.
 
-+++Input connectors
-<b>Init.</b> *Variable type*  
++++ Input connectors
+
+**Init.** *Variable type*  
 The portion of the graph that is computed before the first iteration – I.e. the start of the loop.
 
-<b>Exit Cond.</b> *Boolean*  
+**Exit Cond.** *Boolean*  
 The condition that needs to be true for the loop to stop. It is recomputed on each iteration.  
-*Note:* The maximum number of iterations is still limited to the <b>Max iterations</b> parameter.
+*Note:* The maximum number of iterations is still limited to the **Max iterations** parameter.
 
-<b>Loop Body</b> *Variable type*  
+**Loop Body** *Variable type*  
 The graph that benefits from the loop. It is recomputed on each iteration.
 
 +++
 
-+++Parameters
-<b>Max. iterations</b> *Integer*  
++++ Parameters
+
+**Max. iterations** *Integer*  
 The maximum number of iterations performed by the node.  
 The node stops iterating when whichever of the following criteria is met first: this maximum number is reached or the exit condition becomes true .  
 This maximum can be disabled by setting the value to *-1*. At that point, only the exit condition can stop the iterations.
 
 Setting 'Max. iterations' to -1 improves performances in small loops as there is one less counter to keep track and update.
 
-However, be mindful of how the node is configured as it is possible to produce an <b>infinite loop</b> that may result in Designer becoming unresponsive.
+However, be mindful of how the node is configured as it is possible to produce an **infinite loop** that may result in Designer becoming unresponsive.
 
 +++
-
-Check out this tutorial about the While Loop node:

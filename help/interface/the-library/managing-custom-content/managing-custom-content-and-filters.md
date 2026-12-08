@@ -36,7 +36,7 @@ This means that with one or more Project files, you can set the folders which co
 
 ## Graph attributes
 
-Graphs contained in [SBS](../../../getting-started/overview/overview.md) and [SBSAR](../../../getting-started/overview/overview.md) files can be *filtered and searched* in the Library by using the data set in the [Attributes](../../../compositing-graphs/graph-parameters/graph-parameters.md) section of the graph's properties. Some of these attributes can also be set on some other [Resource types](../../../resources/resources.md).
+Graphs contained in [SBS](../../../before-you-start/overview/overview.md) and [SBSAR](../../../before-you-start/overview/overview.md) files can be *filtered and searched* in the Library by using the data set in the [Attributes](../../../compositing-graphs/graph-parameters/graph-parameters.md) section of the graph's properties. Some of these attributes can also be set on some other [Resource types](../../../resources/resources.md).
 
 ## Custom filters and folders
 

@@ -8,7 +8,7 @@ nudge: true
 # Substance 3D Designer {#using}
 
 + [User guide](/help/home/home.md)
-+ {hide-from-toc} Learning & tutorials{#learning-tutorials}
++ Learning & tutorials{#learning-tutorials}
   + [Learning hub](/help/learning-tutorials/learning-hub.md)
   + [Getting started](/help/learning-tutorials/getting-started/getting-started.md)
   + Essentials{#essentials}
@@ -31,8 +31,7 @@ nudge: true
       + [Exporting scenes](/help/learning-tutorials/workflows/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)
     + [Working with splines](/help/learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md)
     + [Working with SDF functions](/help/learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
-+ [Glossary](/help/glossary/glossary.md)
-+ {hide-from-toc} Before you start{#before-you-start}
++ Before you start{#before-you-start}
   + [Before you start](/help/before-you-start/before-you-start.md)
   + [Activation and licenses](/help/before-you-start/activation-and-licenses/activation-and-licenses.md)
   + [System requirements](/help/before-you-start/system-requirements/system-requirements.md)
@@ -40,16 +39,6 @@ nudge: true
     + [Overview](/help/before-you-start/overview/overview.md)
     + [What is a package? (.sbs file)](/help/before-you-start/overview/what-is-a-3d-file/what-is-a-substance-3d-file.md)
   + [Workflow overview](/help/before-you-start/workflow-overview/workflow-overview.md)
-+ Getting started{#getting-started}
-  + [Getting started](/help/getting-started/getting-started.md)
-  + [Activation and licenses](/help/getting-started/activation-and-licenses/activation-and-licenses.md)
-  + [System requirements](/help/getting-started/system-requirements/system-requirements.md)
-  + Overview{#overview}
-    + [Overview](/help/getting-started/overview/overview.md)
-    + [What is a Substance 3D file?](/help/getting-started/overview/what-is-a-3d-file/what-is-a-substance-3d-file.md)
-  + [Workflow overview](/help/getting-started/workflow-overview/workflow-overview.md)
-  + [Shortcuts](/help/getting-started/shortcuts/shortcuts.md)
-  + [Tutorials learning](/help/getting-started/tutorials-learning/tutorials-learning.md)
 + Workspace{#workspace}
   + [Workspace](/help/interface/interface.md)
   + [Customizing your workspace](/help/interface/customizing-your-wor/customizing-your-workspace.md)
@@ -73,7 +62,6 @@ nudge: true
       + [Frame](/help/interface/the-graph-view/graph-items/frame/frame.md)
       + [Comment](/help/interface/the-graph-view/graph-items/comment/comment.md)
       + [Pin](/help/interface/the-graph-view/graph-items/navigation-pin/navigation-pin.md)
-  + {hide-from-toc} [Keyboard shortcuts](/help/interface/shortcuts/shortcuts.md)  
   + Library{#library}
     + [Library](/help/interface/the-library/the-library.md)
     + [Managing custom content and filters](/help/interface/the-library/managing-custom-content/managing-custom-content-and-filters.md)
@@ -93,6 +81,7 @@ nudge: true
       + [OpenGL - GLSLFX shaders](/help/interface/3d-view/glslfx-shaders/glslfx-shaders.md)
       + [OpenGL - Switching your shaders to OpenGL Core Profile](/help/interface/3d-view/switching-your-shaders/switching-your-shaders-to-opengl-core-profile.md)
   + [Dependency manager](/help/interface/dependency-manager/dependency-manager.md)
+  + [Keyboard shortcuts](/help/interface/shortcuts/shortcuts.md)
 + Resources{#resources}
   + [Resources](/help/resources/resources.md)
   + [Importing, linking and new resources](/help/resources/importing-linking-and-new/importing-linking-and-new-resources.md)
@@ -103,8 +92,8 @@ nudge: true
     + [Vector graphics - SVG resource](/help/resources/vector-graphics-svg-res/vector-graphics-svg-resource.md)
     + [Vector editing tools](/help/resources/vector-graphics-svg-res/vector-editing-tools/vector-editing-tools.md)
   + [3D scene resource](/help/resources/3d-scene-resource/3d-scene-resource.md)
-  + {hide-from-toc} [Importing Photoshop files](/help/resources/psd-resource/psd-resource.md)
-  + {hide-from-toc} [Importing Illustrator files](/help/resources/ai-artboard-resource/ai-artboard-resource.md)
+  + [Importing Photoshop files](/help/resources/psd-resource/psd-resource.md)
+  + [Importing Illustrator files](/help/resources/ai-artboard-resource/ai-artboard-resource.md)
   + [AxF - Appearance eXchange Format](/help/resources/axf-appearance-exchange/axf-appearance-exchange-format.md)
   + [Font resource](/help/resources/font-resource/font-resource.md)
   + [Warnings from dependencies](/help/resources/warnings-from-dep/warnings-from-dependencies.md)
@@ -126,8 +115,8 @@ nudge: true
   + [Values in Substance graphs](/help/compositing-graphs/values-compositing-graphs/values-in-substance-compositing-graphs.md)
   + [Publishing Substance 3D asset files - SBSAR](/help/compositing-graphs/publishing-asset-files/publishing-substance-3d-asset-files-sbsar.md)
   + [Exporting bitmaps](/help/compositing-graphs/exporting-bitmaps/exporting-bitmaps.md)
+  + [Export to MaterialX](/help/compositing-graphs/export-materialx/export-materialx.md)
   + [Exporting PSD files](/help/compositing-graphs/exporting-psd-files/exporting-psd-files.md)
-  + [Sample Substance graphs](/help/compositing-graphs/sample-compositing-graphs/sample-substance-compositing-graphs.md)
   + [Warnings in Substance graphs](/help/compositing-graphs/warnings-compositing-gra/warnings-in-substance-compositing-graphs.md)
   + Nodes reference for Substance graphs{#nodes-reference-for-substance-graphs}
     + [Nodes reference for Substance graphs](/help/compositing-graphs/nodes-reference-for-com/nodes-reference-for-substance-compositing-graphs.md)
@@ -571,7 +560,6 @@ nudge: true
           + [Triplanar](/help/compositing-graphs/nodes-reference-for-com/node-library/mesh-based-generators/utilities-mesh-based-gen/tri-planar/tri-planar.md)
       + Spline Path tools{#spline-path-tools}
         + [Spline Path tools](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/spline-paths-tools.md)
-        + [Working with Path Spline tools](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md)
         + [Paths to spline](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-to-spline/paths-to-spline.md)
         + Path tools{#path-tools}
           + [Path tools](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-tools.md)
@@ -579,7 +567,7 @@ nudge: true
           + [Paths 2D transform](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/path-2d-transform/path-2d-transform.md)
           + [Mask to Paths](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/mask-to-paths/mask-to-paths.md)
           + [Paths polygon](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md)
-          + [Preview paths](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)
+          + [Paths preview](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)
           + [Paths warp](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-warp/paths-warp.md)
           + [Quad transform on path](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/quad-transform-on-path/quad-transform-on-path.md)
           + [Paths select](/help/compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-select/paths-select.md)
@@ -657,7 +645,6 @@ nudge: true
       + [Using the Sampler nodes](/help/function-graphs/fxmaps/using-functions-in-fxmaps/using-the-sampler-nodes/using-the-sampler-nodes.md)
       + [Using the Set/Sequence nodes](/help/function-graphs/fxmaps/using-functions-in-fxmaps/using-the-set-sequence/using-the-set-sequence-nodes.md)
   + [Warnings in Substance function graphs](/help/function-graphs/warnings-function-graphs/warnings-in-function-graphs.md)
-  + [Sample Substance function graphs](/help/function-graphs/sample-function-graphs/sample-function-graphs.md)
   + Nodes reference for Substance function graphs{#nodes-reference-for-substance-function-graphs}
     + [Nodes reference for Substance function graphs](/help/function-graphs/nodes-reference-for-fun/nodes-reference-for-function-graphs.md)
     + [Function nodes overview](/help/function-graphs/nodes-reference-for-fun/function-nodes-overview/function-nodes-overview.md)
@@ -676,7 +663,6 @@ nudge: true
     + Function node library{#function-node-library}
       + [Function node library](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-node-library.md)
       + SDF functions{#sdf-functions}
-        + [Working with SDF functions](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/working-with-sdf-functions.md)
         + Primitives{#sdf-functions-primitives}
           + [Capped cone](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-capped-cone/3d-sdf-capped-cone.md)
           + [Capped cone (2 points)](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-sdf-functions/sdf-functions-primitives/3d-sdf-capped-cone-2-points/3d-sdf-capped-cone-2-points.md)
@@ -732,11 +718,6 @@ nudge: true
       + Random{#random}
         + [Random](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/function-nodes-random.md)
         + [Hash functions](/help/function-graphs/nodes-reference-for-fun/function-node-library/function-nodes-random/hash-functions/hash-functions.md)
-+ Working with 3D scenes{#working-with-3d-scenes}
-  + [Working with 3D scenes](/help/working-with-3d-scenes/working-with-3d-scenes.md)
-  + [Overriding scene materials](/help/working-with-3d-scenes/overriding-scene-mat/overriding-scene-materials.md)
-  + [Extracting materials' values and textures](/help/working-with-3d-scenes/extracting-materials-val/extracting-materials-values-and-textures.md)
-  + [Exporting scenes](/help/working-with-3d-scenes/exporting-scenes/exporting-scenes.md)
 + Bakers{#bakers}
   + [Bakers](/help/bakers/bakers.md)
   + [Bakers legacy interface](/help/bakers/bakers-legacy-interface/bakers-legacy-interface.md)
@@ -794,7 +775,7 @@ nudge: true
 + Release notes{#release-notes}
   + [Release notes](/help/release-notes/release-notes.md)
   + [All changes](/help/release-notes/all-changes/all-changes.md)
-  + {hide-from-toc} [Version 16.1](/help/release-notes/version-16-1/version-16-1.md)
+  + [Version 16.1](/help/release-notes/version-16-1/version-16-1.md)
   + [Version 16.0](/help/release-notes/version-16-0/version-16-0.md)
   + [Version 15.1](/help/release-notes/version-15-1/version-15-1.md)
   + [Version 15.0](/help/release-notes/version-15-0/version-15-0.md)

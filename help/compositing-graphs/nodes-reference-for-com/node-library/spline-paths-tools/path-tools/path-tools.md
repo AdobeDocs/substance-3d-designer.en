@@ -22,7 +22,7 @@ Check out this tutorial to get started:
 
 >[!TIP]
 >
-> We recommend learning about [working with Path and Spline tools](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/working-with-path-and-spl/working-with-path-and-spline-tools.md) to make the most of the toolset.
+> We recommend learning about [working with Path and Spline tools](../../../../../learning-tutorials/workflows/working-with-path-and-splines/working-with-path-and-spline-tools.md) to make the most of the toolset.
 > 
 > For advanced users, the [Paths Format Specification](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-format-spe/paths-format-specifications.md) explains how the data of paths is encoded into color images, and provides tips for manipulating this data directly.
 
@@ -36,7 +36,7 @@ Check out this tutorial to get started:
 
 [Paths Polygon](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-polygon/paths-polygon.md)
 
-[Preview Paths](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)
+[Paths preview](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/preview-paths/preview-paths.md)
 
 [Paths Warp](../../../../../compositing-graphs/nodes-reference-for-com/node-library/spline-paths-tools/path-tools/paths-warp/paths-warp.md)
 

@@ -16,7 +16,7 @@ user-guide-title: ""
 
 The 3D View offers four renderers:
 
-* Two versions of Adobe's in-house 3D renderer: Rasterizer for real-time visualization with support for shadows, and GPU Pathtracer for accurate rendering of shadows, reflections, complex material properties and more.
+* Two versions of Adobe's in-house 3D renderer: Rasterizer for real-time visualization with support for shadows, and GPU path tracer for accurate rendering of shadows, reflections, complex material properties and more.
 * Two deprecated third-party renderers: OpenGL and NVIDIA's Iray.
 
 >[!NOTE]
@@ -27,7 +27,7 @@ The 3D View offers four renderers:
 > 
 > You may find drivers here:&nbsp;&nbsp;&nbsp;&nbsp;[NVIDIA](https://www.nvidia.com/Download/index.aspx?lang=en-us)&nbsp;&nbsp;&nbsp;&nbsp;[AMD](https://www.amd.com/en/support)&nbsp;&nbsp;&nbsp;&nbsp;[Intel](https://downloadcenter.intel.com/product/80939/Graphics-Drivers)
 
-+++ Rasterizer / GPU pathtracer comparison
++++ Rasterizer / GPU path tracer comparison
 
 <table>
   <tr>
@@ -37,7 +37,7 @@ The 3D View offers four renderers:
     </td>
     <td>
       <img src="3d-renderers.resources/3dRendererPathtracer-2.jpg" alt="3dRendererPathtracer-2">
-      <br><i>GPU Pathtracer</i>
+      <br><i>GPU path tracer</i>
     </td>
   </tr>
 </table>
@@ -109,7 +109,7 @@ Thanks to its reliance on USD, it can leverage Adobe's [USDFileFormat plugin](ht
 
 <a name="gpu-pathtracer"></a>
 
-## GPU Pathtracer
+## GPU path tracer
 
 +++ Parameters
 
@@ -139,7 +139,7 @@ Thanks to its reliance on USD, it can leverage Adobe's [USDFileFormat plugin](ht
 
 +++
 
-![GPU pathtracer - Example 1](3d-renderers.resources/3dRendererPathtracer.jpg "GPU pathtracer - Example 1"){zoomable="yes"}
+![GPU path tracer - Example 1](3d-renderers.resources/3dRendererPathtracer.jpg "GPU path tracer - Example 1"){zoomable="yes"}
 
 <a name="opengl"></a>
 

@@ -1,5 +1,4 @@
 ---
-hold: true
 title: Version 16.1
 description: Review release notes for Substance 3D Designer version 16.1 to learn about new features, improvements, and bug fixes.
 ---
@@ -8,7 +7,7 @@ description: Review release notes for Substance 3D Designer version 16.1 to lear
 
 This 16.1 version brings a brand-new graph design for better readability, a native MaterialX export to use your materials in any compatible pipeline, and the import of Illustrator files to reuse your vector artwork directly in your graphs. It also introduces new resizing options for bitmaps.
 
-*Release date: November 20*
+*Release date: December 8, 2026*
 
 <img src="./version-16-1.resources/version-16-1-banner.png" alt="Substance 3D Designer version 16.1 banner" style="margin-top: 32px; margin-bottom: 32px">
 
@@ -181,7 +180,7 @@ Graph icons are now generated with our new in-house [3D renderers](../../interfa
 
 ### 16.1.0
 
-*(Released November 20)*
+*(Released December 8, 2026)*
 
 ### Added
 
@@ -190,6 +189,7 @@ Graph icons are now generated with our new in-house [3D renderers](../../interfa
 * &#91;3D View&#93; Rename 'GPU Pathtracer' to 'GPU path tracer'
 * &#91;Bitmap&#93; Add resizing options to the Bitmap node (resize mode, alignment, padding color)
 * &#91;Bitmap&#93; Update Bitmap node parameters descriptions
+* &#91;Engine&#93; Update to version 9.7.0
 * &#91;Export&#93; Export Substance graphs as MaterialX
 * &#91;Export&#93; Hide the color space combobox
 * &#91;Export&#93; Rename 'Batch' tab to 'Batch textures'
@@ -219,7 +219,7 @@ Graph icons are now generated with our new in-house [3D renderers](../../interfa
 * &#91;Properties&#93; Generate graph icons with the new 3D View renderer
 * &#91;Properties&#93; Rename 'NormalXYZ' Color Space attribute to 'DirectX/OpenGL'
 * &#91;Search&#93; Make the search tools always visible in the graph
-* &#91;SVG&#93; Add cosmetic construction pen vocabulary and refactor shape and path modifiers
+* &#91;SVG&#93; Cursor feedback for the transformation gizmo
 * &#91;SVG&#93; Enhanced path generator
 * &#91;SVG&#93; Enhanced shape generator
 * &#91;SVG&#93; Full support of locking the shapes' aspect ratio
@@ -248,6 +248,7 @@ Graph icons are now generated with our new in-house [3D renderers](../../interfa
 * &#91;Import&#93; Thumbnails are not centered in the 'Select images' dialog (macOS only)
 * &#91;Library&#93; Random crash when graph thumbnails are computed
 * &#91;PSD&#93; Files with .PSD extension (uppercase) are not imported as .psd
+* &#91;Resources&#93; Linking a package as a resource also links its content
 * &#91;Search&#93; Fix fuzzy search issues
 * &#91;SVG&#93; Shape and path drawing preview ignores current fill and stroke colors
 * &#91;UI&#93; 'Plugin manager' dialog has no title bar and cannot be moved (macOS only)

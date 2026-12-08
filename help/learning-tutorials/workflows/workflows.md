@@ -1,7 +1,6 @@
 ---
 title: "Workflow guides"
 description: "Designer > Learning hub > Workflow guides"
-hold: true
 ---
 
 # Workflow guides

@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Substance graph key concepts
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Substance graph key concepts

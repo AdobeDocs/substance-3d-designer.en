@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Pixel processor
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Pixel processor

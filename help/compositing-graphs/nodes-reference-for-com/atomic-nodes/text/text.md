@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Text
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Text

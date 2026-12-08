@@ -16,7 +16,7 @@ user-guide-title: ""
 
 When you need to control parameters in any way other than adjusting them directly, Designer offers several useful actions to:
 
-* [Copy and paste](#copy-paste-parameters) the values of all the parameters of a node
+* [Copy and paste](#copy-and-paste-parameters) the values of all the parameters of a node
 * Save the values or all the parameters of a node to a [preset file](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md), to be reused later
 * [Expose the parameters](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md) of nodes to make them accessible and link them together
 * [Hide or show parameters](../../compositing-graphs/visible-control-vis/visible-if-control-visibility-of-inputs-outputs-and-parameters.md) according to the values of other parameters
@@ -49,7 +49,7 @@ When the properties of a node are displayed in the Properties dock, the node par
 Actions in this menu will impact *all* the parameters listed in that section:
 
 * <b>Expose parameters:</b> Opens the 'Batch expose parameters' dialog. For every exposed parameter, the action creates a new graph input and automatically sets a function using that graph input. Learn more about exposing parameters in [this dedicated page](../../compositing-graphs/manage-parameters/exposing-a-parameter/exposing-a-parameter.md).
-* <b>Copy parameters:</b> See [Copy and paste parameters](#copy-paste-parameters) section below.
+* <b>Copy parameters:</b> See [Copy and paste parameters](#copy-and-paste-parameters) section below.
 * <b>Paste parameters:</b> See [Copy and paste parameters](../../compositing-graphs/manage-parameters/manage-parameters.md) section below.
 * <b>Save parameters as a preset file:</b> Learn more about parameter presets in [this dedicated page](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md).
 * <b>Apply parameters from a preset file:</b> Learn more about parameter presets in [this dedicated page](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md).
@@ -135,7 +135,7 @@ Some features are not available for some [atomic nodes](../../compositing-graphs
 
 These actions...
 
-* [Copy/Paste parameters](#copy-paste-parameters)
+* [Copy/Paste parameters](#copy-and-paste-parameters)
 * [Save/Apply preset file](../../compositing-graphs/manage-parameters/parameter-presets/parameter-presets.md)
 
 ...are not available for these atomic nodes:

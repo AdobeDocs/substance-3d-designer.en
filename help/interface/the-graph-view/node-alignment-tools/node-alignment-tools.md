@@ -40,26 +40,23 @@ Nodes may be aligned horizontally and vertically, with three modes for each axis
 
 <b>![](node-alignment-tools.resources/node-alignment-h-right.png) Right:</b> Align the right side of the selected nodes to the right side of the rightmost node.
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Node alignment tools: left](node-alignment-tools.resources/node-alignment-left.gif "Node alignment tools: left"){zoomable="yes"}
-
+![Node alignment tools: left](node-alignment-tools.resources/node-alignment-left.gif "Node alignment tools: left"){zoomable="yes"}  
 *Left*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Node alignment tools: center](node-alignment-tools.resources/node-alignment-center.gif "Node alignment tools: center"){zoomable="yes"}
-
+![Node alignment tools: center](node-alignment-tools.resources/node-alignment-center.gif "Node alignment tools: center"){zoomable="yes"}  
 *Center*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Node alignment tools: right](node-alignment-tools.resources/node-alignment-right.gif "Node alignment tools: right"){zoomable="yes"}
-
+![Node alignment tools: right](node-alignment-tools.resources/node-alignment-right.gif "Node alignment tools: right"){zoomable="yes"}  
 *Right*
 
 </td>
@@ -74,26 +71,23 @@ Nodes may be aligned horizontally and vertically, with three modes for each axis
 
 <b>![](node-alignment-tools.resources/node-alignment-v-bottom.png) Bottom:</b> Align the bottom side of the selected nodes to the bottom side of the lowermost node.
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![Node alignment tools: top](node-alignment-tools.resources/node-alignment-top.gif "Node alignment tools: top"){zoomable="yes"}
-
+![Node alignment tools: top](node-alignment-tools.resources/node-alignment-top.gif "Node alignment tools: top"){zoomable="yes"}  
 *Top*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Node alignment tools: middle](node-alignment-tools.resources/node-alignment-middle.gif "Node alignment tools: middle"){zoomable="yes"}
-
+![Node alignment tools: middle](node-alignment-tools.resources/node-alignment-middle.gif "Node alignment tools: middle"){zoomable="yes"}  
 *Middle*
 
 </td>
 <td style="border: 0;" valign="top">
 
-![Node alignment tools: bottom](node-alignment-tools.resources/node-alignment-bottom.gif "Node alignment tools: bottom"){zoomable="yes"}
-
+![Node alignment tools: bottom](node-alignment-tools.resources/node-alignment-bottom.gif "Node alignment tools: bottom"){zoomable="yes"}  
 *Bottom*
 
 </td>
@@ -106,7 +100,7 @@ The <b>Stack </b>option ![](node-alignment-tools.resources/node-alignment-stack.
 
 When enabled, nodes will be moved as far as possible to the reference position until they would collide with another node in the selection. This effectively stacks them in the selected axis with a margin of one medium grid cell between each node.
 
-![Node alignment tools: stacking](node-alignment-tools.resources/node-alignment-stacking.gif "Node alignment tools: stacking"){zoomable="yes"}
+![Node alignment tools: stacking](node-alignment-tools.resources/node-alignment-stacking.gif "Node alignment tools: stacking"){width="80%" zoomable="yes"}
 
 ## Distributions
 
@@ -122,35 +116,33 @@ When multiple nodes have their centers perfectly aligned on the selected axis, t
 
 Note that when the total size of the selected nodes is greater than the space available on the selected axis, overlapping may occur.
 
-<table>
+<table style="border: 0; table-layout: fixed">
 <tr style="border: 0;">
-<td width="58.33%" style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
 
-![Node alignment tools: horizontal distribution](node-alignment-tools.resources/node-alignment-distribute-h.gif "Node alignment tools: horizontal distribution"){zoomable="yes"}
-
+![Node alignment tools: horizontal distribution](node-alignment-tools.resources/node-distribution-h.gif "Node alignment tools: horizontal distribution"){zoomable="yes"}  
 *Horizontally*
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="50%" style="border: 0;" valign="top">
 
-![Node alignment tools: vertical distribution](node-alignment-tools.resources/node-alignment-distribute-v.gif "Node alignment tools: vertical distribution"){zoomable="yes"}
-
+![Node alignment tools: vertical distribution](node-alignment-tools.resources/node-distribution-v.gif "Node alignment tools: vertical distribution"){zoomable="yes"}  
 *Vertically*
 
 </td>
 </tr>
 </table>
 
-<table>
+<table style="border: 0">
 <tr style="border: 0;">
-<td width="58.33%" style="border: 0;" valign="top">
+<td width="60%" style="border: 0;" valign="top">
 
 ## Grid snapping
 
 The <b>Snap (S) ![](node-alignment-tools.resources/node-alignment-snap.png)</b> action moves each selected node so that their top-left corner rests on the closest point on the medium grid.
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="40%" style="border: 0;" valign="top">
 
 ![Node alignment tools: grid snapping](node-alignment-tools.resources/node-alignment-snapping.gif "Node alignment tools: grid snapping"){zoomable="yes"}
 

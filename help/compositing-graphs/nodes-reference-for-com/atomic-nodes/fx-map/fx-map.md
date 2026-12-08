@@ -10,7 +10,6 @@ helpx_tags: ""
 title: FX-Map
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # FX-Map
@@ -80,7 +79,14 @@ Keep in mind that unlike other nodes, the majority of an FX-Map's behavior is no
 
 ## Examples
 
-![](fx-map.resources/image2015-9-10-17-28-32.png)
+![](fx-map.resources/fxmap_example.png)
+
+## Sample projects
+
+<table style="border: 0">
+{{sample-fx-maps-grid}}
+{{sample-fx-maps-noise}}
+</table>
 
 ## Sample projects
 

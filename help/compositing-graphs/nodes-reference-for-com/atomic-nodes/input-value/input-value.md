@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Input value
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Input value

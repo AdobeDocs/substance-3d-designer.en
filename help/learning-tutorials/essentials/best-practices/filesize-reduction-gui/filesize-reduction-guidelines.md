@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Filesize Reduction Guidelines
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Overview

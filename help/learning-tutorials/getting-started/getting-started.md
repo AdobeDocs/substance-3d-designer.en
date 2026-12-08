@@ -1,7 +1,6 @@
 ---
 title: Getting started
 description: Learn how to get started with Substance 3D Designer with our dedicated series of tutorials and create your first Substance graph.
-hold: true
 ---
 
 # Getting started

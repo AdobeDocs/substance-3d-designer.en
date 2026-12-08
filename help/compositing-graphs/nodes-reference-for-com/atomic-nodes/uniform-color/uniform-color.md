@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Uniform color
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Uniform color

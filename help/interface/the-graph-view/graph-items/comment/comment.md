@@ -16,12 +16,12 @@ user-guide-title: ""
 
 <table>
 <tr style="border: 0;">
-<td width="25.00%" style="border: 0;" valign="top">
+<td width="25%" style="border: 0;" valign="top">
 
-![Comment icon](comment.resources/graphatomic-comment_1.png "Comment icon")
+![Graph item: Comment](../graph-items.resources/graphatomic_comment.png "Graph item: Comment"){width="200px"}
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75%" style="border: 0;" valign="top">
 
 A comment is simply a piece of free-floating text that can be placed anywhere in a graph.
 
@@ -41,30 +41,35 @@ The default type of comment is placed independently of nodes in the graph.
 
 It may be created in the following ways:
 
-+++Node menu
-Press <b>Spacebar</b> in the Graph view to open the <b>Node menu</b>, and select the 'Comment' item in the list.
++++ Node menu
 
-Type 'comment' in the search field to surface the item and find it more quickly.
+Press **Spacebar** in the Graph view to open the **Node menu**, and select the 'Comment' item in the list.
+
+Type `comment` in the search field to surface the item and find it more quickly.
 
 +++
 
-+++Shortcut
++++ Shortcut
+
 If a keyboard shortcut is mapped to the 'Comment' item in the [Preferences](../../../../interface/preferences-window/preferences-window.md), press that shortcut when the Graph View has focus.
 
 +++
 
-+++Contextual menu
-In the Graph View, press <b>RMB</b> on any object or in empty space and select the <b>Add Comment</b> option.
++++ Contextual menu
+
+In the Graph View, press **RMB** on any object or in empty space and select the **Add Comment** option.
 
 +++
 
-+++Graph toolbar
-In the Graph View toolbar, click the 'Comment' button in the <b>Node Palette</b>.
++++ Graph toolbar
+
+In the Graph View toolbar, click the 'Comment' button in the **Node Palette**.
 
 +++
 
-+++Library
-In the Library, select the <b>Graph Items</b> category then drag and drop the 'Comment' item into the Graph View.
++++ Library
+
+In the Library, select the **Graph Items** category then drag and drop the 'Comment' item into the Graph View.
 
 +++
 
@@ -76,16 +81,18 @@ In the Library, select the <b>Graph Items</b> category then drag and drop the 'C
 
 <table>
 <tr style="border: 0;">
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 A parented comment is a comment that is *attached to a specific node* in the graph so that when the node is moved, the comment follows and when the node is deleted, the comment is deleted along with it.
 
-Comment that are created when a *single* node is currently selected, or through a single node's contextual menu, are parented to that node.
+Comments that are created when a *single* node is currently selected, or through a single node's contextual menu, are parented to that node.
+
+Hovering a parented comment will highlight the node it is attached to.
 
 </td>
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
-![Comments: Parented comments](comment.resources/graph-comment_parented.gif "Comments: Parented comments")
+![Comments: Parented comments](comment.resources/graph-comment_parented.gif "Comments: Parented comments"){zoomable="yes"}
 
 </td>
 </tr>
@@ -99,4 +106,4 @@ Text can be formatted using HTML tags. This formatting is toggled using the ![](
 >
 > Learn more about this feature in the <b>Description</b> section of the [Frames](../../../../interface/the-graph-view/graph-items/frame/frame.md) documentation.
 
-![Comments: HTML markup](comment.resources/graph-comment_html-markup.gif "Comments: HTML markup")
+![Comments: HTML markup](comment.resources/graph-comment_html-markup.gif "Comments: HTML markup"){zoomable="yes" align="center"}

@@ -26,7 +26,7 @@ The PSD Export Dialog can only be opened by one method. In the [Graph view](../.
 <tr style="border: 0;">
 <td style="border: 0;" valign="top">
 
-![PSD Exporter user interface](exporting-psd-files.resources/psd-dialog.png "PSD Exporter user interface")
+![PSD Exporter user interface](exporting-psd-files.resources/psd-dialog.png "PSD Exporter user interface"){zoomable="yes"}
 
 </td>
 <td style="border: 0;" valign="top">

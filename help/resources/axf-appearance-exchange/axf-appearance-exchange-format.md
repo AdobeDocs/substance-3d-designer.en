@@ -21,7 +21,7 @@ user-guide-title: ""
 [![AxF file icon](axf-appearance-exchange-format.resources/axf-file-icon.png)](https://www.xrite.com/axf)
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="75.00%" style="border: 0;" valign="top">
 
 Substance 3D Designer supports [X-Rite's Appearance eXchange Format.](https://www.xrite.com/axf) The creators of the format describe it as follows:
 
@@ -33,12 +33,12 @@ Substance 3D Designer supports [X-Rite's Appearance eXchange Format.](https://ww
 
 In simple terms, AxF files host a number of textures extracted by X-Rite's TAC7 scanner hardware, coupled with metadata that describe additional properties of the material. That means an AxF is more than just texture data: it also carries shading properties.
 
-AxF files are *not* imported as a package [resource](../../resources/resources.md). Rather, the [import process](#import) involves extracting textures and metadata from the AxF file then using those to prepare graphs created from [dedicated templates](#graph-templates).
+AxF files are *not* imported as a package [resource](../../resources/resources.md). Rather, the [import process](#importing-axf-files) involves extracting textures and metadata from the AxF file then using those to prepare graphs created from [dedicated templates](#graph-templates).
 
 The available templates are aimed at two AxF workflows:
 
 * <b>Converting</b> an SVBRDF material in an AxF file into a PBR material;
-* <b>Editing</b> an SVBRDF material in place and [exporting it](#export) to an existing AxF file as a new layer.
+* <b>Editing</b> an SVBRDF material in place and [exporting it](#exporting-axf-files) to an existing AxF file as a new layer.
 
 >[!NOTE]
 >
@@ -207,7 +207,7 @@ The graph's <b>Physical Size</b> property is used to set the <b>Physical Size</b
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="40.00%" style="border: 0;" valign="top">
 
 ### Export dialog
 
@@ -216,9 +216,9 @@ The <b>AxF</b> export dialog is available in the <b>Export outputs</b> dialog as
 In the [Graph View](../../interface/the-graph-view/the-graph-view.md) toolbar, open the ![](axf-appearance-exchange-format.resources/tools.jpg) <b>Tools</b> menu and select the <b>Export outputs...</b> option to display the dialog, then select the <b>AxF</b> tab.
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="60.00%" style="border: 0;" valign="top">
 
-![AxF: Export option in Graph View toolbar](axf-appearance-exchange-format.resources/axf_graph-export.png "AxF: Export option in Graph View toolbar")
+![AxF: Export option in Graph View toolbar](axf-appearance-exchange-format.resources/axf_graph-export.png "AxF: Export option in Graph View toolbar"){zoomable="yes"}
 
 </td>
 </tr>
@@ -270,7 +270,7 @@ The number of channels is specified differently depending on the type of data su
 
 ## Viewing AxF files in the 3D View
 
-The method to render AxF SVBRDF materials in the [3D View](../../interface/3d-view/3d-view.md) depends on the [import setup](#import).
+The method to render AxF SVBRDF materials in the [3D View](../../interface/3d-view/3d-view.md) depends on the [import setup](#importing-axf-files).
 
 +++Convert to PBR
 

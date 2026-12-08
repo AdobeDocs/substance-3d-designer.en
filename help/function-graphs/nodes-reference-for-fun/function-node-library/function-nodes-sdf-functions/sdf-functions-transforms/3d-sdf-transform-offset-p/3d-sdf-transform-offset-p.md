@@ -7,14 +7,14 @@ description: "Designer > Substance compositing graphs > Nodes reference for Subs
 
 <table>
 <tr style="border: 0;">
-<td width="33.33%" style="border: 0;" valign="top">
+<td width="30%" style="border: 0;" valign="top">
 
 ![Offset P icon](./3d-sdf-transform-offset-p.png "Offset P")
 
-<b>In:</b> SDF function &gt; Transform
+**In:** SDF function > Transform
 
 </td>
-<td width="100.00%" style="border: 0;" valign="top">
+<td width="70%" style="border: 0;" valign="top">
 
 ## Description
 
@@ -24,15 +24,13 @@ Offsets the world space along a vector.<br>The output transformed world position
 </tr>
 </table>
 
-<a name='inputs'></a>
-
 >[!INFO]
 > 
-> To learn more about concepts and workflows involving SDF functions, go to the dedicated page: [Working with SDF functions](../../working-with-sdf-functions.md)
+> To learn more about concepts and workflows involving SDF functions, go to the dedicated page: [Working with SDF functions](../../../../../../learning-tutorials/workflows/working-with-sdf-functions/working-with-sdf-functions.md)
 
 ## Inputs
 
-|  |  |
+| Name | Description |
 | :--- | :--- |
-| <b>Offset</b> *Float3* | The distance the world space will be offset in the X, Y and Z directions. |
-| <b>P</b> *Float3* | The transformed world space position. Use this input to apply additional transformations using the <b>Offset P</b> and <b>Rotate P</b> nodes.<br><br><i>Default: The untransformed world space position.</i> |
+| **Offset** *Float3* | The distance the world space will be offset in the X, Y and Z directions. |
+| **P** *Float3* | The transformed world space position. Use this input to apply additional transformations using the <b>Offset P</b> and <b>Rotate P</b> nodes.<br><br><i>Default: The untransformed world space position.</i> |

@@ -16,9 +16,86 @@ user-guide-title: ""
 
 ## Version 16
 
+### 16.1.0
+
+*(Released December 8, 2026)*
+
+**Added:**
+
+* &#91;3D View&#93; Keep the scene under the mouse cursor when panning the camera
+* &#91;3D View&#93; Load scene files with OpenPBR materials instead of ASM
+* &#91;3D View&#93; Rename 'GPU Pathtracer' to 'GPU path tracer'
+* &#91;Bitmap&#93; Add resizing options to the Bitmap node (resize mode, alignment, padding color)
+* &#91;Bitmap&#93; Update Bitmap node parameters descriptions
+* &#91;Engine&#93; Update to version 9.7.0
+* &#91;Export&#93; Export Substance graphs as MaterialX
+* &#91;Export&#93; Hide the color space combobox
+* &#91;Export&#93; Rename 'Batch' tab to 'Batch textures'
+* &#91;Export&#93; Rename 'From graph' tab to 'Textures'
+* &#91;Graph&#93; Modernize the look and interactions of graphs
+* &#91;Graph&#93; Update Substance graph look
+* &#91;Graph&#93; Update function graph look
+* &#91;Graph&#93; Update FX-Map graph look
+* &#91;Graph&#93; Add nodes at cursor location when using shortcuts
+* &#91;Graph&#93; Allow to use a random color (hue) when creating frames
+* &#91;Graph&#93; Display full item state color when zoomed out
+* &#91;Graph&#93; Display hovered nodes on top of others
+* &#91;Graph&#93; Do not include frames in selection boxes when holding Alt
+* &#91;Graph&#93; Highlight items on hover
+* &#91;Graph&#93; Ignore selected connections when framing objects with the 'F' key
+* &#91;Graph&#93; Search bar always visible on the top right
+* &#91;Graph&#93; Enable the 'Display connector names' graph information option for FX-Map graphs
+* &#91;Import&#93; Import Illustrator .ai files and rasterize artboards in Bitmap nodes
+* &#91;Import&#93; Use the node format when rendering an Illustrator artboard
+* &#91;Import&#93; Make linking bitmap resources consistent in the UI
+* &#91;Import&#93; Extend the 'Show Layers in Photoshop Documents' setting to Illustrator artboards
+* &#91;Import&#93; Improve the Explorer layout for parent/child resources (Photoshop layers, Illustrator artboards)
+* &#91;Import&#93; Auto-reload Illustrator artboard and Photoshop layer resources when the source file changes
+* &#91;Parameters&#93; Allow side-by-side buttons for enum parameters
+* &#91;Player&#93; Support Illustrator resources
+* &#91;Properties&#93; Add tooltip to graph icon for larger preview
+* &#91;Properties&#93; Generate graph icons with the new 3D View renderer
+* &#91;Properties&#93; Rename 'NormalXYZ' Color Space attribute to 'DirectX/OpenGL'
+* &#91;Search&#93; Make the search tools always visible in the graph
+* &#91;SVG&#93; Cursor feedback for the transformation gizmo
+* &#91;SVG&#93; Enhanced path generator
+* &#91;SVG&#93; Enhanced shape generator
+* &#91;SVG&#93; Full support of locking the shapes' aspect ratio
+* &#91;ThirdParty&#93; Update to Qt 6.8.9
+* &#91;USD Export&#93; Use the origin of textures to name exported textures instead of a generic name
+
+**Fixed:**
+
+* &#91;2D View&#93; 'Maintain zoom' option is not properly restored
+* &#91;2D View&#93; Crash when switching UDIMs for unavailable bitmap set
+* &#91;3D View&#93; 'Refine level' values of 0 and 1 produce identical results
+* &#91;3D View&#93; Crash when closing Designer
+* &#91;3D View&#93; Exported GLB/GLTF scenes are broken
+* &#91;3D View&#93; Resources created from 'Create 3D resource from current scene' are not placed in '&lt;pkg&gt;/Resources'
+* &#91;3D View&#93; Viewport is drawn with memory garbage during initialization in a specific case
+* &#91;Accessibility&#93; Status message not automatically announced in Export outputs dialog (Windows only)
+* &#91;Accessibility&#93; Menu button beside 'Pattern' is missing a label in Export outputs dialog (Windows only)
+* &#91;Content&#93; Height extrude: 'Normal format' parameter has wrong editor type
+* &#91;Crash&#93; Startup crash while importing Python builtin modules (Windows only)
+* &#91;Engine&#93; Blend node: HDR mask is clamped on GPU engines with edited cropping area
+* &#91;Explorer&#93; 'New &lt;resource&gt;' creates the resource in 'Resources' regardless of the clicked folder
+* &#91;Export&#93; 'Export outputs' dialog displays 'Load failed' message when opened
+* &#91;Graph&#93; Incorrect result on Bitmap node with power of two resources when resize method is 'Nearest'
+* &#91;Graph&#93; Undoing rename might trigger update path dialog on ghost instance
+* &#91;I/O&#93; No thumbnails for .webp and .surface files in 'Select images' dialog
+* &#91;Import&#93; Thumbnails are not centered in the 'Select images' dialog (macOS only)
+* &#91;Library&#93; Random crash when graph thumbnails are computed
+* &#91;PSD&#93; Files with .PSD extension (uppercase) are not imported as .psd
+* &#91;Resources&#93; Linking a package as a resource also links its content
+* &#91;Search&#93; Fix fuzzy search issues
+* &#91;SVG&#93; Shape and path drawing preview ignores current fill and stroke colors
+* &#91;UI&#93; 'Plugin manager' dialog has no title bar and cannot be moved (macOS only)
+* &#91;UI&#93; Curve keys are stuck when editing in context
+
+
 ### 16.0.7
 
-*(Released October 8th, 2026)*
+*(Released October 8, 2026)*
 
 **Added:**
 
@@ -37,7 +114,7 @@ user-guide-title: ""
 
 ### 16.0.6
 
-*(Released September 4th, 2026)*
+*(Released September 4, 2026)*
 
 **Fixed:**
 
@@ -49,7 +126,7 @@ user-guide-title: ""
 
 ### 16.0.5
 
-*(Released August 26th, 2026)*
+*(Released August 26, 2026)*
 
 **Added:**
 
@@ -82,7 +159,7 @@ user-guide-title: ""
 
 ### 16.0.4
 
-*(Released July 2nd, 2026)*
+*(Released July 2, 2026)*
 
 **Added:**
 
@@ -123,7 +200,7 @@ user-guide-title: ""
 
 **Fixed:**
 
-* &#91;3D View&#93; Leak of VRAM in GPU path tracer when displacement is enabled
+* &#91;3D View&#93; Leak of VRAM in GPU Pathtracer when displacement is enabled
 * &#91;3D View&#93; Main thread remains busy when the 3D View exists
 * &#91;3D View&#93;&#91;OpenPBR&#93; OpenGL: 'Weight' widgets appear to be clamped but accept out of range values
 * &#91;Crash&#93; Crash when moving referenced input more than one place at the time
@@ -3845,7 +3922,7 @@ user-guide-title: ""
 * &#91;Explorer&#93; Package is marked as to be saved just after being opened
 * &#91;3D View&#93; IBL Diffuse reflection is too strong
 * &#91;3D View&#93; Crash when drag&amp;droping 8bit image from explorer to 3D View
-* Application crashes since 2016 January 1st
+* Application crashes since 2016 January 1
 
 ### 5.3.3
 

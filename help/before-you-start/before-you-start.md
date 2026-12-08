@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Before you start
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Before you start

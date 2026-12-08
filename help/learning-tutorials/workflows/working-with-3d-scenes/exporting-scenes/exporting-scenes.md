@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Exporting scenes
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Exporting scenes

@@ -10,7 +10,6 @@ helpx_tags: ""
 title: Activation and licenses
 user-guide-description: ""
 user-guide-title: ""
-hold: true
 ---
 
 # Activation process per application type
