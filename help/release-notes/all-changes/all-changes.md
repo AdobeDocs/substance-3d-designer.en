@@ -16,6 +16,26 @@ user-guide-title: ""
 
 ## Version 16
 
+### 16.1.1
+
+*(Release December 15, 2026)*
+
+**Added:**
+
+* &#91;Engine&#93; Update Substance Engine to version 9.8.0
+* &#91;Export&#93;&#91;MaterialX&#93; Flatten the exported graph structure to simplify editing in third-party applications
+
+**Fixed:**
+
+* &#91;3D View&#93;&#91;MacOS&#93; Memory leak when updating textures with the Rasterizer or GPU path tracer
+* &#91;Export&#93;&#91;MaterialX&#93; Height scale output is missing from the exported displacement graph
+* &#91;Export&#93;&#91;MaterialX&#93; Normal map nodes use an incorrect input type
+* &#91;Library&#93; Illustrator artboards only appear after the source file has been imported into a package
+* &#91;Library&#93; Thumbnails do not refresh for filenames containing certain non-canonical Unicode characters
+* &#91;Properties&#93; Consecutive edits to enum parameters on graph instances are not individually recorded in the undo history
+* &#91;Resources&#93; Cannot import Photoshop files with special characters in their filenames
+* &#91;Resources&#93; Cannot import Illustrator files with special characters in their filenames
+
 ### 16.1.0
 
 *(Released December 8, 2026)*
