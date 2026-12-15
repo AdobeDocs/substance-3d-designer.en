@@ -63,7 +63,7 @@ per mesh or per material.
 
 ### Per mesh
 
-When using the [Rasterizer](../3d-renderers/3d-renderers.md#rasterizer) or [GPU path tracer](../3d-renderers/3d-renderers.md#gpu-pathtracer) renderer, each Mesh object in the scene has a *separate*
+When using the [Rasterizer](../3d-renderers/3d-renderers.md#rasterizer) or [GPU path tracer](../3d-renderers/3d-renderers.md#gpu-path-tracer) renderer, each Mesh object in the scene has a *separate*
 subdivision value.
 
 Subdivision is contextual: it is optimized in such a way that only surface with a *non-uniform height value* or 

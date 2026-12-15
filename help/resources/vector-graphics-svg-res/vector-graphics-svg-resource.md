@@ -115,7 +115,7 @@ Alternatively a Photoshop-exported SVG can be [Imported](../../resources/importi
 >[!TIP]
 >
 > **Photoshop files** (`.psd`) can be imported in Designer and the layers therein are extracted and converted into [bitmap resources](../bitmap-resource/bitmap-resource.md).  
-Any vector graphics present in the layers are rasterized.
+> Any vector graphics present in the layers are rasterized.
 >
 > Learn more in the dedicated page: [Importing Photoshop files](../psd-resource/psd-resource.md).
 

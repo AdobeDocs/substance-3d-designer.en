@@ -51,13 +51,13 @@ Thanks to subgraphs and exposed parameters, you can create complexe assets and a
 
   ![](version-12-3.resources/visibleif.gif){width="600px"}
 
-* <b>New nodes dedicated to curve edition  
-  </b>This version brings some new nodes dedicated to curve edition: <b>Reverse curve</b> swaps the two extremities of a curve, <b>Curve subdivide</b> adds more vertices on segments according to two methods, <b>Smoothing curve </b>smooths out all angles on a 2D curve and finally <b>Offset curve</b> inflates or deflates a 2D curve, as shown below.<b>  
+* <b>New nodes dedicated to curve edition</b>
+  This version brings some new nodes dedicated to curve edition: <b>Reverse curve</b> swaps the two extremities of a curve, <b>Curve subdivide</b> adds more vertices on segments according to two methods, <b>Smoothing curve </b>smooths out all angles on a 2D curve and finally <b>Offset curve</b> inflates or deflates a 2D curve, as shown below.<b>  
     
-  </b>
+  
 
   ![](version-12-3.resources/curve-offset-4.gif){width="600px"}
-* <b>New graph window </b>  
+* <b>New graph window</b>  
   The <b>New Substance model graph</b> window is now also available for Substance model graphs. You can add your own templates or select a default one, then directly enter the name of your graph and select the package which the graph will be added to.
 
   ![](version-12-3.resources/image2022-10-5-15-25-42.png){width="600px"}

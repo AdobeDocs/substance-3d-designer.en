@@ -74,7 +74,7 @@ You can interact with meshes directly in the viewport:
 
 <b>Press F to focus on a selected mesh</b>. Focusing a mesh moves the camera to frame it and orbit around it.
 
-<b>Click RMB while a mesh is selected</b> to access its [material actions](#material-actions) in a contextual menu.
+<b>Click RMB while a mesh is selected</b> to access its material actions in a contextual menu.
 
 <b>Press Escape to unselect.</b> The cursor does not need to be on the mesh.
 
@@ -473,7 +473,7 @@ Displays the settings of the current renderer in the [Properties](../properties/
 
 <img src="3d-view.resources/3d-view-scene-toolbar-pathtracer.png" width=24 />&nbsp;&nbsp;<b>Enable Pathtracer</b>
 
-Toggles the selection of the [GPU path tracer](3d-renderers/3d-renderers.md#gpu-pathtracer) renderer.
+Toggles the selection of the [GPU path tracer](3d-renderers/3d-renderers.md#gpu-path-tracer) renderer.
 
 <br>
 
@@ -485,7 +485,7 @@ Toggles the rendering of real-time shadows in the [Rasterizer](3d-renderers/3d-r
 
 <img src="3d-view.resources/3d-view-scene-toolbar-ground-plane.png" width=24 />&nbsp;&nbsp;<b>Enable ground plane</b>
 
-Toggles the rendering of the ground plane in the [Rasterizer](3d-renderers/3d-renderers.md#rasterizer) and [GPU path tracer](3d-renderers/3d-renderers.md#gpu-pathtracer) renderers.
+Toggles the rendering of the ground plane in the [Rasterizer](3d-renderers/3d-renderers.md#rasterizer) and [GPU path tracer](3d-renderers/3d-renderers.md#gpu-path-tracer) renderers.
 
 <br>
 
@@ -556,7 +556,7 @@ The <b>Display</b> toolbar, which is located at the *bottom* of the <b>3D View</
 <table style="margin-top: 32px; margin-bottom: 32px">
     <tr style="border: 0; vertical-align: top">
         <td style="border: 0">
-            <p>You can display different <a href="../../glossary/glossary.md#a">AOVs</a> using the <img src="./3d-view.resources/aov/aov-icon.png" alt="3D render AOVs icon" style="padding-left: 5px; padding-right: 5px" /> <b>3D render AOVs</b> button.</p>
+            <p>You can display different <a href="../../learning-tutorials/essentials/glossary/glossary.md#a">AOVs</a> using the <img src="./3d-view.resources/aov/aov-icon.png" alt="3D render AOVs icon" style="padding-left: 5px; padding-right: 5px" /> <b>3D render AOVs</b> button.</p>
             <p>AOVs let you inspect mesh and material information in isolation for focused work and debugging.</p>
             <p>Some AOVs include <i>HDR values</i> that are clamped to 1 (pure white) or 0 (pure black) in the viewport.<br>To inspect the full range of values, you can export a 3D render of the AOV to an image file format that supports HDR values, such as <code>.exr</code>.<br>Use the <code>Camera > Save render...</code> menu option to export the current AOV.</p>
             <p><i>Note:</i> AOVs are only available when using the Rasterizer and GPU path tracer <a href="./3d-renderers/3d-renderers.md">3D renderers</a>.</p>

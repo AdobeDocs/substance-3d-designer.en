@@ -9,7 +9,7 @@ description: "Designer > Resources > Importing Photoshop files"
 <tr style="border: 0;">
 <td width="15%" style="border: 0;" valign="top">
 
-<img src="psd-resource.resources/psd-filetype-icon.png" alt="Adobe Illustrator file icon">
+![Photoshop file icon](psd-resource.resources/psd-filetype-icon.png){width="128"}
 
 </td>
 <td width="85%" style="border: 0;" valign="top">

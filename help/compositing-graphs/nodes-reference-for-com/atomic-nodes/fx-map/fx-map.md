@@ -87,3 +87,10 @@ Keep in mind that unlike other nodes, the majority of an FX-Map's behavior is no
 {{sample-fx-maps-grid}}
 {{sample-fx-maps-noise}}
 </table>
+
+## Sample projects
+
+<table style="border: 0">
+{{sample-fx-maps-grid}}
+{{sample-fx-maps-noise}}
+</table>

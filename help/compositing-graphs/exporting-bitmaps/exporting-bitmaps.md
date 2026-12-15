@@ -49,14 +49,14 @@ Once you are ready to export, there are two ways to access the Export dialog:
 
 In the [Explorer](../../interface/the-explorer-window/the-explorer-window.md) window, Right-clicking on the graph to export and choosing **"Export Outputs as bitmaps"**
 
-![](exporting-bitmaps.resources/export-explorer.gif)
+![](exporting-bitmaps.resources/export-explorer.gif){zoomable="yes"}
 
 </td>
 <td style="border: 0;" valign="top">
 
 In the [Graph View](../../interface/the-graph-view/the-graph-view.md), by clicking the Tools button ![](exporting-bitmaps.resources/tools-button.png) and choosing **"Export Outputs..."**
 
-![](exporting-bitmaps.resources/export-graph.gif)
+![](exporting-bitmaps.resources/export-graph.gif){zoomable="yes"}
 
 </td>
 </tr>

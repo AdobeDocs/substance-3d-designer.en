@@ -79,7 +79,7 @@ These file types cannot be used directly in Designer, but their contents can be 
 
 * [Photoshop files (PSD)](psd-resource/psd-resource.md)
 * [Illustrator files (AI)](ai-artboard-resource/ai-artboard-resource.md)
-* [AxF files (AXF)](axf-appearance-exchange/axf-appearance-exchange-resource.md)
+* [AxF files (AXF)](axf-appearance-exchange/axf-appearance-exchange-format.md)
 
 </td>
 </tr>
