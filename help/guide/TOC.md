@@ -99,7 +99,6 @@ nudge: true
   + [Warnings from dependencies](/help/resources/warnings-from-dep/warnings-from-dependencies.md)
 + Substance graphs{#substance-graphs}
   + [Substance graphs](/help/compositing-graphs/substance-compositing-graphs.md)
-  + [Substance graph key concepts](/help/compositing-graphs/compositing-graph-key-con/substance-compositing-graph-key-concepts.md)
   + Creating a Substance graph{#creating-a-substance-graph}
     + [Creating a Substance graph](/help/compositing-graphs/creating-compositing-gra/creating-a-substance-compositing-graph.md)
     + [Material samples](/help/compositing-graphs/creating-compositing-gra/material-samples/material-samples.md)
