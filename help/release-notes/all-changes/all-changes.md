@@ -16,6 +16,13 @@ user-guide-title: ""
 
 ## Version 16
 
+### 16.1.2
+
+**Fixed:**
+
+* &#91;Graph&#93; Graph Type and Material model attributes are not saved correctly when edited in Properties
+* &#91;Graph&#93; Reduced frame rate when panning or zooming in function graphs with approximately 50 or more visible nodes
+
 ### 16.1.1
 
 *(Release December 15, 2026)*
