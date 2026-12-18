@@ -18,6 +18,8 @@ user-guide-title: ""
 
 ### 16.1.2
 
+*(Release December 18, 2026)*
+
 **Fixed:**
 
 * &#91;Graph&#93; Graph Type and Material model attributes are not saved correctly when edited in Properties
